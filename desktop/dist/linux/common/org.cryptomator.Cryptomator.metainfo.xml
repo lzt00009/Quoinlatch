@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+	<id>org.cryptomator.Cryptomator</id>
+	<metadata_license>FSFAP</metadata_license>
+	<project_license>GPL-3.0-or-later</project_license>
+	<name>Quoinlatch</name>
+	<summary>Unofficial GPLv3 encryption for your files</summary>
+	<description>
+		<p>
+			Quoinlatch is an unofficial modified version of Cryptomator.
+			It is not affiliated with Skymatic GmbH or the Cryptomator project.
+			There is no warranty.
+		</p>
+	</description>
+	<launchable type="desktop-id">org.cryptomator.Cryptomator.desktop</launchable>
+	<provides>
+		<binary>Quoinlatch</binary>
+	</provides>
+</component>

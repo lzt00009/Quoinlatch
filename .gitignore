@@ -49,6 +49,11 @@ local.properties
 signing/
 *.jks
 *.keystore
+desktop/target/
+desktop/dist/linux/build/
+*.AppImage
+*.deb
+*.rpm
 
 # fastlane
 **/fastlane/.env

@@ -1,5 +1,7 @@
 # Quoinlatch
 
+This repository is a monorepo of two separate apps that can later be split into two repositories. The Android app is the repository root. The desktop app is `desktop/` and is documented in `desktop/README.md`. They do not share a build.
+
 Unofficial GPLv3 file-encryption app for Android. It is a modified version of [Cryptomator for Android](https://github.com/cryptomator/android) at commit `7fbec3200e6a3028b2f4cbeea9dd08554e11e960`.
 
 Quoinlatch is not affiliated with, endorsed by, or supported by Skymatic GmbH or the Cryptomator project. It is not the official app. This repository is licensed only under the GNU GPLv3 (see `LICENSE.txt` and `NOTICE`). It is not offered under any commercial license, and it does not grant one. There is no warranty, to the extent permitted by law.

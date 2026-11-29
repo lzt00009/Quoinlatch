@@ -1,0 +1,32 @@
+Quoinlatch Desktop
+Copyright (C) 2026 Quoinlatch contributors
+
+This program is free software: you can redistribute it and/or modify
+it under the terms of the GNU General Public License as published by
+the Free Software Foundation, either version 3 of the License, or
+(at your option) any later version.
+
+This program is distributed in the hope that it will be useful,
+but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+GNU General Public License for more details.
+
+You should have received a copy of the GNU General Public License
+along with this program. If not, see <https://www.gnu.org/licenses/>.
+
+Quoinlatch Desktop is an unofficial modified version of Cryptomator.
+It is not affiliated with, endorsed by, or supported by Skymatic GmbH
+or the Cryptomator project. This program does not grant, and does not
+claim, any commercial license from Skymatic.
+
+The upstream work is cryptomator/cryptomator develop at commit
+84505d138a74260545ee7a8e8f80263bf4f7d3b0, licensed under the GNU GPLv3.
+Upstream copyright notices and license headers are kept. New files
+added for this fork are marked with a Quoinlatch copyright and are
+licensed under the GNU GPLv3 only.
+
+OpenPGP support uses Bouncy Castle 1.78.1 (MIT-style Bouncy Castle
+licence, with Apache-2.0 code in the OpenPGP bzip helper).
+
+Corresponding source for a binary of this program is the desktop/
+tree of this repository at the commit that produced that binary.

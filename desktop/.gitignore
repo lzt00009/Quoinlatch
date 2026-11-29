@@ -1,0 +1,23 @@
+*.class
+
+# Package Files #
+*.jar
+*.war
+*.ear
+
+# Maven #
+target/
+pom.xml.versionsBackup
+
+# Eclipse #
+.classpath
+.factorypath
+.project
+.settings/
+bin/
+
+# Java Crash Logs #
+hs_err_pid*.log
+
+# VS Code #
+.vscode/
