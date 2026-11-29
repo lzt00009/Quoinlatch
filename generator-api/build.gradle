@@ -1,0 +1,16 @@
+apply plugin: 'java'
+
+java {
+	sourceCompatibility = JavaVersion.VERSION_21
+	targetCompatibility = JavaVersion.VERSION_21
+}
+
+dependencies {
+	def dependencies = rootProject.ext.dependencies
+
+	// compile-only: only @Intent references android.app.Activity, and AGP 9 no longer
+	// auto-ignores this legacy jar, so its transitives would clash on the app runtime classpath
+	compileOnly(dependencies.android) {
+		exclude module: 'httpclient'
+	}
+}

@@ -1,0 +1,5 @@
+# From https://github.com/signalapp/Signal-Android
+
+deb https://snapshot.ubuntu.com/ubuntu/20261009T000000Z/ noble main universe
+deb https://snapshot.ubuntu.com/ubuntu/20261009T000000Z/ noble-security main universe
+deb https://snapshot.ubuntu.com/ubuntu/20261009T000000Z/ noble-updates main universe
