@@ -1,6 +1,6 @@
 # Credits
 
-Quoinlatch is an unofficial modification of Cryptomator. It is not affiliated with, endorsed by, or supported by Skymatic GmbH or the Cryptomator project. The whole of this repository is offered under the GNU GPLv3 only (`LICENSE.txt`). It does not offer Skymatic's commercial license.
+Quoinlatch is an unofficial fork of the original Cryptomator code. Almost all of the code in this repository is that original source, written by Skymatic GmbH and the Cryptomator contributors. It is not original work of the Quoinlatch publisher. It is not affiliated with, endorsed by, or supported by Skymatic GmbH or the Cryptomator project. The whole of this repository is offered under the GNU GPLv3 only (`LICENSE.txt`). It does not offer Skymatic's commercial license.
 
 This file records attribution. It is not a statement that every legal risk is closed. Copyright and trademark remain with their owners. See the end of this file.
 

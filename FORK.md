@@ -1,8 +1,8 @@
 # Fork notice
 
-Attribution, upstream commits, and third-party license notices are in [CREDITS.md](CREDITS.md).
+Quoinlatch is an unofficial fork of the original Cryptomator code. Almost all of the code in this repository is that original source, written by Skymatic GmbH and the Cryptomator contributors. It is not original work of the Quoinlatch publisher. The Android app is a modified version of https://github.com/cryptomator/android at `7fbec3200e6a3028b2f4cbeea9dd08554e11e960`. The desktop app in `desktop/` is a modified version of https://github.com/cryptomator/cryptomator at `84505d138a74260545ee7a8e8f80263bf4f7d3b0`. This fork only added a new name and icon, a Baidu Netdisk location, and an optional OpenPGP key-file layer on top of Cryptomator’s existing encryption. Full attribution is in [CREDITS.md](CREDITS.md).
 
-Quoinlatch is an unofficial modified version of [Cryptomator for Android](https://github.com/cryptomator/android). It is not published by Skymatic GmbH, it is not endorsed by the Cryptomator project, and it is not the official app.
+It is not published by Skymatic GmbH, it is not endorsed by the Cryptomator project, and it is not the official app.
 
 - Upstream commit: `7fbec3200e6a3028b2f4cbeea9dd08554e11e960` (2026-11-26).
 - License of this fork, including new code: GNU GPLv3 only. See `LICENSE.txt` and `NOTICE`. Original copyright and license headers are kept on upstream files. New files add a Quoinlatch copyright under the same GPLv3.

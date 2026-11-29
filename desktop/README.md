@@ -1,8 +1,6 @@
 # Quoinlatch Desktop
 
-Attribution for the Cryptomator projects and for the third-party libraries is in [../CREDITS.md](../CREDITS.md).
-
-Unofficial GPLv3 desktop build of Cryptomator. It is a modified version of [cryptomator/cryptomator](https://github.com/cryptomator/cryptomator) `develop` at commit `84505d138a74260545ee7a8e8f80263bf4f7d3b0`.
+Quoinlatch is an unofficial fork of Cryptomator. Almost all of the code in this directory is the original Cryptomator desktop source, written by Skymatic GmbH and the Cryptomator contributors. It is not original work of the Quoinlatch publisher. This tree is a modified version of https://github.com/cryptomator/cryptomator at `84505d138a74260545ee7a8e8f80263bf4f7d3b0`. This fork only added a new name and icon, a Baidu Netdisk folder preset, and an optional OpenPGP key-file layer on top of Cryptomator’s existing encryption. Full attribution is in [../CREDITS.md](../CREDITS.md).
 
 Quoinlatch is not affiliated with, endorsed by, or supported by Skymatic GmbH or the Cryptomator project. This tree is GPLv3 only (`LICENSE.txt`, `NOTICE`). It does not offer Skymatic's commercial license. There is no warranty.
 

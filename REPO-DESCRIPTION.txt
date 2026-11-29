@@ -1,0 +1,1 @@
+Unofficial fork of Cryptomator (cryptomator/android and cryptomator/cryptomator). Almost all of the code is the original work of Skymatic GmbH and the Cryptomator contributors. This fork only adds a new name and icon, Baidu Netdisk, and an optional OpenPGP key-file layer. Not affiliated with Skymatic.
