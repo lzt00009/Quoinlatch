@@ -1,3 +1,5 @@
+This unofficial fork does not publish to Google Play, F-Droid, or Accrescent. The upstream store listings, screenshots, and Cryptomator artwork were removed. Do not use these lanes to upload a build as if it were the official app.
+
 fastlane documentation
 ----
 

@@ -10,7 +10,7 @@
 	<string name="error_purchase_not_available">Покупка недоступна. Повторите попытку позже.</string>
 	<string name="error_invalid_passphrase">Неверный пароль</string>
 	<string name="error_file_or_folder_exists">Файл или папка уже существует.</string>
-	<string name="error_vault_version_not_supported">Версия хранилища %1$s не поддерживается. Это хранилище было создано либо в устаревшей, либо в более новой версии Cryptomator.</string>
+	<string name="error_vault_version_not_supported">Версия хранилища %1$s не поддерживается. Это хранилище было создано либо в устаревшей, либо в более новой версии Quoinlatch.</string>
 	<string name="error_vault_config_file_missing_due_to_format_999">Файл %1$s отсутствует в папке хранилища. Убедитесь, что этот файл существует в папке хранилища в облаке.</string>
 	<string name="error_vault_already_exists">Хранилище уже существует.</string>
 	<string name="error_no_such_file">Файл не существует.</string>
@@ -84,13 +84,13 @@
 	<string name="screen_license_check_cancel_subscription_hint">Теперь у вас бессрочная лицензия. Чтобы избежать будущих платежей, отмените свою годовую подписку через опцию %1$s в настройках.</string>
 	<string name="screen_welcome_title">Добро пожаловать</string>
 	<string name="screen_welcome_notifications_title">Получать уведомления</string>
-	<string name="screen_welcome_notifications_message">Разрешить уведомления, чтобы Cryptomator мог информировать вас о фоновой активности, автозагрузках или других важных событиях.</string>
+	<string name="screen_welcome_notifications_message">Разрешить уведомления, чтобы Quoinlatch мог информировать вас о фоновой активности, автозагрузках или других важных событиях.</string>
 	<string name="screen_welcome_notifications_button">Показывать уведомления</string>
 	<string name="screen_welcome_notifications_granted">Уведомления включены.</string>
 	<string name="screen_welcome_continue_button">Далее</string>
 	<string name="screen_welcome_screen_lock_button">Установка блокировки экрана</string>
 	<string name="screen_welcome_screen_lock_already_set">Блокировка экрана уже установлена.</string>
-	<string name="screen_welcome_intro_body">Благодарим, что вы доверили Cryptomator защиту ваших файлов.\n\nБлагодаря Cryptomator ключ к вашим данным - в ваших руках.\n\nCryptomator шифрует данные быстро и без усилий.</string>
+	<string name="screen_welcome_intro_body">Благодарим, что вы доверили Quoinlatch защиту ваших файлов.\n\nБлагодаря Quoinlatch ключ к вашим данным - в ваших руках.\n\nQuoinlatch шифрует данные быстро и без усилий.</string>
 	<string name="next">Далее</string>
 	<string name="back">Назад</string>
 	<!-- # clouds -->
@@ -98,10 +98,10 @@
 	<string name="cloud_names_local_storage">Локальное хранилище</string>
 	<!-- # permission -->
 	<!-- ## permission messages -->
-	<string name="permission_message_export_file">У Cryptomator должен быть доступ к хранилищу для экспорта файлов</string>
-	<string name="permission_message_upload_file">У Cryptomator должен быть доступ к хранилищу для отправки файлов</string>
-	<string name="permission_message_share_file">У Cryptomator должен быть доступ к хранилищу для обмена файлами</string>
-	<string name="permission_revoked_re_request_permission">У Cryptomator больше нет прав доступа к этому местоположению. Выберите эту папку ещё раз, чтобы восстановить права.</string>
+	<string name="permission_message_export_file">У Quoinlatch должен быть доступ к хранилищу для экспорта файлов</string>
+	<string name="permission_message_upload_file">У Quoinlatch должен быть доступ к хранилищу для отправки файлов</string>
+	<string name="permission_message_share_file">У Quoinlatch должен быть доступ к хранилищу для обмена файлами</string>
+	<string name="permission_revoked_re_request_permission">У Quoinlatch больше нет прав доступа к этому местоположению. Выберите эту папку ещё раз, чтобы восстановить права.</string>
 	<string name="snack_bar_action_title_settings">Настройки</string>
 	<string name="snack_bar_action_title_search">Поиск</string>
 	<string name="snack_bar_action_title_search_previous">Назад</string>
@@ -117,7 +117,7 @@
 	<string name="snack_bar_cryptomator_variants_hint">Облака нет в списке?</string>
 	<!-- # screens -->
 	<!-- # screen: vault list -->
-	<string name="screen_vault_list_actions_title">Добавить в Cryptomator</string>
+	<string name="screen_vault_list_actions_title">Добавить в Quoinlatch</string>
 	<string name="screen_vault_list_action_create_new_vault">Создать новое хранилище</string>
 	<string name="screen_vault_list_action_add_existing_vault">Добавить имеющееся хранилище</string>
 	<string name="screen_vault_list_vault_action_delete">Удалить</string>
@@ -252,7 +252,7 @@
 	<string name="screen_settings_section_auto_photo_upload_only_wifi_toggle">Только по Wi-Fi</string>
 	<string name="screen_settings_section_auto_photo_upload_including_videos">Отправка видео</string>
 	<string name="screen_settings_auto_photo_upload_title">Сохранять автозагруженные файлы в&#8230;</string>
-	<string name="screen_settings_website_label">Сайт Cryptomator</string>
+	<string name="screen_settings_website_label">Сайт Quoinlatch</string>
 	<string name="screen_settings_mastodon_label">Подпишитесь на нас в Mastodon</string>
 	<string name="screen_settings_facebook_label">Оцените нас в Facebook</string>
 	<string name="screen_settings_section_legal">Правовая информация</string>
@@ -284,15 +284,15 @@
 	<string name="screen_authenticate_auth_authentication_failed">Аутентификация %1$s невозможна.</string>
 	<string name="screen_update_pcloud_connections_title">Обновить учётные данные pCloud</string>
 	<!-- ## screen: cryptomator app variants -->
-	<string name="screen_cryptomator_variants_title">Варианты Cryptomator</string>
+	<string name="screen_cryptomator_variants_title">Варианты Quoinlatch</string>
 	<string name="screen_cryptomator_variants_lite_title">Основной репозиторий F-Droid</string>
 	<string name="screen_cryptomator_variants_lite_description">Исключено, потому что требуются API-ключи.</string>
 	<string name="screen_cryptomator_variants_lite_install">Установить</string>
-	<string name="screen_cryptomator_variants_fdroid_title">Репозиторий F-Droid Cryptomator</string>
+	<string name="screen_cryptomator_variants_fdroid_title">Репозиторий F-Droid Quoinlatch</string>
 	<string name="screen_cryptomator_variants_fdroid_description">Исключено, поскольку содержит собственные зависимости.</string>
-	<string name="screen_cryptomator_variants_fdroid_add_repo_hint">Добавить репозиторий Cryptomator в приложение F-Droid.</string>
+	<string name="screen_cryptomator_variants_fdroid_add_repo_hint">Добавить репозиторий Quoinlatch в приложение F-Droid.</string>
 	<string name="screen_cryptomator_variants_fdroid_add_repo">Добавить</string>
-	<string name="screen_cryptomator_variants_fdroid_install_hint">Установить Cryptomator с помощью F-Droid.\nЕсли отображается сообщение об ошибке \"Не найдено\", дождитесь окончания синхронизации F-Droid.</string>
+	<string name="screen_cryptomator_variants_fdroid_install_hint">Установить Quoinlatch с помощью F-Droid.\nЕсли отображается сообщение об ошибке \"Не найдено\", дождитесь окончания синхронизации F-Droid.</string>
 	<string name="screen_cryptomator_variants_website_title">Сайт</string>
 	<string name="screen_cryptomator_variants_website_description">Содержит собственные зависимости.</string>
 	<string name="screen_cryptomator_variants_installation_hint">Переключение с главного варианта репозитория F-Droid или на него требует новой настройки приложения.</string>
@@ -322,7 +322,7 @@
 	<string name="dialog_replace_title_single_file_exists">Заменить файл?</string>
 	<string name="dialog_replace_title_multiple_files_exist">Заменить файлы?</string>
 	<string name="dialog_unable_to_share_title">Невозможно поделиться файлами</string>
-	<string name="dialog_unable_to_share_message">Вы не создали ни одного хранилища. Сначала создайте новое хранилище с помощью Cryptomator.</string>
+	<string name="dialog_unable_to_share_message">Вы не создали ни одного хранилища. Сначала создайте новое хранилище с помощью Quoinlatch.</string>
 	<string name="dialog_unable_to_share_positive_button">OK</string>
 	<string name="dialog_unable_to_share_negative_button">Создать хранилище</string>
 	<string name="dialog_filetype_not_supported_title">Невозможно открыть %1$s</string>
@@ -380,7 +380,7 @@
 	<string name="dialog_disable_app_obscured_disclaimer_title">Внимание</string>
 	<string name="dialog_disable_app_obscured_positive_button">Выкл.</string>
 	<string name="dialog_app_is_obscured_info_title">Приложение скрыто</string>
-	<string name="dialog_app_is_obscured_info_hint">Другое приложение отображает что-то поверх Cryptomator (например, фильтр синего цвета или приложение ночного режима). В целях безопасности Cryptomator отключён.\n\n<a href="https://docs.cryptomator.org/en/latest/android/settings/#block-app-when-obscured">Как включить Cryptomator</a></string>
+	<string name="dialog_app_is_obscured_info_hint">Другое приложение отображает что-то поверх Quoinlatch (например, фильтр синего цвета или приложение ночного режима). В целях безопасности Quoinlatch отключён.\n\n<a href="https://docs.cryptomator.org/en/latest/android/settings/#block-app-when-obscured">Как включить Quoinlatch</a></string>
 	<string name="dialog_app_is_obscured_info_neutral_button">Закрыть</string>
 	<string name="dialog_vaults_removed_during_migration_title">Добавьте хранилища заново для облака %1s</string>
 	<string name="dialog_vaults_removed_during_migration_hint">Во время переноса в эту версию приложения необходимо удалить следующие хранилища из приложения:\n%2s \n\nЭти хранилища не удаляются из облака, а только из приложения. Извините за неудобства и добавьте снова эти хранилища, чтобы продолжить работу с ними.</string>
@@ -394,9 +394,9 @@
 	<string name="dialog_confirm_delete_file_message">Вы действительно хотите удалить этот файл?</string>
 	<string name="dialog_confirm_delete_folder_message">Это удалит всё содержимое папки. Вы уверены, что хотите удалить папку?</string>
 	<string name="dialog_biometric_auth_key_invalidated_title">Биометрическая аутентификация отключена</string>
-	<string name="dialog_biometric_auth_key_invalidated_message">Поскольку ключ был аннулирован, биометрическая аутентификация была отключена. Для повторной активации откройте настройки Cryptomator.</string>
+	<string name="dialog_biometric_auth_key_invalidated_message">Поскольку ключ был аннулирован, биометрическая аутентификация была отключена. Для повторной активации откройте настройки Quoinlatch.</string>
 	<string name="dialog_enter_license_title">Предоставьте действительную лицензию</string>
-	<string name="dialog_enter_license_content">Мы обнаружили, что вы установили Cryptomator, не используя Google Play. Предоставьте действительную лицензию, которую можно приобрести на <a href="https://cryptomator.org/android/">https://cryptomator.org/android/</a></string>
+	<string name="dialog_enter_license_content">Мы обнаружили, что вы установили Quoinlatch, не используя Google Play. Предоставьте действительную лицензию, которую можно приобрести на the upstream project, not this app</string>
 	<string name="dialog_enter_license_not_valid_content">Лицензия недействительна. Убедитесь, что вы ввели её правильно.</string>
 	<string name="dialog_enter_license_not_valid_content_desktop_supporter_certificate">Предоставленный ключ - это сертификат спонсора. Введите действительную лицензию.</string>
 	<string name="dialog_enter_license_no_content">Нет лицензии. Введите действительную лицензию.</string>
@@ -404,12 +404,12 @@
 	<string name="dialog_license_confirmation_title">Подтверждение лицензии</string>
 	<string name="dialog_license_confirmation_message">Благодарим %1$s за предоставленную лицензию.</string>
 	<string name="dialog_update_available_title">Доступно обновление</string>
-	<string name="dialog_update_available_message">Обновите Cryptomator до новейшей версии. Нажмите OK, чтобы загрузить приложение в фоновом режиме, затем появится запрос на установку.</string>
+	<string name="dialog_update_available_message">Обновите Quoinlatch до новейшей версии. Нажмите OK, чтобы загрузить приложение в фоновом режиме, затем появится запрос на установку.</string>
 	<string name="dialog_update_available_update">Обновить</string>
 	<string name="dialog_update_available_download_site">Перейти на сайт загрузки</string>
 	<string name="dialog_update_available_cancel">Позже</string>
 	<string name="dialog_download_update_title">Идёт загрузка</string>
-	<string name="dialog_download_update_message">Загрузка новейшей версии Cryptomator</string>
+	<string name="dialog_download_update_message">Загрузка новейшей версии Quoinlatch</string>
 	<string name="dialog_sym_link_title">Эта папка - символическая ссылка</string>
 	<string name="dialog_sym_link_message">Вы не можете перейти по этой символической ссылке</string>
 	<string name="dialog_sym_link_back_button">Назад</string>
@@ -438,7 +438,7 @@
 	<string name="dialog_hub_vault_access_forbidden_title">Нет доступа</string>
 	<string name="dialog_hub_vault_access_forbidden_hint">Ваш пользователь еще не авторизован для доступа к этому хранилищу. Попросите владельца хранилища об авторизации.</string>
 	<string name="dialog_hub_license_upgrade_required_title">Проверить лицензию на хаб</string>
-	<string name="dialog_hub_license_upgrade_required_hint">У хаба Cryptomator неверная лицензия. Попросите администратора хаба обновить или продлить лицензию.</string>
+	<string name="dialog_hub_license_upgrade_required_hint">У хаба Quoinlatch неверная лицензия. Попросите администратора хаба обновить или продлить лицензию.</string>
 	<string name="dialog_hub_vault_archived_title">Хранилище архивировано</string>
 	<string name="dialog_hub_vault_archived_hint">Это хранилище архивировано и не может быть разблокировано. Чтобы разблокировать, владелец хранилища должен его разархивировать.</string>
 	<string name="dialog_restore_successful_title">Успешно восстановлено</string>
@@ -453,8 +453,8 @@
 	<string name="dialog_hub_user_setup_required_neutral_button">Перейти в профиль</string>
 	<string name="dialog_hub_check_host_authenticity_title">Доверять этим хостам?</string>
 	<string name="permission_snackbar_auth_local_vault">Для использования локальных хранилищ необходим доступ к месту хранения</string>
-	<string name="permission_snackbar_auth_auto_upload">Для автозагрузки фото у Cryptomator должен быть доступ к месту хранения</string>
-	<string name="permission_snackbar_notifications">Для отображения состояния хранилища Cryptomator требуется разрешение на уведомление</string>
+	<string name="permission_snackbar_auth_auto_upload">Для автозагрузки фото у Quoinlatch должен быть доступ к месту хранения</string>
+	<string name="permission_snackbar_notifications">Для отображения состояния хранилища Quoinlatch требуется разрешение на уведомление</string>
 	<string name="permission_snackbar_local_network">Для подключения к серверам в локальной сети Cryptomater нужен к ней доступ</string>
 	<!-- # error reports -->
 	<!-- # misc -->

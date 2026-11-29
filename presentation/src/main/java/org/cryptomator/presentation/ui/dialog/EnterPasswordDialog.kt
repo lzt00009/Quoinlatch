@@ -26,8 +26,9 @@ class EnterPasswordDialog : BaseProgressErrorDialog<EnterPasswordDialog.Callback
 	interface Callback {
 
 		fun onUnlockClick(vaultModel: VaultModel, password: String)
-		fun onUnlockWithKeyFileClick(vaultModel: VaultModel)
-		fun onSaveKeyFileClick(vaultModel: VaultModel, password: String)
+		fun onUnlockWithKeyFileClick(vaultModel: VaultModel, pgpPassphrase: String)
+		fun onSaveKeyFileClick(vaultModel: VaultModel, password: String, pgpPassphrase: String)
+		fun onImportOpenPgpKeyClick(vaultModel: VaultModel, pgpPassphrase: String)
 		fun closeDialog()
 		fun onUnlockCanceled()
 	}
@@ -77,7 +78,7 @@ class EnterPasswordDialog : BaseProgressErrorDialog<EnterPasswordDialog.Callback
 		unlockButton?.let { registerOnEditorDoneActionAndPerformButtonClick(binding.etPassword) { it } }
 		binding.btnUnlockWithKeyFile.setOnClickListener {
 			showProgress(ProgressModel(ProgressStateModel.UNLOCKING_VAULT))
-			callback?.onUnlockWithKeyFileClick(vaultModel())
+			callback?.onUnlockWithKeyFileClick(vaultModel(), binding.etPgpPassphrase.text?.toString().orEmpty())
 		}
 		binding.btnSaveKeyFile.setOnClickListener {
 			val password = binding.etPassword.text.toString()
@@ -85,7 +86,10 @@ class EnterPasswordDialog : BaseProgressErrorDialog<EnterPasswordDialog.Callback
 				return@setOnClickListener
 			}
 			showProgress(ProgressModel(ProgressStateModel.UNLOCKING_VAULT))
-			callback?.onSaveKeyFileClick(vaultModel(), password)
+			callback?.onSaveKeyFileClick(vaultModel(), password, binding.etPgpPassphrase.text?.toString().orEmpty())
+		}
+		binding.btnImportOpenpgpKey.setOnClickListener {
+			callback?.onImportOpenPgpKeyClick(vaultModel(), binding.etPgpPassphrase.text?.toString().orEmpty())
 		}
 		binding.etPassword.addTextChangedListener(object : TextWatcher {
 			override fun afterTextChanged(s: Editable) {

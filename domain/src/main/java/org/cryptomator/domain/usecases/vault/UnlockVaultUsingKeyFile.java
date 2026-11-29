@@ -18,6 +18,7 @@ class UnlockVaultUsingKeyFile {
 	private final Vault vault;
 	private final Optional<UnverifiedVaultConfig> unverifiedVaultConfig;
 	private final byte[] keyFile;
+	private final String pgpPassphrase;
 	private volatile boolean cancelled;
 	private final Flag cancelledFlag = new Flag() {
 		@Override
@@ -26,11 +27,12 @@ class UnlockVaultUsingKeyFile {
 		}
 	};
 
-	public UnlockVaultUsingKeyFile(CloudRepository cloudRepository, @Parameter Vault vault, @Parameter Optional<UnverifiedVaultConfig> unverifiedVaultConfig, @Parameter byte[] keyFile) {
+	public UnlockVaultUsingKeyFile(CloudRepository cloudRepository, @Parameter Vault vault, @Parameter Optional<UnverifiedVaultConfig> unverifiedVaultConfig, @Parameter byte[] keyFile, @Parameter String pgpPassphrase) {
 		this.cloudRepository = cloudRepository;
 		this.vault = vault;
 		this.unverifiedVaultConfig = unverifiedVaultConfig;
 		this.keyFile = keyFile;
+		this.pgpPassphrase = pgpPassphrase;
 	}
 
 	public void onCancel() {
@@ -38,6 +40,6 @@ class UnlockVaultUsingKeyFile {
 	}
 
 	public Cloud execute() throws BackendException {
-		return cloudRepository.unlockWithKeyFile(vault, unverifiedVaultConfig, keyFile, cancelledFlag);
+		return cloudRepository.unlockWithKeyFile(vault, unverifiedVaultConfig, keyFile, pgpPassphrase, cancelledFlag);
 	}
 }

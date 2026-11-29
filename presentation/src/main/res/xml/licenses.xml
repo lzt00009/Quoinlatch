@@ -16,6 +16,13 @@
 				android:data="https://developer.android.com/distribute/tools/promote/brand.html" />
 		</Preference>
 		<Preference
+			android:summary="Bouncy Castle licence (MIT-style) and Apache License v2 for the OpenPGP bzip helper"
+			android:title="Bouncy Castle (Legion of the Bouncy Castle)">
+			<intent
+				android:action="android.intent.action.VIEW"
+				android:data="https://www.bouncycastle.org/about/license/" />
+		</Preference>
+		<Preference
 			android:summary="Apache License v2"
 			android:title="Butter Knife (Jake Wharton)">
 			<intent
@@ -23,8 +30,8 @@
 				android:data="https://github.com/JakeWharton/butterknife" />
 		</Preference>
 		<Preference
-			android:summary="AGPLv3"
-			android:title="CryptoLib (Skymatic)">
+			android:summary="AGPLv3, upstream library. This app does not offer that project's commercial license."
+			android:title="cryptolib">
 			<intent
 				android:action="android.intent.action.VIEW"
 				android:data="https://github.com/cryptomator/cryptolib" />

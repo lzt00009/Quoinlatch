@@ -31,12 +31,15 @@ class SetPasswordFragment : BaseFragment<FragmentSetPasswordBinding>(FragmentSet
 			binding.createVaultButton
 		)
 
+		binding.createKeyFileCheckbox.setOnCheckedChangeListener { _, checked ->
+			binding.pgpPassphraseLayout.visibility = if (checked) android.view.View.VISIBLE else android.view.View.GONE
+		}
 		binding.passwordEditText.requestFocus()
 	}
 
 	private fun validatePasswords() {
 		val password = binding.passwordEditText.text.toString()
 		val passwordRetyped = binding.passwordRetypedEditText.text.toString()
-		setPasswordPresenter.validatePasswords(password, passwordRetyped, binding.createKeyFileCheckbox.isChecked)
+		setPasswordPresenter.validatePasswords(password, passwordRetyped, binding.createKeyFileCheckbox.isChecked, binding.pgpPassphraseEditText.text?.toString().orEmpty())
 	}
 }

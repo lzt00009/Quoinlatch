@@ -44,10 +44,10 @@
 	<string name="cloud_names_local_storage">स्थानीय भंडार</string>
 	<!-- # permission -->
 	<!-- ## permission messages -->
-	<string name="permission_message_export_file">Cryptomator को निर्यात फ़ाइलों के लिए भंडारण पहुंच की आवश्यकता है</string>
-	<string name="permission_message_upload_file">Cryptomator को फाइल अपलोड करने के लिए स्टोरेज एक्सेस की आवश्यकता होती है</string>
-	<string name="permission_message_share_file">Cryptomator को फाइलों को साझा करने के लिए स्टोरेज एक्सेस की आवश्यकता होती है</string>
-	<string name="permission_revoked_re_request_permission">Cryptomator ने इस स्थान तक पहुँचने की अनुमति खो दी है। अनुमति को पुनर्स्थापित करने के लिए कृपया इस फ़ोल्डर को फिर से चुनें।</string>
+	<string name="permission_message_export_file">Quoinlatch को निर्यात फ़ाइलों के लिए भंडारण पहुंच की आवश्यकता है</string>
+	<string name="permission_message_upload_file">Quoinlatch को फाइल अपलोड करने के लिए स्टोरेज एक्सेस की आवश्यकता होती है</string>
+	<string name="permission_message_share_file">Quoinlatch को फाइलों को साझा करने के लिए स्टोरेज एक्सेस की आवश्यकता होती है</string>
+	<string name="permission_revoked_re_request_permission">Quoinlatch ने इस स्थान तक पहुँचने की अनुमति खो दी है। अनुमति को पुनर्स्थापित करने के लिए कृपया इस फ़ोल्डर को फिर से चुनें।</string>
 	<string name="snack_bar_action_title_settings">सेटिंग्स</string>
 	<string name="snack_bar_action_title_search">खोज करें</string>
 	<string name="snack_bar_action_title_search_previous">पिछला</string>
@@ -63,7 +63,7 @@
 	<string name="snack_bar_cryptomator_variants_hint">क्लॉउड सूची में नहीं हैं |</string>
 	<!-- # screens -->
 	<!-- # screen: vault list -->
-	<string name="screen_vault_list_actions_title">क्रिप्टोमेटर में जोड़ें</string>
+	<string name="screen_vault_list_actions_title">Quoinlatch में जोड़ें</string>
 	<string name="screen_vault_list_action_create_new_vault">नयी वॉल्ट बनाए</string>
 	<string name="screen_vault_list_action_add_existing_vault">मौजूदा वॉल्ट ऐड करें</string>
 	<string name="screen_vault_list_vault_action_delete">हटाएँ</string>
@@ -188,7 +188,7 @@
 	<string name="screen_settings_section_auto_photo_upload_only_wifi_toggle">केवल वाईफ़ाई (WIFI) का उपयोग करके अपलोड करें</string>
 	<string name="screen_settings_section_auto_photo_upload_including_videos">वीडियो अपलोड करें</string>
 	<string name="screen_settings_auto_photo_upload_title">अपने आप अपलोड हुए फ़ाइलें को &#8230; में जमा करे</string>
-	<string name="screen_settings_website_label">क्रिप्टोमेटर वेबसाइट</string>
+	<string name="screen_settings_website_label">Quoinlatch वेबसाइट</string>
 	<string name="screen_settings_facebook_label">हमें फ़ेसबुक पर लाइक करें</string>
 	<string name="screen_settings_section_legal">कानूनी</string>
 	<string name="screen_settings_licenses_label">लाइसेंस</string>
@@ -218,15 +218,15 @@
 	<string name="screen_authenticate_auth_authentication_failed">%1$s को प्रमाणित नहीं किया जा सका |</string>
 	<string name="screen_update_pcloud_connections_title">pCloud क्रेडेंशियल अपडेट करें</string>
 	<!-- ## screen: cryptomator app variants -->
-	<string name="screen_cryptomator_variants_title">क्रिप्टोमेटर के प्रकार</string>
+	<string name="screen_cryptomator_variants_title">Quoinlatch के प्रकार</string>
 	<string name="screen_cryptomator_variants_lite_title">मुख्य F-Droid संग्रह</string>
 	<string name="screen_cryptomator_variants_lite_description">एपीआई की (API key) की आवश्यकता के कारण छोड़ा गया है |</string>
 	<string name="screen_cryptomator_variants_lite_install">इंस्टॉल करें</string>
-	<string name="screen_cryptomator_variants_fdroid_title">क्रिप्टोमेटर एफ-ड्रॉयड (F-Droid) संग्रह</string>
+	<string name="screen_cryptomator_variants_fdroid_title">Quoinlatch एफ-ड्रॉयड (F-Droid) संग्रह</string>
 	<string name="screen_cryptomator_variants_fdroid_description">मालिकाना निर्भरता के वजेसे छोड़ा गया हैं |</string>
-	<string name="screen_cryptomator_variants_fdroid_add_repo_hint">क्रिप्टोमेटर संग्रह F-Droid ऐप में जोड़ें |</string>
+	<string name="screen_cryptomator_variants_fdroid_add_repo_hint">Quoinlatch संग्रह F-Droid ऐप में जोड़ें |</string>
 	<string name="screen_cryptomator_variants_fdroid_add_repo">जोड़िये</string>
-	<string name="screen_cryptomator_variants_fdroid_install_hint">F-Droid का उपयोग करके क्रिप्टोमेटर स्थापित करें।\nयदि कोई त्रुटि नहीं मिली, तो F-Droid सिंक्रनाइज़ेशन समाप्त होने तक प्रतीक्षा करें।</string>
+	<string name="screen_cryptomator_variants_fdroid_install_hint">F-Droid का उपयोग करके Quoinlatch स्थापित करें।\nयदि कोई त्रुटि नहीं मिली, तो F-Droid सिंक्रनाइज़ेशन समाप्त होने तक प्रतीक्षा करें।</string>
 	<string name="screen_cryptomator_variants_website_title">वेबसाइट</string>
 	<string name="screen_cryptomator_variants_website_description">मालिकाना निर्भरताएँ शामिल हैं।</string>
 	<!-- # dialogs -->
@@ -252,7 +252,7 @@
 	<string name="dialog_replace_title_single_file_exists">फ़ाइल बदलें?</string>
 	<string name="dialog_replace_title_multiple_files_exist">फ़ाइलो को बदलें?</string>
 	<string name="dialog_unable_to_share_title">फ़ाइलो को साझा (share) करने में असमर्थ</string>
-	<string name="dialog_unable_to_share_message">आपने तिजोरी स्थापित नहीं की है | कृपया पहले क्रिप्टोमेटर आप्स से नयी तिजोरी बनाएं।</string>
+	<string name="dialog_unable_to_share_message">आपने तिजोरी स्थापित नहीं की है | कृपया पहले Quoinlatch आप्स से नयी तिजोरी बनाएं।</string>
 	<string name="dialog_unable_to_share_positive_button">ठीक है</string>
 	<string name="dialog_unable_to_share_negative_button">वॉल्ट बनाएं</string>
 	<string name="dialog_filetype_not_supported_title">%1$s फ़ाइल प्रकार खुल नहीं सका</string>
@@ -289,7 +289,7 @@
 	<string name="dialog_enter_license_decline_button">रद्द करें</string>
 	<string name="dialog_update_available_cancel">बाद में</string>
 	<string name="dialog_download_update_title">डाउनलोड चल रहा है।</string>
-	<string name="dialog_download_update_message">क्रिप्टोमेटर का नवीनतम संस्करण डाउनलोड हो रहा है।</string>
+	<string name="dialog_download_update_message">Quoinlatch का नवीनतम संस्करण डाउनलोड हो रहा है।</string>
 	<string name="dialog_sym_link_back_button">पीछे जाएं</string>
 	<string name="dialog_hub_vault_access_forbidden_title">प्रवेश अस्वीकृत</string>
 	<!-- # error reports -->

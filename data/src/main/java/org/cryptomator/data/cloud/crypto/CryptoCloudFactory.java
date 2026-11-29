@@ -15,6 +15,7 @@ import org.cryptomator.domain.usecases.ProgressAware;
 import org.cryptomator.domain.usecases.cloud.Flag;
 import org.cryptomator.domain.usecases.vault.UnlockToken;
 import org.cryptomator.util.crypto.KeyFileUnlockStore;
+import org.cryptomator.util.crypto.OpenPgpKeyRingStore;
 
 import java.io.ByteArrayOutputStream;
 import java.nio.charset.StandardCharsets;
@@ -33,14 +34,17 @@ public class CryptoCloudFactory {
 	private final CloudContentRepository<Cloud, CloudNode, CloudFolder, CloudFile> cloudContentRepository;
 	private final CryptoCloudContentRepositoryFactory cryptoCloudContentRepositoryFactory;
 	private final KeyFileUnlockStore keyFileUnlockStore;
+	private final OpenPgpKeyRingStore openPgpKeyRingStore;
 
 	@Inject
 	public CryptoCloudFactory(CloudContentRepository/*<Cloud, CloudNode, CloudFolder, CloudFile>*/ cloudContentRepository, //
 			CryptoCloudContentRepositoryFactory cryptoCloudContentRepositoryFactory, //
-			KeyFileUnlockStore keyFileUnlockStore) {
+			KeyFileUnlockStore keyFileUnlockStore, //
+			OpenPgpKeyRingStore openPgpKeyRingStore) {
 		this.cloudContentRepository = cloudContentRepository;
 		this.cryptoCloudContentRepositoryFactory = cryptoCloudContentRepositoryFactory;
 		this.keyFileUnlockStore = keyFileUnlockStore;
+		this.openPgpKeyRingStore = openPgpKeyRingStore;
 	}
 
 	public String create(CloudFolder location, CharSequence password) throws BackendException {
@@ -105,8 +109,12 @@ public class CryptoCloudFactory {
 		cryptoCloudProvider(unverifiedVaultConfig).changePassword(vault, unverifiedVaultConfig, oldPassword, newPassword);
 	}
 
-	public byte[] createKeyFileUnlock(Vault vault, Optional<UnverifiedVaultConfig> unverifiedVaultConfig, CharSequence password) throws BackendException {
-		return cryptoCloudProvider(unverifiedVaultConfig).createKeyFileUnlock(vault, unverifiedVaultConfig, password);
+	public byte[] createKeyFileUnlock(Vault vault, Optional<UnverifiedVaultConfig> unverifiedVaultConfig, CharSequence password, CharSequence pgpPassphrase) throws BackendException {
+		return cryptoCloudProvider(unverifiedVaultConfig).createKeyFileUnlock(vault, unverifiedVaultConfig, password, pgpPassphrase);
+	}
+
+	public void importOpenPgpKey(byte[] armoredSecretKey, CharSequence pgpPassphrase) throws BackendException {
+		cryptoCloudProvider(Optional.absent()).importOpenPgpKey(armoredSecretKey, pgpPassphrase);
 	}
 
 	public void removeKeyFileUnlock(Vault vault) {
@@ -115,8 +123,8 @@ public class CryptoCloudFactory {
 		}
 	}
 
-	public Vault unlockWithKeyFile(Vault vault, Optional<UnverifiedVaultConfig> unverifiedVaultConfig, byte[] keyFile, Flag cancelledFlag) throws BackendException {
-		return cryptoCloudProvider(unverifiedVaultConfig).unlockWithKeyFile(vault, unverifiedVaultConfig, keyFile, cancelledFlag);
+	public Vault unlockWithKeyFile(Vault vault, Optional<UnverifiedVaultConfig> unverifiedVaultConfig, byte[] keyFile, CharSequence pgpPassphrase, Flag cancelledFlag) throws BackendException {
+		return cryptoCloudProvider(unverifiedVaultConfig).unlockWithKeyFile(vault, unverifiedVaultConfig, keyFile, pgpPassphrase, cancelledFlag);
 	}
 
 	private CryptoCloudProvider masterkeyCryptoCloudProvider() {
@@ -130,11 +138,11 @@ public class CryptoCloudFactory {
 	private CryptoCloudProvider cryptoCloudProvider(Optional<UnverifiedVaultConfig> unverifiedVaultConfigOptional) {
 		if (unverifiedVaultConfigOptional.isPresent()) {
 			return switch (unverifiedVaultConfigOptional.get().keyLoadingStrategy()) {
-				case MASTERKEY -> new MasterkeyCryptoCloudProvider(cloudContentRepository, cryptoCloudContentRepositoryFactory, secureRandom(), keyFileUnlockStore);
+				case MASTERKEY -> new MasterkeyCryptoCloudProvider(cloudContentRepository, cryptoCloudContentRepositoryFactory, secureRandom(), keyFileUnlockStore, openPgpKeyRingStore);
 				case HUB -> new HubkeyCryptoCloudProvider(cryptoCloudContentRepositoryFactory, secureRandom());
 			};
 		} else {
-			return new MasterkeyCryptoCloudProvider(cloudContentRepository, cryptoCloudContentRepositoryFactory, secureRandom(), keyFileUnlockStore);
+			return new MasterkeyCryptoCloudProvider(cloudContentRepository, cryptoCloudContentRepositoryFactory, secureRandom(), keyFileUnlockStore, openPgpKeyRingStore);
 		}
 	}
 

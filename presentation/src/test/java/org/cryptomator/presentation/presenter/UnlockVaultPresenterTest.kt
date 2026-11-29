@@ -35,6 +35,7 @@ import org.cryptomator.domain.usecases.vault.RemoveStoredVaultPasswordsAndDisabl
 import org.cryptomator.domain.usecases.vault.SaveVaultUseCase
 import org.cryptomator.domain.usecases.vault.UnlockHubVaultUseCase
 import org.cryptomator.domain.usecases.vault.CreateVaultKeyFileUseCase
+import org.cryptomator.domain.usecases.vault.ImportOpenPgpKeyUseCase
 import org.cryptomator.domain.usecases.vault.RemoveVaultKeyFileUseCase
 import org.cryptomator.domain.usecases.vault.UnlockVaultUsingKeyFileUseCase
 import org.cryptomator.domain.usecases.vault.UnlockVaultUsingMasterkeyUseCase
@@ -546,6 +547,7 @@ class UnlockVaultPresenterTest {
 			hubAuthRedirects,
 			mock<UnlockVaultUsingKeyFileUseCase>(),
 			mock<CreateVaultKeyFileUseCase>(),
+			mock<ImportOpenPgpKeyUseCase>(),
 			mock<RemoveVaultKeyFileUseCase>(),
 			exceptionMappings
 		).also {

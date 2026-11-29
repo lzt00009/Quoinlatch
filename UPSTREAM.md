@@ -1,4 +1,10 @@
-![cryptomator-android](cryptomator-android.png)
+> Upstream README, kept for attribution. It describes the original project, not Quoinlatch.
+> The signing certificate fingerprint and the commercial-license offer below belong to the upstream authors.
+> This fork is GPLv3 only. It is not offered under that commercial license, and that fingerprint is not this app's.
+
+![upstream project banner removed from this fork]
+
+
 
 [![Mastodon](https://img.shields.io/mastodon/follow/176112?domain=mastodon.online&style=flat)](https://mastodon.online/@cryptomator)
 [![Community](https://img.shields.io/badge/help-Community-orange.svg)](https://community.cryptomator.org)

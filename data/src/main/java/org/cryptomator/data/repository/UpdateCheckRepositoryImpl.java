@@ -66,6 +66,12 @@ public class UpdateCheckRepositoryImpl implements UpdateCheckRepository {
 
 	@Override
 	public Optional<UpdateCheck> getUpdateCheck(final String appVersion) throws BackendException {
+		// This unofficial build does not query or install upstream releases.
+		return Optional.absent();
+	}
+
+	@SuppressWarnings("unused")
+	private Optional<UpdateCheck> upstreamUpdateCheck(final String appVersion) throws BackendException {
 		LatestVersion latestVersion = loadLatestVersion();
 
 		if (appVersion.equals(latestVersion.version)) {

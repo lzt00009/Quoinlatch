@@ -41,10 +41,14 @@ build/
 # Local configuration file (sdk path, etc)
 local.properties
 
-# Fork-local secrets and the dedicated release keystore
+# Fork-local secrets and keystores. Never commit these.
+# Covers the release keystore, Android debug keystores, and .env.
+# OAuth client ids and secrets for Baidu, Dropbox, Google, OneDrive,
+# SharePoint, pCloud, and Box belong in .env or local.properties.
 .env
 signing/
 *.jks
+*.keystore
 
 # fastlane
 **/fastlane/.env

@@ -102,7 +102,7 @@ class UnlockVaultActivity : BaseActivity<ActivityUnlockVaultBinding>(ActivityUnl
 		}
 		try {
 			val bytes = KeyFileDocuments.read(this, uri)
-			presenter.onKeyFilePicked(vault, bytes)
+			presenter.consumeKeyFilePick(vault, bytes)
 		} catch (e: Exception) {
 			presenter.showError(e)
 		}
@@ -133,14 +133,19 @@ class UnlockVaultActivity : BaseActivity<ActivityUnlockVaultBinding>(ActivityUnl
 		presenter.onUnlockClick(vaultModel, password)
 	}
 
-	override fun onUnlockWithKeyFileClick(vaultModel: VaultModel) {
+	override fun onUnlockWithKeyFileClick(vaultModel: VaultModel, pgpPassphrase: String) {
 		pendingVault = vaultModel
-		presenter.onUnlockWithKeyFileClick(vaultModel)
+		presenter.onUnlockWithKeyFileClick(vaultModel, pgpPassphrase)
 	}
 
-	override fun onSaveKeyFileClick(vaultModel: VaultModel, password: String) {
+	override fun onSaveKeyFileClick(vaultModel: VaultModel, password: String, pgpPassphrase: String) {
 		pendingVault = vaultModel
-		presenter.onSaveKeyFileClick(vaultModel, password)
+		presenter.onSaveKeyFileClick(vaultModel, password, pgpPassphrase)
+	}
+
+	override fun onImportOpenPgpKeyClick(vaultModel: VaultModel, pgpPassphrase: String) {
+		pendingVault = vaultModel
+		presenter.onImportOpenPgpKeyClick(vaultModel, pgpPassphrase)
 	}
 
 	override fun pickKeyFile() {

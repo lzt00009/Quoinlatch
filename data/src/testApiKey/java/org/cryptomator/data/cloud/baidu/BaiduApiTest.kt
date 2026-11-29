@@ -138,7 +138,7 @@ class BaiduApiTest {
 		assertThat(script.bodies[0], containsString("code=auth-code"))
 		assertThat(script.bodies[0], containsString("client_id=app-key"))
 		assertThat(script.bodies[0], containsString("client_secret=app-secret"))
-		assertThat(script.bodies[0], containsString("redirect_uri=cryptomatorfork%3A%2F%2Foauth"))
+		assertThat(script.bodies[0], containsString("redirect_uri=quoinlatch%3A%2F%2Foauth"))
 		assertThat(script.bodies[1], containsString("grant_type=refresh_token"))
 		assertThat(script.urls[0], not(containsString("app-secret")))
 	}

@@ -76,6 +76,9 @@ dependencies {
 	def dependencies = rootProject.ext.dependencies
 	// cryptomator
 	api dependencies.cryptolib
+	api dependencies.bcpg
+	api dependencies.bcprov
+	api dependencies.bcutil
 	api dependencies.dagger
 	api dependencies.timber
 	api dependencies.appcompat

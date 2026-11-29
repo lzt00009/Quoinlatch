@@ -1,9 +1,10 @@
 # Fork notice
 
-This repository is an unofficial fork of [Cryptomator for Android](https://github.com/cryptomator/android) for personal sideloading. It is not published by Skymatic and it is not the official Cryptomator app.
+Quoinlatch is an unofficial modified version of [Cryptomator for Android](https://github.com/cryptomator/android). It is not published by Skymatic GmbH, it is not endorsed by the Cryptomator project, and it is not the official app.
 
-- Upstream commit: `7fbec3200e6a3028b2f4cbeea9dd08554e11e960` (2026-11-26, `Merge pull request #688 from cryptomator/feature/guided-s3`).
-- Android app license: GNU GPLv3. See `LICENSE.txt`. Original copyright and license headers are kept.
-- The launcher name is **Cryptomator fork**. The application id is `org.cryptomator.fork`, so it installs beside the official app (`org.cryptomator`). The Java package names stay `org.cryptomator.*`; Android installs side by side based on the application id. File-provider and documents-provider authorities use that id.
-- cryptolib 2.2.0 is imported, unmodified, under `upstream/cryptolib` (AGPLv3). Cloud access lives in this app, under `data/src/**/cloud`, which is what Cryptomator for Android uses instead of a separate CloudAccess repository.
-- The original project readme is preserved as `UPSTREAM.md`.
+- Upstream commit: `7fbec3200e6a3028b2f4cbeea9dd08554e11e960` (2026-11-26).
+- License of this fork, including new code: GNU GPLv3 only. See `LICENSE.txt` and `NOTICE`. Original copyright and license headers are kept on upstream files. New files add a Quoinlatch copyright under the same GPLv3.
+- This fork does not offer, and cannot offer, Skymatic's commercial license.
+- Launcher name: **Quoinlatch**. Application id: `app.quoinlatch.files`. Java package names remain `org.cryptomator.*` because that is the upstream source layout. Android installs this beside the official app based on the application id.
+- cryptolib 2.2.0 is imported, unmodified, under `upstream/cryptolib` (AGPLv3). The app build uses the Maven artifact `org.cryptomator:cryptolib:2.2.0`. Cloud access lives in this app, under `data/src/**/cloud`.
+- `UPSTREAM.md` is the upstream readme, kept for attribution. Its store links and signing fingerprint describe the original project, not Quoinlatch.

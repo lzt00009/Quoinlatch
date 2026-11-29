@@ -31,6 +31,9 @@ import org.cryptomator.domain.usecases.vault.UnlockToken
 import org.cryptomator.util.crypto.KeyFileMasterkeyCipher
 import org.cryptomator.util.crypto.KeyFileRejectedException
 import org.cryptomator.util.crypto.KeyFileUnlockStore
+import org.cryptomator.util.crypto.OpenPgpKeyFiles
+import org.cryptomator.util.crypto.OpenPgpKeyRingStore
+import org.cryptomator.util.crypto.OpenPgpRejectedException
 import java.io.ByteArrayInputStream
 import java.io.ByteArrayOutputStream
 import java.io.IOException
@@ -43,7 +46,8 @@ class MasterkeyCryptoCloudProvider(
 	private val cloudContentRepository: CloudContentRepository<Cloud, CloudNode, CloudFolder, CloudFile>,  //
 	private val cryptoCloudContentRepositoryFactory: CryptoCloudContentRepositoryFactory,  //
 	private val secureRandom: SecureRandom, //
-	private val keyFileUnlockStore: KeyFileUnlockStore
+	private val keyFileUnlockStore: KeyFileUnlockStore, //
+	private val openPgpKeyRingStore: OpenPgpKeyRingStore
 ) : CryptoCloudProvider {
 
 	@Throws(BackendException::class)
@@ -115,10 +119,12 @@ class MasterkeyCryptoCloudProvider(
 	 * on this device, keyed by a key file the user keeps. The vault in the cloud stays a normal password vault.
 	 */
 	@Throws(BackendException::class)
-	override fun createKeyFileUnlock(vault: Vault, unverifiedVaultConfig: Optional<UnverifiedVaultConfig>, password: CharSequence): ByteArray {
+	override fun createKeyFileUnlock(vault: Vault, unverifiedVaultConfig: Optional<UnverifiedVaultConfig>, password: CharSequence, pgpPassphrase: CharSequence): ByteArray {
 		val vaultId = vault.id ?: throw FatalBackendException("A key file can only be saved for a vault that is already stored")
+		val passphrase = passphraseChars(pgpPassphrase)
 		val keyFile = KeyFileMasterkeyCipher.generateKeyFile(secureRandom)
 		try {
+			val publicKey = publicKeyFor(passphrase)
 			val token = createUnlockToken(vault, unverifiedVaultConfig) as UnlockTokenImpl
 			token.getKeyFile(password).use { masterkey ->
 				val copy = masterkey.encoded.copyOf()
@@ -128,14 +134,81 @@ class MasterkeyCryptoCloudProvider(
 					copy.fill(0)
 				}
 			}
-			return keyFile
+			return OpenPgpKeyFiles.encrypt(keyFile, publicKey, secureRandom)
+		} catch (e: OpenPgpRejectedException) {
+			throw KeyFileUnlockRejectedException()
 		} catch (e: IOException) {
-			keyFile.fill(0)
 			throw FatalBackendException(e)
-		} catch (e: RuntimeException) {
+		} finally {
 			keyFile.fill(0)
-			throw e
+			passphrase.fill('\u0000')
 		}
+	}
+
+	@Throws(BackendException::class)
+	override fun importOpenPgpKey(armoredSecretKey: ByteArray, pgpPassphrase: CharSequence) {
+		if (!OpenPgpKeyFiles.isSecretKey(armoredSecretKey)) {
+			throw KeyFileUnlockRejectedException()
+		}
+		val passphrase = passphraseChars(pgpPassphrase)
+		try {
+			OpenPgpKeyFiles.requireUnlockable(armoredSecretKey, passphrase)
+			openPgpKeyRingStore.save(OpenPgpKeyFiles.KeyMaterial(armoredSecretKey.copyOf(), OpenPgpKeyFiles.publicKeyFromSecret(armoredSecretKey)))
+		} catch (e: OpenPgpRejectedException) {
+			throw KeyFileUnlockRejectedException()
+		} catch (e: IOException) {
+			throw FatalBackendException(e)
+		} finally {
+			passphrase.fill('\u0000')
+		}
+	}
+
+	@Throws(BackendException::class, IOException::class, OpenPgpRejectedException::class)
+	private fun publicKeyFor(passphrase: CharArray): ByteArray {
+		if (!openPgpKeyRingStore.exists()) {
+			val material = OpenPgpKeyFiles.generate(passphrase, secureRandom)
+			openPgpKeyRingStore.save(material)
+			return material.publicKeyArmor
+		}
+		val secret = openPgpKeyRingStore.secretKey() ?: throw KeyFileUnlockUnavailableException()
+		try {
+			OpenPgpKeyFiles.requireUnlockable(secret, passphrase)
+			return openPgpKeyRingStore.publicKey()
+		} finally {
+			secret.fill(0)
+		}
+	}
+
+	@Throws(BackendException::class)
+	private fun unwrapKeyFile(keyFile: ByteArray, pgpPassphrase: CharSequence): ByteArray {
+		if (!OpenPgpKeyFiles.isArmoredMessage(keyFile)) {
+			return keyFile.copyOf()
+		}
+		val secret = try {
+			openPgpKeyRingStore.secretKey()
+		} catch (e: IOException) {
+			throw FatalBackendException(e)
+		} ?: throw KeyFileUnlockUnavailableException()
+		val passphrase = passphraseChars(pgpPassphrase)
+		try {
+			return OpenPgpKeyFiles.decrypt(keyFile, secret, passphrase)
+		} catch (e: OpenPgpRejectedException) {
+			throw KeyFileUnlockRejectedException()
+		} finally {
+			passphrase.fill('\u0000')
+			secret.fill(0)
+		}
+	}
+
+	private fun passphraseChars(passphrase: CharSequence): CharArray {
+		val chars = CharArray(passphrase.length)
+		for (i in passphrase.indices) {
+			chars[i] = passphrase[i]
+		}
+		if (chars.isEmpty()) {
+			throw KeyFileUnlockRejectedException()
+		}
+		return chars
 	}
 
 	override fun removeKeyFileUnlock(vault: Vault) {
@@ -143,19 +216,22 @@ class MasterkeyCryptoCloudProvider(
 	}
 
 	@Throws(BackendException::class)
-	override fun unlockWithKeyFile(vault: Vault, unverifiedVaultConfig: Optional<UnverifiedVaultConfig>, keyFile: ByteArray, cancelledFlag: Flag): Vault {
+	override fun unlockWithKeyFile(vault: Vault, unverifiedVaultConfig: Optional<UnverifiedVaultConfig>, keyFile: ByteArray, pgpPassphrase: CharSequence, cancelledFlag: Flag): Vault {
 		val vaultId = vault.id ?: throw KeyFileUnlockUnavailableException()
 		val wrapped = try {
 			keyFileUnlockStore.load(vaultId)
 		} catch (e: IOException) {
 			throw FatalBackendException(e)
 		} ?: throw KeyFileUnlockUnavailableException()
+		val wrapKey = unwrapKeyFile(keyFile, pgpPassphrase)
 		val masterkeyBytes = try {
-			KeyFileMasterkeyCipher.unwrap(wrapped, keyFile)
+			KeyFileMasterkeyCipher.unwrap(wrapped, wrapKey)
 		} catch (e: KeyFileRejectedException) {
 			throw KeyFileUnlockRejectedException()
 		} catch (e: IllegalArgumentException) {
 			throw KeyFileUnlockRejectedException()
+		} finally {
+			wrapKey.fill(0)
 		}
 		return try {
 			val token = createUnlockToken(vault, unverifiedVaultConfig) as UnlockTokenImpl

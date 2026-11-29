@@ -187,7 +187,7 @@
 			<intent-filter>
 				<data
 					android:host="oauth"
-					android:scheme="cryptomatorfork" />
+					android:scheme="quoinlatch" />
 
 				<action android:name="android.intent.action.VIEW" />
 
@@ -233,7 +233,7 @@
 
 				<data
 					android:host="*"
-					android:scheme="cryptomatorfork" />
+					android:scheme="quoinlatch" />
 			</intent-filter>
 		</activity>
 

@@ -8,6 +8,7 @@ import org.cryptomator.domain.CloudType
 import org.cryptomator.domain.Vault
 import org.cryptomator.domain.repository.CloudContentRepository
 import org.cryptomator.util.crypto.KeyFileUnlockStore
+import org.cryptomator.util.crypto.OpenPgpKeyRingStore
 import java.io.File
 import org.junit.jupiter.api.Assertions.assertFalse
 import org.junit.jupiter.api.Assertions.assertSame
@@ -20,7 +21,7 @@ import org.mockito.kotlin.whenever
 class CryptoCloudFactoryTest {
 
 	private val repositoryFactory: CryptoCloudContentRepositoryFactory = mock()
-	private val inTest = CryptoCloudFactory(mock<CloudContentRepository<Cloud, CloudNode, CloudFolder, CloudFile>>(), repositoryFactory, KeyFileUnlockStore(File(System.getProperty("java.io.tmpdir"))))
+	private val inTest = CryptoCloudFactory(mock<CloudContentRepository<Cloud, CloudNode, CloudFolder, CloudFile>>(), repositoryFactory, KeyFileUnlockStore(File(System.getProperty("java.io.tmpdir"))), OpenPgpKeyRingStore(File(System.getProperty("java.io.tmpdir"))))
 	private val stored = Vault.aVault().withId(1L).withName("vault").withPath("/vault").withCloud(cloud()).withPosition(0).build()
 
 	@Test

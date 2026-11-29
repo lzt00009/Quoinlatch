@@ -31,7 +31,7 @@ def getVersionCode = { ->
 
 allprojects {
 	ext {
-		androidApplicationId = 'org.cryptomator.fork'
+		androidApplicationId = 'app.quoinlatch.files'
 		androidVersionCode = getVersionCode() // must be getVersionCode(). only at release tag set the actual value
 		androidVersionName = '3.1.0-SNAPSHOT'
 	}

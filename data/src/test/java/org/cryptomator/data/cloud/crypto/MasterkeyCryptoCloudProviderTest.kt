@@ -28,6 +28,7 @@ import org.cryptomator.domain.usecases.ProgressAware
 import org.cryptomator.domain.usecases.cloud.DataSource
 import org.cryptomator.domain.usecases.vault.UnlockToken
 import org.cryptomator.util.crypto.KeyFileUnlockStore
+import org.cryptomator.util.crypto.OpenPgpKeyRingStore
 import java.nio.file.Files
 import org.hamcrest.CoreMatchers
 import org.hamcrest.MatcherAssert
@@ -89,7 +90,7 @@ internal class MasterkeyCryptoCloudProviderTest {
 		val key = ByteArray(Masterkey.SUBKEY_LEN_BYTES + Masterkey.SUBKEY_LEN_BYTES)
 		doNothing().whenever(secureRandom).nextBytes(key)
 
-		inTest = spy(MasterkeyCryptoCloudProvider(cloudContentRepository, cryptoCloudContentRepositoryFactory, secureRandom, KeyFileUnlockStore(Files.createTempDirectory("keyfile").toFile())))
+		inTest = spy(MasterkeyCryptoCloudProvider(cloudContentRepository, cryptoCloudContentRepositoryFactory, secureRandom, KeyFileUnlockStore(Files.createTempDirectory("keyfile").toFile()), OpenPgpKeyRingStore(Files.createTempDirectory("openpgp").toFile())))
 	}
 
 	@Test

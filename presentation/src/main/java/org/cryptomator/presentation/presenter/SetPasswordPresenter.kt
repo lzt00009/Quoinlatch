@@ -18,9 +18,14 @@ class SetPasswordPresenter @Inject constructor( //
 		return setOf(createNewVaultWorkflow)
 	}
 
-	fun validatePasswords(password: String, passwordRetyped: String, createKeyFile: Boolean = false) {
+	fun validatePasswords(password: String, passwordRetyped: String, createKeyFile: Boolean = false, pgpPassphrase: String = "") {
+		if (createKeyFile && pgpPassphrase.isEmpty()) {
+			view?.showMessage(R.string.screen_set_password_pgp_passphrase_empty)
+			return
+		}
 		if (valid(password, passwordRetyped)) {
 			createNewVaultWorkflow.setCreateKeyFile(createKeyFile)
+			createNewVaultWorkflow.setPgpPassphrase(pgpPassphrase)
 			finishWithResult(password)
 		}
 	}

@@ -1,0 +1,39 @@
+Quoinlatch
+Copyright (C) 2026 Quoinlatch contributors
+
+This program is free software: you can redistribute it and/or modify
+it under the terms of the GNU General Public License as published by
+the Free Software Foundation, either version 3 of the License, or
+(at your option) any later version.
+
+This program is distributed in the hope that it will be useful,
+but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+GNU General Public License for more details.
+
+You should have received a copy of the GNU General Public License
+along with this program. If not, see <https://www.gnu.org/licenses/>.
+
+Quoinlatch is an unofficial modified version of Cryptomator for Android.
+It is not affiliated with, endorsed by, or supported by Skymatic GmbH
+or the Cryptomator project. "Cryptomator" and the Cryptomator logo are
+trademarks of their owners. This program does not grant, and does not
+claim, any commercial license from Skymatic.
+
+The upstream work this fork is based on is cryptomator/android at
+commit 7fbec3200e6a3028b2f4cbeea9dd08554e11e960, licensed under the
+GNU GPLv3. Upstream copyright notices and license headers are kept.
+New files added for this fork are marked with a Quoinlatch copyright
+and are also licensed under the GNU GPLv3 only.
+
+cryptolib 2.2.0 is included, unmodified, under upstream/cryptolib.
+That library is licensed under the GNU AGPLv3 by its copyright holders.
+See upstream/cryptolib/LICENSE.txt. The Android build also uses the
+published Maven artifact org.cryptomator:cryptolib:2.2.0.
+
+OpenPGP support uses Bouncy Castle (MIT-style Bouncy Castle licence,
+with Apache-2.0 code in the OpenPGP bzip helper). See
+https://www.bouncycastle.org/about/license/
+
+Corresponding source for a binary of this program is this repository
+at the commit that produced that binary.

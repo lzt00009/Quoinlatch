@@ -146,11 +146,20 @@ public class CreateNewVaultWorkflow extends Workflow<CreateNewVaultWorkflow.Stat
 		String password;
 		CloudFolder location;
 		boolean createKeyFile;
+		String pgpPassphrase;
 
 	}
 
 	public void setCreateKeyFile(boolean createKeyFile) {
 		state().createKeyFile = createKeyFile;
+	}
+
+	public void setPgpPassphrase(String pgpPassphrase) {
+		state().pgpPassphrase = pgpPassphrase;
+	}
+
+	public String pgpPassphrase() {
+		return state().pgpPassphrase;
 	}
 
 	public boolean consumeCreateKeyFile() {
@@ -165,6 +174,7 @@ public class CreateNewVaultWorkflow extends Workflow<CreateNewVaultWorkflow.Stat
 
 	public void clearPassword() {
 		state().password = null;
+		state().pgpPassphrase = null;
 	}
 
 }

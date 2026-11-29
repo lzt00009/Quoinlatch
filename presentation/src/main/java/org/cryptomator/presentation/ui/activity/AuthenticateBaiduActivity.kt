@@ -80,7 +80,7 @@ class AuthenticateBaiduActivity : BaseActivity<ActivityLayoutBinding>(ActivityLa
 
 	private fun handleRedirect(intent: Intent) {
 		intent.data?.let {
-			if (it.scheme == "cryptomatorfork" && it.host == "oauth") {
+			if (it.scheme == "quoinlatch" && it.host == "oauth") {
 				oAuthResultReceived = true
 				val code = it.getQueryParameter("code")
 				if (code != null && it.getQueryParameter("state") == oAuthState) {

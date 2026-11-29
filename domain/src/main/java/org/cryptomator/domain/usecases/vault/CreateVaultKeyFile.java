@@ -16,15 +16,17 @@ class CreateVaultKeyFile {
 	private final Vault vault;
 	private final Optional<UnverifiedVaultConfig> unverifiedVaultConfig;
 	private final String password;
+	private final String pgpPassphrase;
 
-	public CreateVaultKeyFile(CloudRepository cloudRepository, @Parameter Vault vault, @Parameter Optional<UnverifiedVaultConfig> unverifiedVaultConfig, @Parameter String password) {
+	public CreateVaultKeyFile(CloudRepository cloudRepository, @Parameter Vault vault, @Parameter Optional<UnverifiedVaultConfig> unverifiedVaultConfig, @Parameter String password, @Parameter String pgpPassphrase) {
 		this.cloudRepository = cloudRepository;
 		this.vault = vault;
 		this.unverifiedVaultConfig = unverifiedVaultConfig;
 		this.password = password;
+		this.pgpPassphrase = pgpPassphrase;
 	}
 
 	public byte[] execute() throws BackendException {
-		return cloudRepository.createKeyFileUnlock(vault, unverifiedVaultConfig, password);
+		return cloudRepository.createKeyFileUnlock(vault, unverifiedVaultConfig, password, pgpPassphrase);
 	}
 }

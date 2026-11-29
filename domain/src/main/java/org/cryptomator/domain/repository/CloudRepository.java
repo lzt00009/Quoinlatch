@@ -50,10 +50,12 @@ public interface CloudRepository {
 	 *
 	 * @return the new key file bytes. The caller must hand them to the user and then wipe the array.
 	 */
-	byte[] createKeyFileUnlock(Vault vault, Optional<UnverifiedVaultConfig> unverifiedVaultConfig, CharSequence password) throws BackendException;
+	byte[] createKeyFileUnlock(Vault vault, Optional<UnverifiedVaultConfig> unverifiedVaultConfig, CharSequence password, CharSequence pgpPassphrase) throws BackendException;
+
+	void importOpenPgpKey(byte[] armoredSecretKey, CharSequence pgpPassphrase) throws BackendException;
 
 	void removeKeyFileUnlock(Vault vault) throws BackendException;
 
-	Cloud unlockWithKeyFile(Vault vault, Optional<UnverifiedVaultConfig> unverifiedVaultConfig, byte[] keyFile, Flag cancelledFlag) throws BackendException;
+	Cloud unlockWithKeyFile(Vault vault, Optional<UnverifiedVaultConfig> unverifiedVaultConfig, byte[] keyFile, CharSequence pgpPassphrase, Flag cancelledFlag) throws BackendException;
 
 }

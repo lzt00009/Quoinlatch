@@ -3,6 +3,7 @@ package org.cryptomator.data.cloud.crypto;
 import android.content.Context;
 
 import org.cryptomator.util.crypto.KeyFileUnlockStore;
+import org.cryptomator.util.crypto.OpenPgpKeyRingStore;
 
 import java.io.File;
 
@@ -30,6 +31,12 @@ public class CryptorsModule {
 	@Provides
 	public KeyFileUnlockStore provideKeyFileUnlockStore(Context context) {
 		return new KeyFileUnlockStore(new File(context.getFilesDir(), "keyfile-unlock"));
+	}
+
+	@Singleton
+	@Provides
+	public OpenPgpKeyRingStore provideOpenPgpKeyRingStore(Context context) {
+		return new OpenPgpKeyRingStore(new File(context.getFilesDir(), "openpgp"));
 	}
 
 }

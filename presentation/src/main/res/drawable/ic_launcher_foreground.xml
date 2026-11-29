@@ -3,11 +3,14 @@
 	android:height="108dp"
 	android:viewportWidth="108"
 	android:viewportHeight="108">
+	<!-- Corner stone (quoin) and a latch bar. Original mark, not a cloud or padlock. -->
 	<path
-		android:fillColor="#1F4B99"
-		android:fillType="evenOdd"
-		android:pathData="M54,28a14,14 0,1 0,0.1 0zM54,36a6,6 0,1 0,-0.1 0z" />
+		android:fillColor="#C4784A"
+		android:pathData="M30,34h28v8h-20v20h-8z" />
 	<path
-		android:fillColor="#1F4B99"
-		android:pathData="M52,54h6v24h-6zM58,64h12v4h-12zM58,72h8v4h-8z" />
+		android:fillColor="#243044"
+		android:pathData="M46,48h32v8h-32z" />
+	<path
+		android:fillColor="#243044"
+		android:pathData="M68,44h8v16h-8z" />
 </vector>

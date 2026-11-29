@@ -7,7 +7,7 @@ package org.cryptomator.util;
 public final class BaiduOAuthContract {
 
 	public static final String AUTHORIZE_URL = "https://openapi.baidu.com/oauth/2.0/authorize";
-	public static final String REDIRECT_URI = "cryptomatorfork://oauth";
+	public static final String REDIRECT_URI = "quoinlatch://oauth";
 	public static final String SCOPE = "basic,netdisk";
 
 	private BaiduOAuthContract() {

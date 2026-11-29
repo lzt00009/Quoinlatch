@@ -713,6 +713,7 @@ class VaultListPresenter @Inject constructor( //
 			.withVault(createdVault.vault) //
 			.andUnverifiedVaultConfig(Optional.absent()) //
 			.andPassword(password) //
+			.andPgpPassphrase(createNewVaultWorkflow.pgpPassphrase().orEmpty()) //
 			.run(object : DefaultResultHandler<ByteArray>() {
 				override fun onSuccess(keyFile: ByteArray) {
 					createNewVaultWorkflow.clearPassword()

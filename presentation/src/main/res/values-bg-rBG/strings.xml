@@ -9,7 +9,7 @@
 	<string name="error_no_network_connection">Няма връзка с мрежата</string>
 	<string name="error_invalid_passphrase">Грешна парола</string>
 	<string name="error_file_or_folder_exists">Файлът или папката вече съществува.</string>
-	<string name="error_vault_version_not_supported">Хранилище версия %1$s не се поддържа. Това хранилище е създадено с различна версия на Cryptomator.</string>
+	<string name="error_vault_version_not_supported">Хранилище версия %1$s не се поддържа. Това хранилище е създадено с различна версия на Quoinlatch.</string>
 	<string name="error_vault_config_file_missing_due_to_format_999">Файлът %1$s липсва в папката на хранилището. Уверете се, че файлът се намира в папката на хранилището в облака.</string>
 	<string name="error_vault_already_exists">Хранилището вече съществува.</string>
 	<string name="error_no_such_file">Файлът не съществува.</string>
@@ -42,10 +42,10 @@
 	<string name="cloud_names_local_storage">Местно хранилище</string>
 	<!-- # permission -->
 	<!-- ## permission messages -->
-	<string name="permission_message_export_file">За да експортира файлове Криптоматор иска достъп до местното хранилище</string>
-	<string name="permission_message_upload_file">За да качва файлове Криптоматор иска достъп до местното хранилище</string>
-	<string name="permission_message_share_file">За да споделя файлове Криптоматор иска достъп до местното хранилище</string>
-	<string name="permission_revoked_re_request_permission">Криптоматор е загубил достъпа до тук. За да го възстановите изберете папката отново.</string>
+	<string name="permission_message_export_file">За да експортира файлове Quoinlatch иска достъп до местното хранилище</string>
+	<string name="permission_message_upload_file">За да качва файлове Quoinlatch иска достъп до местното хранилище</string>
+	<string name="permission_message_share_file">За да споделя файлове Quoinlatch иска достъп до местното хранилище</string>
+	<string name="permission_revoked_re_request_permission">Quoinlatch е загубил достъпа до тук. За да го възстановите изберете папката отново.</string>
 	<string name="snack_bar_action_title_settings">Настройки</string>
 	<string name="snack_bar_action_title_search">Търсене</string>
 	<string name="snack_bar_action_title_search_previous">Назад</string>
@@ -61,7 +61,7 @@
 	<string name="snack_bar_cryptomator_variants_hint">Облакът не е в списъка?</string>
 	<!-- # screens -->
 	<!-- # screen: vault list -->
-	<string name="screen_vault_list_actions_title">Добавяне в Криптоматор</string>
+	<string name="screen_vault_list_actions_title">Добавяне в Quoinlatch</string>
 	<string name="screen_vault_list_action_create_new_vault">Ново хранилище</string>
 	<string name="screen_vault_list_action_add_existing_vault">Добавяне на съществуващо хранилище</string>
 	<string name="screen_vault_list_vault_action_delete">Премахване</string>
@@ -187,7 +187,7 @@
 	<string name="screen_settings_section_auto_photo_upload_only_wifi_toggle">Качване само през безжична мрежа</string>
 	<string name="screen_settings_section_auto_photo_upload_including_videos">Качване на видео</string>
 	<string name="screen_settings_auto_photo_upload_title">Запазване на качваните файлове в&#8230;</string>
-	<string name="screen_settings_website_label">Страница на Криптоматор</string>
+	<string name="screen_settings_website_label">Страница на Quoinlatch</string>
 	<string name="screen_settings_facebook_label">Харесайте ни във Фейсбук</string>
 	<string name="screen_settings_section_legal">Правни въпроси</string>
 	<string name="screen_settings_licenses_label">Лицензи</string>
@@ -217,11 +217,11 @@
 	<string name="screen_authenticate_auth_authentication_failed">%1$s не може да бъде удостоветен.</string>
 	<string name="screen_update_pcloud_connections_title">Обновяване на даните за вход в pCloud</string>
 	<!-- ## screen: cryptomator app variants -->
-	<string name="screen_cryptomator_variants_title">Варианти на Криптоматор</string>
+	<string name="screen_cryptomator_variants_title">Варианти на Quoinlatch</string>
 	<string name="screen_cryptomator_variants_lite_title">Основно хранилище на F-Droid</string>
 	<string name="screen_cryptomator_variants_lite_install">Инсталиране</string>
-	<string name="screen_cryptomator_variants_fdroid_title">Хранилище на Криптоматор за F-Droid</string>
-	<string name="screen_cryptomator_variants_fdroid_add_repo_hint">Добавете хранилището на Криптоматор към F-Droid.</string>
+	<string name="screen_cryptomator_variants_fdroid_title">Хранилище на Quoinlatch за F-Droid</string>
+	<string name="screen_cryptomator_variants_fdroid_add_repo_hint">Добавете хранилището на Quoinlatch към F-Droid.</string>
 	<string name="screen_cryptomator_variants_fdroid_add_repo">Добавяне</string>
 	<string name="screen_cryptomator_variants_website_title">Страница в интернет</string>
 	<string name="screen_cryptomator_variants_website_description">Съдържа собственически зависимости.</string>

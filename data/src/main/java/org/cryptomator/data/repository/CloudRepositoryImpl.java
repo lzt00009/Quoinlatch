@@ -147,8 +147,13 @@ class CloudRepositoryImpl implements CloudRepository {
 	}
 
 	@Override
-	public byte[] createKeyFileUnlock(Vault vault, Optional<UnverifiedVaultConfig> unverifiedVaultConfig, CharSequence password) throws BackendException {
-		return cryptoCloudFactory.createKeyFileUnlock(vault, unverifiedVaultConfig, password);
+	public byte[] createKeyFileUnlock(Vault vault, Optional<UnverifiedVaultConfig> unverifiedVaultConfig, CharSequence password, CharSequence pgpPassphrase) throws BackendException {
+		return cryptoCloudFactory.createKeyFileUnlock(vault, unverifiedVaultConfig, password, pgpPassphrase);
+	}
+
+	@Override
+	public void importOpenPgpKey(byte[] armoredSecretKey, CharSequence pgpPassphrase) throws BackendException {
+		cryptoCloudFactory.importOpenPgpKey(armoredSecretKey, pgpPassphrase);
 	}
 
 	@Override
@@ -157,8 +162,8 @@ class CloudRepositoryImpl implements CloudRepository {
 	}
 
 	@Override
-	public Cloud unlockWithKeyFile(Vault vault, Optional<UnverifiedVaultConfig> unverifiedVaultConfig, byte[] keyFile, Flag cancelledFlag) throws BackendException {
-		Vault unlocked = cryptoCloudFactory.unlockWithKeyFile(vault, unverifiedVaultConfig, keyFile, cancelledFlag);
+	public Cloud unlockWithKeyFile(Vault vault, Optional<UnverifiedVaultConfig> unverifiedVaultConfig, byte[] keyFile, CharSequence pgpPassphrase, Flag cancelledFlag) throws BackendException {
+		Vault unlocked = cryptoCloudFactory.unlockWithKeyFile(vault, unverifiedVaultConfig, keyFile, pgpPassphrase, cancelledFlag);
 		return decryptedViewOf(unlocked);
 	}
 

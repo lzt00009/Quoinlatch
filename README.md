@@ -1,84 +1,90 @@
-# Cryptomator fork
+# Quoinlatch
 
-Unofficial personal fork of Cryptomator for Android. It keeps the GPLv3 license and the Cryptomator copyright. It is not the official app. See [FORK.md](FORK.md).
+Unofficial GPLv3 file-encryption app for Android. It is a modified version of [Cryptomator for Android](https://github.com/cryptomator/android) at commit `7fbec3200e6a3028b2f4cbeea9dd08554e11e960`.
 
-The fork adds two things:
+Quoinlatch is not affiliated with, endorsed by, or supported by Skymatic GmbH or the Cryptomator project. It is not the official app. This repository is licensed only under the GNU GPLv3 (see `LICENSE.txt` and `NOTICE`). It is not offered under any commercial license, and it does not grant one. There is no warranty, to the extent permitted by law.
 
-- an optional **key file** unlock that sits beside the vault password
-- **Baidu Netdisk** (百度网盘) as a cloud location, next to Dropbox, Google Drive, OneDrive, WebDAV, and S3
+The installed application id is `app.quoinlatch.files`. Java package names in the upstream source still start with `org.cryptomator` because that is the structure of the code this fork modifies. The launcher name, icon, and notification channel are Quoinlatch.
 
-## Install the APK
+## Build
 
-The sideload build is the `apkstore` flavor (the same flavor upstream uses for a directly installed APK).
-
-Debug, signed with the debug key that is already in the tree:
-
-```bash
-./gradlew assembleApkstoreDebug
-```
-
-The APK is written to:
-
-`presentation/build/outputs/apk/apkstore/debug/presentation-apkstore-debug.apk`
-
-Release, signed with a dedicated keystore that is not committed:
-
-```bash
-keytool -genkeypair -keystore signing/cryptomator-fork-release.jks \
-  -alias cryptomator-fork -keyalg RSA -keysize 2048 -validity 10000 \
-  -storepass cryptomator-fork -keypass cryptomator-fork \
-  -dname "CN=Cryptomator fork, OU=Personal, O=Unofficial fork, C=US"
-./gradlew assembleApkstoreRelease
-```
-
-`signing/` is gitignored. The default store and key password is `cryptomator-fork`. Override it with Gradle properties `RELEASE_STORE_PASSWORD` and `RELEASE_KEY_PASSWORD` if you change the keystore. That password is only useful together with the keystore file on your machine.
-
-On the phone, allow installs from your file manager and open the APK. The app appears as **Cryptomator fork** and can sit next to the official Cryptomator app.
-
-`assembleDebug` builds every product flavor (Play, F-Droid, lite, and the sideload flavor). The APK to install for personal use is the apkstore one above.
-
-Build requirements are the upstream ones: JDK 21, Android SDK 37, build-tools 37.0.0. Put the SDK location in `local.properties`:
+Requirements: JDK 21, Android SDK platform 37, build-tools 37.0.0. Put the SDK path in `local.properties` (gitignored):
 
 ```
 sdk.dir=/path/to/android-sdk
 ```
 
-## Key file unlock
+```bash
+./gradlew assembleApkstoreDebug
+./gradlew assembleApkstoreRelease
+```
 
-A Cryptomator vault is still created with a password. That writes the normal `masterkey.cryptomator` and `vault.cryptomator` files. Official Cryptomator opens the vault with that password. This option does not replace or weaken that encryption.
+Debug APK:
 
-On the set-password screen you can check **Also create a key file unlock on this device**. After the vault exists, the app generates a 32-byte key file and asks you to save it somewhere you choose (for example local storage or a password manager). The same action is on the unlock screen: type the password and tap **Save a key file for this device**.
+`presentation/build/outputs/apk/apkstore/debug/presentation-apkstore-debug.apk`
 
-What is stored on the phone, and only on the phone, is an AES-256-GCM encryption of the raw 64-byte masterkey. The wrapping key is HKDF-SHA256 of the key file. The file is `keyfile-unlock/<vault id>.wrap` in the app's private files directory. The key file and the wrap are not written into the vault and are not uploaded.
+Release APK (signed only when you supply a keystore that is not committed):
 
-Later, **Unlock with key file** reads the file you saved and unwraps that on-device copy. A wrong file is rejected. Nothing about the key file or the masterkey is written to the log.
+```bash
+keytool -genkeypair -keystore signing/quoinlatch-release.jks \
+  -alias quoinlatch -keyalg RSA -keysize 2048 -validity 10000 \
+  -storepass "$RELEASE_STORE_PASSWORD" -keypass "$RELEASE_KEY_PASSWORD" \
+  -dname "CN=Quoinlatch, OU=Unofficial, O=Quoinlatch, C=US"
+export RELEASE_STORE_PASSWORD=...
+export RELEASE_KEY_PASSWORD=...
+./gradlew assembleApkstoreRelease
+```
 
-Compatibility:
+`signing/`, `*.jks`, `.env`, and `local.properties` are gitignored. Do not commit a keystore or a password.
 
-- The vault in the cloud stays a normal password vault. Official Cryptomator unlocks it with the password or the recovery key. It does not know about the key file.
-- The key file by itself, on another phone or in the official app, does not unlock the vault. The wrap never leaves this device.
-- Changing the vault password does not rotate the raw masterkey, so an existing key file keeps working.
-- Hub vaults do not get a key file. This is only for password vaults.
-- If you forget the password, this fork can still unlock on the device that has the wrap, using the key file. The official app cannot. Use the recovery key shown at creation if you need a portable backup the official app understands.
+The APKs from `assembleApkstoreDebug` and `assembleApkstoreRelease` are the sideload builds. Their corresponding source is this repository at the commit you built.
 
-## Baidu Netdisk
+## Cloud locations
 
-Baidu is a normal cloud location: sign in, then list, create, upload, download, rename, and delete vault files through Baidu's open-platform OAuth and the xpan / PCS APIs.
+The apkstore build shows every cloud family already implemented upstream, plus Baidu Netdisk:
 
-1. Create an application at [pan.baidu.com open platform](https://pan.baidu.com/union/console/applist) (also documented from open.baidu.com).
-2. Register this redirect URI exactly: `cryptomatorfork://oauth`
-3. Copy `.env.example` to `.env` and set `BAIDU_APP_KEY` and `BAIDU_SECRET_KEY` from that application. You can also export the same names in the environment. They are compiled into `BuildConfig` and are not committed.
-4. Rebuild the APK. Sign-in stays disabled until those values are present. The secret is required because Baidu's token endpoint is a confidential-client exchange; it ends up in the APK you build for yourself.
+- Local storage
+- WebDAV, including the upstream presets (Nextcloud, ownCloud, and the others)
+- S3, including the upstream presets
+- Google Drive
+- Dropbox
+- OneDrive
+- SharePoint
+- pCloud
+- Box
+- Baidu Netdisk
 
-The in-app sign-in opens `https://openapi.baidu.com/oauth/2.0/authorize` with scope `basic,netdisk` and exchanges the code at `https://openapi.baidu.com/oauth/2.0/token`. File calls use `https://pan.baidu.com/rest/2.0/xpan` (list, create, filemanager rename/move/delete, precreate, create) and `https://d.pcs.baidu.com/rest/2.0/pcs/superfile2` (upload parts). Downloads follow the `filemetas` dlink and send `User-Agent: pan.baidu.com` on that download only, which the dlink endpoint requires. Access tokens are not passed through the debug HTTP logger.
+No new cloud protocol was added beyond Baidu, which was added in this fork. F-Droid and Accrescent flavors still omit Google Drive, and the lite flavor still omits API-key clouds. That matches upstream. The sideload apkstore flavor does not.
 
-Most Baidu open-platform apps can only see `/apps/<your app name>/`. Put the vault in that directory if listing the drive root is rejected. Tokens are encrypted with the same on-device credential store the other clouds use.
+Each OAuth provider needs an application that you register yourself. Copy `.env.example` to `.env` and fill in only your own client id and secret. Nothing in this tree is a production client id or secret from Cryptomator or Skymatic. Live sign-in stays disabled until those values are present at build time.
 
-The cloud client is covered by `BaiduApiTest`, which checks the OAuth, list, folder, upload, download, rename, and delete requests against the documented API without live credentials.
+Register the Baidu redirect URI exactly: `quoinlatch://oauth`
+
+Provider terms still apply to your own API app. Brand rules for Dropbox, Google, Microsoft, Box, pCloud, and Baidu forbid presenting your client as the official client of that provider. This fork does not ship their logos as if Quoinlatch were that provider. I did not find a clause that flatly bans an unofficial client which uses the developer's own registered app; that is not a legal opinion, and you should read the current developer terms before publishing a client.
+
+## Key file and OpenPGP
+
+Creating a vault still asks for a password and still writes a normal `masterkey.cryptomator` and `vault.cryptomator`. The password KDF is unchanged. An official Cryptomator app can open the vault with the password or the recovery key.
+
+Optionally, you can also save an OpenPGP key file:
+
+1. The app keeps an AES-256-GCM wrap of the raw masterkey on this device only. That wrap is the earlier device key-file layer.
+2. The file you save is an OpenPGP message (AES-256, integrity protected) of the 32-byte secret that opens that wrap. It is encrypted to an RSA-3072 key.
+3. The secret key is generated on the device, or imported, and is itself encrypted with the passphrase you choose. It is stored only in the app's private files.
+4. Unlocking with the key file requires that passphrase-protected private key. A wrong passphrase or a wrong file is rejected. Key material is not logged.
+
+Hub vaults do not get this option. If you only have the key file and the private key, you still need the on-device wrap; the password remains the portable secret that official Cryptomator understands.
+
+The OpenPGP code uses Bouncy Castle `bcpg-jdk18on` 1.78.1 (Bouncy Castle licence, which is MIT-style, plus Apache-2.0 for its bzip helper).
 
 ## Tests
 
 ```bash
-./gradlew :util:testApkstoreDebugUnitTest --tests org.cryptomator.util.crypto.KeyFileMasterkeyCipherTest
+./gradlew :util:testApkstoreDebugUnitTest --tests org.cryptomator.util.crypto.KeyFileMasterkeyCipherTest --tests org.cryptomator.util.crypto.OpenPgpKeyFilesTest
 ./gradlew :data:testApkstoreDebugUnitTest --tests org.cryptomator.data.cloud.baidu.BaiduApiTest
+./gradlew :presentation:testApkstoreDebugUnitTest --tests org.cryptomator.presentation.model.ApkstoreCloudCatalogTest
 ```
+
+## Modified version
+
+Under GPLv3 section 5, this is a modified version of Cryptomator for Android. Changes include the name and icon, the Baidu cloud provider, the on-device key-file wrap, and the OpenPGP key-file layer. Upstream files keep their original license headers. New files carry a Quoinlatch copyright and the GPLv3.

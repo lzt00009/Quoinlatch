@@ -72,7 +72,7 @@ class SettingsPresenter @Inject internal constructor(
 
 	private fun sendErrorReport(attachment: File) {
 		EmailBuilder.anEmail() //
-			.to("support@cryptomator.org") //
+			.to(null) // this unofficial build does not send reports to the upstream project
 			.withSubject(context().getString(R.string.error_report_subject)) //
 			.withBody(errorReportEmailBody()) //
 			.attach(attachment) //
@@ -102,7 +102,7 @@ class SettingsPresenter @Inject internal constructor(
 			.append("### ").append(context().getString(R.string.error_report_section_summary)).append('\n') //
 			.append(context().getString(R.string.error_report_summary_description)).append("\n\n") //
 			.append("### ").append(context().getString(R.string.error_report_section_device)).append("\n") //
-			.append("Cryptomator v").append(BuildConfig.VERSION_NAME).append(" (").append(BuildConfig.VERSION_CODE).append(") ").append(variant).append("\n") //
+			.append("Quoinlatch v").append(BuildConfig.VERSION_NAME).append(" (").append(BuildConfig.VERSION_CODE).append(") ").append(variant).append("\n") //
 			.append("Android ").append(Build.VERSION.RELEASE).append(" / API").append(Build.VERSION.SDK_INT).append("\n") //
 			.append("Device ").append(Build.MODEL) //
 			.toString()

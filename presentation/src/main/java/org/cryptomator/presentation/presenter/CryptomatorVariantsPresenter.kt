@@ -30,28 +30,24 @@ class CryptomatorVariantsPresenter @Inject constructor(
 	private val fDroidPackageName = "org.fdroid.fdroid"
 
 	fun onInstallMainFDroidVariantClicked() {
-		context().packageManager.getLaunchIntentForPackage(fDroidPackageName)?.let {
-			it.data = Uri.parse("https://f-droid.org/packages/org.cryptomator.light")
-			context().startActivity(it)
-		} ?: Toast.makeText(context(), R.string.error_interact_with_fdroid_but_fdroid_missing, Toast.LENGTH_SHORT).show()
+		notThisBuild()
 	}
 
 	fun onAddRepoClicked() {
-		context().packageManager.getLaunchIntentForPackage(fDroidPackageName)?.let {
-			it.data = Uri.parse("https://static.cryptomator.org/android/fdroid/repo?fingerprint=F7C3EC3B0D588D3CB52983E9EB1A7421C93D4339A286398E71D7B651E8D8ECDD")
-			context().startActivity(it)
-		} ?: Toast.makeText(context(), R.string.error_interact_with_fdroid_but_fdroid_missing, Toast.LENGTH_SHORT).show()
+		notThisBuild()
 	}
 
 	fun onInstallFDroidVariantClicked() {
-		context().packageManager.getLaunchIntentForPackage(fDroidPackageName)?.let {
-			it.data = Uri.parse("https://f-droid.org/packages/org.cryptomator")
-			context().startActivity(it)
-		} ?: Toast.makeText(context(), R.string.error_interact_with_fdroid_but_fdroid_missing, Toast.LENGTH_SHORT).show()
+		notThisBuild()
+	}
+
+	private fun notThisBuild() {
+		Toast.makeText(context(), R.string.screen_variants_not_official, Toast.LENGTH_LONG).show()
 	}
 
 	fun onInstallWebsiteVariantClicked() {
-		if (networkConnectionCheck.isPresent) {
+		notThisBuild()
+		if (false && networkConnectionCheck.isPresent) {
 			view?.showProgress(ProgressModel.GENERIC)
 
 			updateCheckUseCase //

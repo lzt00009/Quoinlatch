@@ -9,7 +9,7 @@
 	<string name="error_no_network_connection">Brak połączenia z Internetem</string>
 	<string name="error_invalid_passphrase">Błędne hasło</string>
 	<string name="error_file_or_folder_exists">Plik lub folder już istnieje.</string>
-	<string name="error_vault_version_not_supported">Wersja sejfu %1$s jest nieobsługiwana. Ten sejf został utworzony ze starszą lub nowszą wersją Cryptomator.</string>
+	<string name="error_vault_version_not_supported">Wersja sejfu %1$s jest nieobsługiwana. Ten sejf został utworzony ze starszą lub nowszą wersją Quoinlatch.</string>
 	<string name="error_vault_config_file_missing_due_to_format_999">Brak pliku %1$s w folderze sejfu. Upewnij się, że ten plik istnieje w folderze sejfu w chmurze.</string>
 	<string name="error_vault_already_exists">Sejf już istnieje.</string>
 	<string name="error_no_such_file">Plik nie istnieje.</string>
@@ -68,10 +68,10 @@
 	<string name="cloud_names_local_storage">Pamięć wewnętrzna</string>
 	<!-- # permission -->
 	<!-- ## permission messages -->
-	<string name="permission_message_export_file">Cryptomator potrzebuje dostępu do pamięci masowej do eksportu plików</string>
-	<string name="permission_message_upload_file">Cryptomator potrzebuje dostępu do pamięci masowej, aby przesłać pliki</string>
-	<string name="permission_message_share_file">Cryptomator potrzebuje dostępu do pamięci masowej, aby udostępniać pliki</string>
-	<string name="permission_revoked_re_request_permission">Cryptomator stracił uprawnienia do dostępu do tej lokalizacji. Wybierz ten katalog ponownie, aby przywrócić uprawnienia.</string>
+	<string name="permission_message_export_file">Quoinlatch potrzebuje dostępu do pamięci masowej do eksportu plików</string>
+	<string name="permission_message_upload_file">Quoinlatch potrzebuje dostępu do pamięci masowej, aby przesłać pliki</string>
+	<string name="permission_message_share_file">Quoinlatch potrzebuje dostępu do pamięci masowej, aby udostępniać pliki</string>
+	<string name="permission_revoked_re_request_permission">Quoinlatch stracił uprawnienia do dostępu do tej lokalizacji. Wybierz ten katalog ponownie, aby przywrócić uprawnienia.</string>
 	<string name="snack_bar_action_title_settings">Ustawienia</string>
 	<string name="snack_bar_action_title_search">Szukaj</string>
 	<string name="snack_bar_action_title_search_previous">Poprzedni</string>
@@ -87,7 +87,7 @@
 	<string name="snack_bar_cryptomator_variants_hint">Brak chmury na liście?</string>
 	<!-- # screens -->
 	<!-- # screen: vault list -->
-	<string name="screen_vault_list_actions_title">Dodaj do aplikacji Cryptomator</string>
+	<string name="screen_vault_list_actions_title">Dodaj do aplikacji Quoinlatch</string>
 	<string name="screen_vault_list_action_create_new_vault">Utwórz nowy sejf</string>
 	<string name="screen_vault_list_action_add_existing_vault">Dodaj istniejący sejf</string>
 	<string name="screen_vault_list_vault_action_delete">Usuń</string>
@@ -215,7 +215,7 @@
 	<string name="screen_settings_section_auto_photo_upload_only_wifi_toggle">Prześlij tylko przy użyciu WIFI</string>
 	<string name="screen_settings_section_auto_photo_upload_including_videos">Prześlij filmy</string>
 	<string name="screen_settings_auto_photo_upload_title">Zapisz automatycznie przesyłane pliki w&#8230;</string>
-	<string name="screen_settings_website_label">Cryptomator w Internecie</string>
+	<string name="screen_settings_website_label">Quoinlatch w Internecie</string>
 	<string name="screen_settings_mastodon_label">Obserwuj nas na Mastodonie</string>
 	<string name="screen_settings_facebook_label">Polub nas na Facebooku</string>
 	<string name="screen_settings_section_legal">Informacje prawne</string>
@@ -246,15 +246,15 @@
 	<string name="screen_authenticate_auth_authentication_failed">Nie można uwierzytelnić %1$s.</string>
 	<string name="screen_update_pcloud_connections_title">Aktualizuj dane logowania pCloud</string>
 	<!-- ## screen: cryptomator app variants -->
-	<string name="screen_cryptomator_variants_title">Warianty Cryptomatora</string>
+	<string name="screen_cryptomator_variants_title">Warianty Quoinlatcha</string>
 	<string name="screen_cryptomator_variants_lite_title">Główne repozytorium F-Droid</string>
 	<string name="screen_cryptomator_variants_lite_description">Wykluczone, ponieważ wymagają kluczy API.</string>
 	<string name="screen_cryptomator_variants_lite_install">Instaluj</string>
-	<string name="screen_cryptomator_variants_fdroid_title">Repozytorium Cryptomator F-Droid</string>
+	<string name="screen_cryptomator_variants_fdroid_title">Repozytorium Quoinlatch F-Droid</string>
 	<string name="screen_cryptomator_variants_fdroid_description">Wykluczone, ponieważ zawiera zastrzeżone zależności.</string>
-	<string name="screen_cryptomator_variants_fdroid_add_repo_hint">Dodaj repozytorium Cryptomator do aplikacji F-Droid.</string>
+	<string name="screen_cryptomator_variants_fdroid_add_repo_hint">Dodaj repozytorium Quoinlatch do aplikacji F-Droid.</string>
 	<string name="screen_cryptomator_variants_fdroid_add_repo">Dodaj</string>
-	<string name="screen_cryptomator_variants_fdroid_install_hint">Zainstaluj Cryptomator za pomocą F-Droid.\nJeśli pojawi się błąd braku aplikacji, poczekaj do zakończenia synchronizacji F-Droid.</string>
+	<string name="screen_cryptomator_variants_fdroid_install_hint">Zainstaluj Quoinlatch za pomocą F-Droid.\nJeśli pojawi się błąd braku aplikacji, poczekaj do zakończenia synchronizacji F-Droid.</string>
 	<string name="screen_cryptomator_variants_website_title">Strona WWW</string>
 	<string name="screen_cryptomator_variants_website_description">Zawiera zastrzeżone zależności.</string>
 	<string name="screen_cryptomator_variants_installation_hint">Przełączenie z lub na główny wariant repozytorium F-Droid wymaga nowej konfiguracji aplikacji.</string>
@@ -284,7 +284,7 @@
 	<string name="dialog_replace_title_single_file_exists">Zastąp plik?</string>
 	<string name="dialog_replace_title_multiple_files_exist">Zastąp pliki?</string>
 	<string name="dialog_unable_to_share_title">Nie można udostępnić plików</string>
-	<string name="dialog_unable_to_share_message">Nie wczytałeś żadnych sejfów. Proszę najpierw utworzyć nowy sejf z aplikacją Cryptomator.</string>
+	<string name="dialog_unable_to_share_message">Nie wczytałeś żadnych sejfów. Proszę najpierw utworzyć nowy sejf z aplikacją Quoinlatch.</string>
 	<string name="dialog_unable_to_share_positive_button">OK</string>
 	<string name="dialog_unable_to_share_negative_button">Utwórz sejf</string>
 	<string name="dialog_filetype_not_supported_title">Nie można otworzyć %1$s</string>
@@ -339,7 +339,7 @@
 	<string name="dialog_disable_app_obscured_disclaimer_title">Uwaga</string>
 	<string name="dialog_disable_app_obscured_positive_button">Wyłącz</string>
 	<string name="dialog_app_is_obscured_info_title">Aplikacja jest zasłonięta inną</string>
-	<string name="dialog_app_is_obscured_info_hint">Inna aplikacja jest wyświetlana nad Cryptomatorem (na przykład filtr niebieskiego światła, tryb nocny). Ze względów bezpieczeństwa Cryptomator jest wyłączony.\n\n<a href="https://docs.cryptomator.org/en/latest/android/settings/#block-app-when-obscured">Jak włączyć Cryptomator. </a></string>
+	<string name="dialog_app_is_obscured_info_hint">Inna aplikacja jest wyświetlana nad Quoinlatchem (na przykład filtr niebieskiego światła, tryb nocny). Ze względów bezpieczeństwa Quoinlatch jest wyłączony.\n\n<a href="https://docs.cryptomator.org/en/latest/android/settings/#block-app-when-obscured">Jak włączyć Quoinlatch. </a></string>
 	<string name="dialog_app_is_obscured_info_neutral_button">Zamknij</string>
 	<string name="dialog_vaults_removed_during_migration_title">Proszę ponownie dodać sejfy dla chmury %1s</string>
 	<string name="dialog_vaults_removed_during_migration_hint">Podczas migracji do tej wersji aplikacji musimy usunąć następujące sejfy z aplikacji:\n%2s \n\nTe sejfy nie są usuwane z chmury, ale tylko z tej aplikacji. Przepraszamy za niedogodności. Dodaj ponownie te sejfy, aby dalej z nich korzystać.</string>
@@ -353,9 +353,9 @@
 	<string name="dialog_confirm_delete_file_message">Na pewno chcesz usunąć ten plik?</string>
 	<string name="dialog_confirm_delete_folder_message">Spowoduje to usunięcie całej zawartości folderu. Czy na pewno chcesz usunąć ten folder?</string>
 	<string name="dialog_biometric_auth_key_invalidated_title">Funkcja uwierzytelniania biometrycznego jest wyłączona</string>
-	<string name="dialog_biometric_auth_key_invalidated_message">Ponieważ klucz został unieważniony, funkcja uwierzytelniania biometrycznego została dezaktywowana. Aby ponownie włączyć, otwórz ustawienia Cryptomator.</string>
+	<string name="dialog_biometric_auth_key_invalidated_message">Ponieważ klucz został unieważniony, funkcja uwierzytelniania biometrycznego została dezaktywowana. Aby ponownie włączyć, otwórz ustawienia Quoinlatch.</string>
 	<string name="dialog_enter_license_title">Podaj poprawną licencję</string>
-	<string name="dialog_enter_license_content">Wykryliśmy, że zainstalowałeś Cryptomator bez korzystania ze sklepu Google Play. Podaj poprawną licencję, którą można kupić na <a href="https://cryptomator.org/android/">https://cryptomator.org/android/</a></string>
+	<string name="dialog_enter_license_content">Wykryliśmy, że zainstalowałeś Quoinlatch bez korzystania ze sklepu Google Play. Podaj poprawną licencję, którą można kupić na the upstream project, not this app</string>
 	<string name="dialog_enter_license_not_valid_content">Podana licencja jest nieprawidłowa. Upewnij się, że została wprowadzona poprawnie.</string>
 	<string name="dialog_enter_license_not_valid_content_desktop_supporter_certificate">Podany klucz jest certyfikatem darczyńcy. Wprowadź prawidłową licencję.</string>
 	<string name="dialog_enter_license_no_content">Nie udzielono licencji. Wprowadź prawidłową licencję.</string>
@@ -363,12 +363,12 @@
 	<string name="dialog_license_confirmation_title">Informacje o licencji</string>
 	<string name="dialog_license_confirmation_message">Dziękujemy %1$s za korzystanie z ważnej licencji.</string>
 	<string name="dialog_update_available_title">Aktualizacja jest dostępna</string>
-	<string name="dialog_update_available_message">Zaktualizuj Cryptomator do najnowszej wersji. Aby pobrać aktualizację potwierdź przyciskiem OK. Następnie zostaniesz poproszony o instalację pobranej aktualizacji.</string>
+	<string name="dialog_update_available_message">Zaktualizuj Quoinlatch do najnowszej wersji. Aby pobrać aktualizację potwierdź przyciskiem OK. Następnie zostaniesz poproszony o instalację pobranej aktualizacji.</string>
 	<string name="dialog_update_available_update">Aktualizuj teraz</string>
 	<string name="dialog_update_available_download_site">Otwórz stronę pobierania</string>
 	<string name="dialog_update_available_cancel">Później</string>
 	<string name="dialog_download_update_title">Trwa pobieranie</string>
-	<string name="dialog_download_update_message">Pobieranie najnowszej wersji Cryptomator</string>
+	<string name="dialog_download_update_message">Pobieranie najnowszej wersji Quoinlatch</string>
 	<string name="dialog_sym_link_title">Folder jest linkiem symbolicznym</string>
 	<string name="dialog_sym_link_message">Nie możesz przejść do tego linku symbolicznego</string>
 	<string name="dialog_sym_link_back_button">Powrót</string>
@@ -392,7 +392,7 @@
 	<string name="dialog_hub_vault_access_forbidden_title">Brak dostępu</string>
 	<string name="dialog_hub_vault_access_forbidden_hint">Twoje urządzenie nie zostało jeszcze upoważnione do dostępu do tego sejfu. Poproś właściciela sejfu o autoryzację.\"</string>
 	<string name="dialog_hub_license_upgrade_required_title">Sprawdź licencję Huba</string>
-	<string name="dialog_hub_license_upgrade_required_hint">Twoja instancja Cryptomator Hub ma nieprawidłową licencję. Poinformuj administratora Huba o uaktualnieniu lub odnowieniu licencji.\"</string>
+	<string name="dialog_hub_license_upgrade_required_hint">Twoja instancja Quoinlatch Hub ma nieprawidłową licencję. Poinformuj administratora Huba o uaktualnieniu lub odnowieniu licencji.\"</string>
 	<string name="dialog_hub_vault_archived_title">Zarchiwizowano sejf</string>
 	<string name="dialog_hub_vault_archived_hint">Ten sejf jest zarchiwizowany i nie może być odblokowany. Aby go odblokować, właściciel sejfu musi go odarchiwizować.</string>
 	<string name="dialog_restore_successful_title">Przywrócono pomyślnie</string>
@@ -400,9 +400,9 @@
 	<string name="dialog_hub_user_setup_required_title">Wymagana konfiguracja użytkownika</string>
 	<string name="dialog_hub_user_setup_required_hint">Aby kontynuować, wykonaj kroki wymagane w profilu użytkownika Hub.</string>
 	<string name="dialog_hub_user_setup_required_neutral_button">Przejdź do profilu</string>
-	<string name="permission_snackbar_auth_local_vault">Cryptomator potrzebuje dostępu do pamięci lokalnej, aby uzyskać dostęp do sejfu</string>
-	<string name="permission_snackbar_auth_auto_upload">Cryptomator potrzebuje dostępu do pamięci lokalnej, aby automatycznie przesyłać zdjęcia</string>
-	<string name="permission_snackbar_notifications">Cryptomator potrzebuje uprawnień do powiadomień, aby wyświetlić np. status sejfu</string>
+	<string name="permission_snackbar_auth_local_vault">Quoinlatch potrzebuje dostępu do pamięci lokalnej, aby uzyskać dostęp do sejfu</string>
+	<string name="permission_snackbar_auth_auto_upload">Quoinlatch potrzebuje dostępu do pamięci lokalnej, aby automatycznie przesyłać zdjęcia</string>
+	<string name="permission_snackbar_notifications">Quoinlatch potrzebuje uprawnień do powiadomień, aby wyświetlić np. status sejfu</string>
 	<!-- # error reports -->
 	<!-- # misc -->
 	<!-- ## file size helper -->

@@ -4,7 +4,7 @@
 	<string name="empty" translatable="false"></string>
 
 	<!-- # app -->
-	<string name="app_name" translatable="false">Cryptomator fork</string>
+	<string name="app_name" translatable="false">Quoinlatch</string>
 	<string name="download_subdirectory_name" translatable="false">@string/app_name</string>
 	<string name="vault_cryptomator" translatable="false">vault.cryptomator</string>
 	<string name="masterkey_cryptomator" translatable="false">masterkey.cryptomator</string>
@@ -18,7 +18,7 @@
 	<string name="error_purchase_not_available">Purchase not available. Please try again later.</string>
 	<string name="error_invalid_passphrase">Wrong password</string>
 	<string name="error_file_or_folder_exists">A file or folder already exists.</string>
-	<string name="error_vault_version_not_supported">Vault version %1$s is unsupported. This vault has been created with an older or newer version of Cryptomator.</string>
+	<string name="error_vault_version_not_supported">Vault version %1$s is unsupported. This vault has been created with an older or newer version of Quoinlatch.</string>
 	<string name="error_vault_config_file_missing_due_to_format_999">%1$s file is missing in your vault folder. Make sure that this file exists in your vault folder in the cloud.</string>
 	<string name="error_vault_already_exists">Vault already exists.</string>
 	<string name="error_no_such_file">File does not exist.</string>
@@ -40,7 +40,7 @@
 	<string name="error_vault_version_mismatch">Version specified in %1$s is different to %2$s</string>
 	<string name="error_vault_key_invalid">%1$s does not match with this %2$s</string>
 	<string name="error_vault_config_loading">General error while loading the vault config</string>
-	<string name="error_file_not_found_after_opening_using_3party">Local file isn\'t present anymore after switching back to Cryptomator. Possible changes cannot be propagated back to the cloud.</string>
+	<string name="error_file_not_found_after_opening_using_3party">Local file isn\'t present anymore after switching back to Quoinlatch. Possible changes cannot be propagated back to the cloud.</string>
 	<string name="error_no_such_bucket">No such bucket</string>
 	<string name="error_masterkey_location_not_supported">Custom Masterkey location not supported yet</string>
 	<string name="error_interact_with_fdroid_but_fdroid_missing">Failed to communicate with the F-Droid app. Not installed?</string>
@@ -96,13 +96,13 @@
 	<string name="screen_license_check_cancel_subscription_hint">You now have a lifetime license. To avoid future charges, cancel your yearly subscription via the %1$s option in Settings.</string>
 	<string name="screen_welcome_title">Welcome</string>
 	<string name="screen_welcome_notifications_title">Stay notified</string>
-	<string name="screen_welcome_notifications_message">Allow notifications so Cryptomator can inform you about background activity, auto uploads, or other important events.</string>
+	<string name="screen_welcome_notifications_message">Allow notifications so Quoinlatch can inform you about background activity, auto uploads, or other important events.</string>
 	<string name="screen_welcome_notifications_button">Allow notifications</string>
 	<string name="screen_welcome_notifications_granted">Notifications are enabled.</string>
 	<string name="screen_welcome_continue_button">Continue</string>
 	<string name="screen_welcome_screen_lock_button">Set screen lock</string>
 	<string name="screen_welcome_screen_lock_already_set">Screen lock is already set.</string>
-	<string name="screen_welcome_intro_body">Thanks for choosing Cryptomator to protect your files.\n\nWith Cryptomator, the key to your data is in your hands.\n\nCryptomator encrypts your data quickly and easily.</string>
+	<string name="screen_welcome_intro_body">Thanks for choosing Quoinlatch to protect your files.\n\nWith Quoinlatch, the key to your data is in your hands.\n\nQuoinlatch encrypts your data quickly and easily.</string>
 	<string name="screen_welcome_trial_button" translatable="false">@string/screen_license_check_trial_price</string>
 	<string name="next">Next</string>
 	<string name="back">Back</string>
@@ -162,11 +162,11 @@
 	<!-- # permission -->
 
 	<!-- ## permission messages -->
-	<string name="permission_message_export_file">Cryptomator needs storage access to export files</string>
-	<string name="permission_message_upload_file">Cryptomator needs storage access to upload files</string>
-	<string name="permission_message_share_file">Cryptomator needs storage access to share files</string>
+	<string name="permission_message_export_file">Quoinlatch needs storage access to export files</string>
+	<string name="permission_message_upload_file">Quoinlatch needs storage access to upload files</string>
+	<string name="permission_message_share_file">Quoinlatch needs storage access to share files</string>
 
-	<string name="permission_revoked_re_request_permission">Cryptomator has lost permission to access this location. Please select this folder again to restore the permission.</string>
+	<string name="permission_revoked_re_request_permission">Quoinlatch has lost permission to access this location. Please select this folder again to restore the permission.</string>
 
 	<string name="snack_bar_action_title_settings">Settings</string>
 	<string name="snack_bar_action_title_search">Search</string>
@@ -189,7 +189,7 @@
 	<!-- # screens -->
 
 	<!-- # screen: vault list -->
-	<string name="screen_vault_list_actions_title">Add to Cryptomator</string>
+	<string name="screen_vault_list_actions_title">Add to Quoinlatch</string>
 	<string name="screen_vault_list_action_create_new_vault">Create new vault</string>
 	<string name="screen_vault_list_action_add_existing_vault">Add existing vault</string>
 	<string name="screen_vault_list_vault_action_rename" translatable="false">@string/screen_file_browser_node_action_rename</string>
@@ -409,12 +409,12 @@
 	<string name="screen_settings_auto_photo_upload_title">Save auto upload files to&#8230;</string>
 
 	<string name="screen_settings_section_social" translatable="false">@string/screen_webdav_settings_done_button_text</string>
-	<string name="screen_settings_website_label">Cryptomator website</string>
+	<string name="screen_settings_website_label">Quoinlatch website</string>
 	<string name="screen_settings_mastodon_label">Follow us on Mastodon</string>
 	<string name="screen_settings_facebook_label">Like us on Facebook</string>
-	<string name="screen_settings_website_uri" translatable="false">https://cryptomator.org</string>
-	<string name="screen_settings_facebook_uri" translatable="false">https://facebook.com/Cryptomator</string>
-	<string name="screen_settings_mastodon_uri" translatable="false">https://mastodon.online/@cryptomator</string>
+	<string name="screen_settings_website_uri" translatable="false"></string>
+	<string name="screen_settings_facebook_uri" translatable="false"></string>
+	<string name="screen_settings_mastodon_uri" translatable="false"></string>
 
 	<string name="screen_settings_section_legal">Legal</string>
 	<string name="screen_settings_licenses_label">Licenses</string>
@@ -422,13 +422,13 @@
 
 	<string name="screen_settings_section_support">Support</string>
 	<string name="screen_settings_contact_label">Request help</string>
-	<string name="screen_settings_support_uri" translatable="false">https://cryptomator.org/contact/</string>
+	<string name="screen_settings_support_uri" translatable="false"></string>
 	<string name="screen_settings_rate_app_label">Rate app</string>
 	<string name="screen_settings_debug_mode_label">Debug mode</string>
 	<string name="screen_settings_error_report_label">Send log file</string>
 	<string name="screen_settings_error_report_failed">Sending failed</string>
 	<string name="screen_settings_security_label">Security hints</string>
-	<string name="screen_settings_security_url" translatable="false">https://docs.cryptomator.org/en/latest/security/best-practices/</string>
+	<string name="screen_settings_security_url" translatable="false"></string>
 
 	<string name="screen_settings_section_version">Version</string>
 
@@ -465,15 +465,15 @@
 	<string name="screen_update_pcloud_connections_title">Update pCloud credentials</string>
 
 	<!-- ## screen: cryptomator app variants -->
-	<string name="screen_cryptomator_variants_title">Variants of Cryptomator</string>
+	<string name="screen_cryptomator_variants_title">Variants of Quoinlatch</string>
 	<string name="screen_cryptomator_variants_lite_title">Main F-Droid Repository</string>
 	<string name="screen_cryptomator_variants_lite_description">Excluded because they require API keys.</string>
 	<string name="screen_cryptomator_variants_lite_install">Install</string>
-	<string name="screen_cryptomator_variants_fdroid_title">Cryptomator F-Droid Repository</string>
-	<string name="screen_cryptomator_variants_fdroid_description">Excluded because it contains proprietary dependencies.</string>
-	<string name="screen_cryptomator_variants_fdroid_add_repo_hint">Add Cryptomator repository to the F-Droid app.</string>
+	<string name="screen_cryptomator_variants_fdroid_title">F-Droid</string>
+	<string name="screen_cryptomator_variants_fdroid_description">This unofficial build does not add a store repository.</string>
+	<string name="screen_cryptomator_variants_fdroid_add_repo_hint">This unofficial build does not link to an F-Droid repository.</string>
 	<string name="screen_cryptomator_variants_fdroid_add_repo">Add</string>
-	<string name="screen_cryptomator_variants_fdroid_install_hint">Install Cryptomator using F-Droid.\nIf a not found error is displayed, wait until the F-Droid synchronisation is finished.</string>
+	<string name="screen_cryptomator_variants_fdroid_install_hint">Install Quoinlatch using F-Droid.\nIf a not found error is displayed, wait until the F-Droid synchronisation is finished.</string>
 	<string name="screen_cryptomator_variants_fdroid_install" translatable="false">@string/screen_cryptomator_variants_lite_install</string>
 	<string name="screen_cryptomator_variants_website_title">Website</string>
 	<string name="screen_cryptomator_variants_website_description">Contains proprietary dependencies.</string>
@@ -491,7 +491,12 @@
 	<string name="dialog_enter_password_unlock_with_key_file">Unlock with key file</string>
 	<string name="dialog_enter_password_save_key_file">Save a key file for this device</string>
 	<string name="screen_set_password_create_key_file">Also create a key file unlock on this device</string>
-	<string name="screen_key_file_saved">Key file saved. Keep that file private. The password still unlocks this vault in the official Cryptomator app.</string>
+	<string name="screen_key_file_saved">OpenPGP key file saved. Keep it private. The vault password still opens this vault in an official Cryptomator app.</string>
+	<string name="dialog_openpgp_passphrase">OpenPGP key passphrase</string>
+	<string name="dialog_import_openpgp_key">Import OpenPGP secret key</string>
+	<string name="screen_set_password_pgp_passphrase_empty">Enter a passphrase for the OpenPGP key.</string>
+	<string name="screen_openpgp_key_imported">OpenPGP secret key saved on this device. It stays passphrase-protected.</string>
+	<string name="screen_variants_not_official">This build does not install or update other apps, and it is not affiliated with the upstream project.</string>
 	<string name="screen_key_file_not_saved">Key file was not saved, so this device will not unlock the vault with a key file.</string>
 	<string name="error_key_file_rejected">This key file does not unlock the vault.</string>
 	<string name="error_key_file_unavailable">This vault has no key file unlock on this device.</string>
@@ -536,7 +541,7 @@
 	<string name="dialog_replace_title_multiple_files_exist">Replace files?</string>
 
 	<string name="dialog_unable_to_share_title">Unable to share files</string>
-	<string name="dialog_unable_to_share_message">You haven\'t set up any vaults. Please create a new vault with the Cryptomator app first.</string>
+	<string name="dialog_unable_to_share_message">You haven\'t set up any vaults. Please create a new vault with the Quoinlatch app first.</string>
 	<string name="dialog_unable_to_share_positive_button">OK</string>
 	<string name="dialog_unable_to_share_negative_button">Create vault</string>
 
@@ -619,7 +624,7 @@
 	<string name="dialog_debug_mode_positive_button">Enable</string>
 	<string name="dialog_debug_mode_negative_button" translatable="false">@string/dialog_button_cancel</string>
 
-	<string name="dialog_microsoft_workaround_disclaimer_hint">Due to a bug in Microsoft apps, the file to be edited must be shared with these apps in a public media folder on your device. After Cryptomator is resumed, the publicly accessible file is deleted again, but Cryptomator cannot influence what has happened to this file in the meantime. If its changes can\'t be saved to the vault, the file stays there until Cryptomator is started again a few hours later. Make sure that you are aware of this behavior when activating this option. This will only apply to Microsoft file types.</string>
+	<string name="dialog_microsoft_workaround_disclaimer_hint">Due to a bug in Microsoft apps, the file to be edited must be shared with these apps in a public media folder on your device. After Quoinlatch is resumed, the publicly accessible file is deleted again, but Quoinlatch cannot influence what has happened to this file in the meantime. If its changes can\'t be saved to the vault, the file stays there until Quoinlatch is started again a few hours later. Make sure that you are aware of this behavior when activating this option. This will only apply to Microsoft file types.</string>
 	<string name="dialog_microsoft_workaround_disclaimer_title" translatable="false">@string/dialog_debug_mode_disclaimer_title</string>
 	<string name="dialog_microsoft_workaround_positive_button" translatable="false">@string/screen_settings_section_auto_photo_upload_toggle</string>
 	<string name="dialog_microsoft_workaround_negative_button" translatable="false">@string/dialog_button_cancel</string>
@@ -631,7 +636,7 @@
 	<string name="dialog_disable_app_obscured_negative_button" translatable="false">@string/dialog_button_cancel</string>
 
 	<string name="dialog_app_is_obscured_info_title">App is obscured</string>
-	<string name="dialog_app_is_obscured_info_hint">Another app is displaying something on top of Cryptomator (e.g., a blue light filter or night mode app). For security reasons, Cryptomator is disabled.\n\n<a href="https://docs.cryptomator.org/en/latest/android/settings/#block-app-when-obscured">How to enable Cryptomator</a></string>
+	<string name="dialog_app_is_obscured_info_hint">Another app is displaying something on top of Quoinlatch (e.g., a blue light filter or night mode app). For security reasons, Quoinlatch is disabled.\n\n<a href="https://docs.cryptomator.org/en/latest/android/settings/#block-app-when-obscured">How to enable Quoinlatch</a></string>
 	<string name="dialog_app_is_obscured_info_neutral_button">Close</string>
 
 	<string name="dialog_vaults_removed_during_migration_title">Please re-add vaults for %1s cloud</string>
@@ -657,11 +662,11 @@
 	<string name="dialog_confirm_delete_folder_message">This will delete all of the folder\'s contents. Are you sure you want to delete this folder?</string>
 
 	<string name="dialog_biometric_auth_key_invalidated_title">Biometric authentication feature deactivated</string>
-	<string name="dialog_biometric_auth_key_invalidated_message">Because the key has been invalidated, the biometric authentication feature has been deactivated. To re-enable, open the Cryptomator settings.</string>
+	<string name="dialog_biometric_auth_key_invalidated_message">Because the key has been invalidated, the biometric authentication feature has been deactivated. To re-enable, open the Quoinlatch settings.</string>
 	<string name="dialog_biometric_auth_key_invalidated_neutral_button" translatable="false">@string/dialog_unable_to_share_positive_button</string>
 
 	<string name="dialog_enter_license_title">Provide a valid license</string>
-	<string name="dialog_enter_license_content">Purchase a license at <a href="https://cryptomator.org/android/">https://cryptomator.org/android/</a> or enter your existing Android license key.</string>
+	<string name="dialog_enter_license_content">This unofficial build does not sell licenses and is not the upstream app.</string>
 	<string name="dialog_enter_license_not_valid_content">The provided license isn\'t valid. Make sure you entered it correctly.</string>
 	<string name="dialog_enter_license_not_valid_content_desktop_supporter_certificate">The provided key is a desktop supporter certificate. Please enter a valid license.</string>
 	<string name="dialog_enter_license_no_content">No license provided. Please enter a valid license.</string>
@@ -673,13 +678,13 @@
 	<string name="dialog_license_confirmation_ok_btn" translatable="false">@string/dialog_unable_to_share_positive_button</string>
 
 	<string name="dialog_update_available_title">Update available</string>
-	<string name="dialog_update_available_message">Update Cryptomator to the latest version. By pressing OK we will download the app in the background and will ask you to install it.</string>
+	<string name="dialog_update_available_message">Update Quoinlatch to the latest version. By pressing OK we will download the app in the background and will ask you to install it.</string>
 	<string name="dialog_update_available_update">Update now</string>
 	<string name="dialog_update_available_download_site">Go to downloads site</string>
 	<string name="dialog_update_available_cancel">Later</string>
 
 	<string name="dialog_download_update_title">Download running</string>
-	<string name="dialog_download_update_message">Downloading latest version of Cryptomator</string>
+	<string name="dialog_download_update_message">Downloading latest version of Quoinlatch</string>
 
 	<string name="dialog_sym_link_title">Folder is a symbolic link</string>
 	<string name="dialog_sym_link_message">You can not navigate into this symbolic link</string>
@@ -729,7 +734,7 @@
 	<string name="dialog_hub_vault_access_forbidden_neutral_button" translatable="false">@string/dialog_unable_to_share_positive_button</string>
 
 	<string name="dialog_hub_license_upgrade_required_title">Check Hub license</string>
-	<string name="dialog_hub_license_upgrade_required_hint">Your Cryptomator Hub instance has an invalid license. Please inform a Hub administrator to upgrade or renew the license."</string>
+	<string name="dialog_hub_license_upgrade_required_hint">Your Quoinlatch Hub instance has an invalid license. Please inform a Hub administrator to upgrade or renew the license."</string>
 	<string name="dialog_hub_license_upgrade_required_neutral_button" translatable="false">@string/dialog_unable_to_share_positive_button</string>
 
 	<string name="dialog_hub_vault_archived_title">Vault archived</string>
@@ -759,10 +764,10 @@
 	<string name="dialog_hub_check_host_authenticity_title">Trust this hosts?</string>
 	<string name="dialog_hub_check_host_authenticity_neutral_button" translatable="false">@string/dialog_unable_to_share_positive_button</string>
 
-	<string name="permission_snackbar_auth_local_vault">Cryptomator needs storage access to use local vaults</string>
-	<string name="permission_snackbar_auth_auto_upload">Cryptomator needs storage access to use auto photo upload</string>
-	<string name="permission_snackbar_notifications">Cryptomator needs notification permissions to display vault status for example</string>
-	<string name="permission_snackbar_local_network">Cryptomator needs local network access to connect to servers in your local network</string>
+	<string name="permission_snackbar_auth_local_vault">Quoinlatch needs storage access to use local vaults</string>
+	<string name="permission_snackbar_auth_auto_upload">Quoinlatch needs storage access to use auto photo upload</string>
+	<string name="permission_snackbar_notifications">Quoinlatch needs notification permissions to display vault status for example</string>
+	<string name="permission_snackbar_local_network">Quoinlatch needs local network access to connect to servers in your local network</string>
 
 	<!-- # error reports -->
 	<string name="error_report_subject" translatable="false">Android Error Report</string>

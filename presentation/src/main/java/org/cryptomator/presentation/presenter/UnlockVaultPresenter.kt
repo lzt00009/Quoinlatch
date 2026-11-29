@@ -37,6 +37,7 @@ import org.cryptomator.domain.usecases.vault.CreateVaultKeyFileUseCase
 import org.cryptomator.domain.usecases.vault.CreateHubDeviceUseCase
 import org.cryptomator.domain.usecases.vault.DeleteVaultUseCase
 import org.cryptomator.domain.usecases.vault.GetRecoveryKeyUseCase
+import org.cryptomator.domain.usecases.vault.ImportOpenPgpKeyUseCase
 import org.cryptomator.domain.usecases.vault.GetUnverifiedVaultConfigUseCase
 import org.cryptomator.domain.usecases.vault.LockVaultUseCase
 import org.cryptomator.domain.usecases.vault.PrepareUnlockUseCase
@@ -93,6 +94,7 @@ class UnlockVaultPresenter @Inject constructor(
 	private val hubAuthRedirects: HubAuthRedirects,
 	private val unlockVaultUsingKeyFileUseCase: UnlockVaultUsingKeyFileUseCase,
 	private val createVaultKeyFileUseCase: CreateVaultKeyFileUseCase,
+	private val importOpenPgpKeyUseCase: ImportOpenPgpKeyUseCase,
 	private val removeVaultKeyFileUseCase: RemoveVaultKeyFileUseCase,
 	exceptionMappings: ExceptionHandlers
 ) : Presenter<UnlockVaultView>(exceptionMappings) {
@@ -100,6 +102,8 @@ class UnlockVaultPresenter @Inject constructor(
 	private val trustedCryptomatorCloudDomain = ".cryptomator.cloud"
 
 	private var startedUsingPrepareUnlock = false
+	private var pendingPgpPassphrase: String = ""
+	private var pendingImport = false
 	private var retryUnlockHandler: Handler? = null
 	private var pendingUnlock: PendingUnlock? = null
 	private var dialogAwaitingResume: (() -> Unit)? = null
@@ -529,16 +533,19 @@ class UnlockVaultPresenter @Inject constructor(
 		pendingUnlockFor(vault.toVault())?.setPassword(password, this)
 	}
 
-	fun onUnlockWithKeyFileClick(vault: VaultModel) {
+	fun onUnlockWithKeyFileClick(vault: VaultModel, pgpPassphrase: String) {
+		pendingPgpPassphrase = pgpPassphrase
+		pendingImport = false
 		view?.pickKeyFile()
 	}
 
-	fun onKeyFilePicked(vault: VaultModel, keyFile: ByteArray) {
+	fun onKeyFilePicked(vault: VaultModel, keyFile: ByteArray, pgpPassphrase: String) {
 		view?.showProgress(ProgressModel.GENERIC)
 		unlockVaultUsingKeyFileUseCase //
 			.withVault(vault.toVault()) //
 			.andUnverifiedVaultConfig(Optional.fromNullable(pendingUnlockFor(vault.toVault())?.unverifiedVaultConfig)) //
 			.andKeyFile(keyFile) //
+			.andPgpPassphrase(pgpPassphrase) //
 			.run(object : DefaultResultHandler<Cloud>() {
 				override fun onSuccess(cloud: Cloud) {
 					keyFile.fill(0)
@@ -552,18 +559,53 @@ class UnlockVaultPresenter @Inject constructor(
 			})
 	}
 
-	fun onSaveKeyFileClick(vault: VaultModel, password: String) {
+	fun onSaveKeyFileClick(vault: VaultModel, password: String, pgpPassphrase: String) {
 		view?.showProgress(ProgressModel.GENERIC)
 		createVaultKeyFileUseCase //
 			.withVault(vault.toVault()) //
 			.andUnverifiedVaultConfig(Optional.fromNullable(pendingUnlockFor(vault.toVault())?.unverifiedVaultConfig)) //
 			.andPassword(password) //
+			.andPgpPassphrase(pgpPassphrase) //
 			.run(object : DefaultResultHandler<ByteArray>() {
 				override fun onSuccess(keyFile: ByteArray) {
 					view?.showProgress(ProgressModel.COMPLETED)
 					view?.saveKeyFile(keyFile)
 				}
 			})
+	}
+
+	fun onImportOpenPgpKeyClick(vault: VaultModel, pgpPassphrase: String) {
+		pendingPgpPassphrase = pgpPassphrase
+		pendingImport = true
+		view?.pickKeyFile()
+	}
+
+	fun onOpenPgpKeyPicked(armored: ByteArray, pgpPassphrase: String) {
+		importOpenPgpKeyUseCase //
+			.withArmoredSecretKey(armored) //
+			.andPgpPassphrase(pgpPassphrase) //
+			.run(object : DefaultResultHandler<Void?>() {
+				override fun onSuccess(void: Void?) {
+					armored.fill(0)
+					view?.showMessage(R.string.screen_openpgp_key_imported)
+				}
+
+				override fun onError(e: Throwable) {
+					armored.fill(0)
+					super.onError(e)
+				}
+			})
+	}
+
+	fun consumeKeyFilePick(vault: VaultModel, bytes: ByteArray) {
+		val passphrase = pendingPgpPassphrase
+		pendingPgpPassphrase = ""
+		if (pendingImport) {
+			pendingImport = false
+			onOpenPgpKeyPicked(bytes, passphrase)
+		} else {
+			onKeyFilePicked(vault, bytes, passphrase)
+		}
 	}
 
 	fun onKeyFileSaved() {
@@ -875,7 +917,8 @@ class UnlockVaultPresenter @Inject constructor(
 			updateVaultParameterIfChangedRemotelyUseCase, //
 			unlockVaultUsingKeyFileUseCase, //
 			createVaultKeyFileUseCase, //
-			removeVaultKeyFileUseCase
+			importOpenPgpKeyUseCase, //
+			removeVaultKeyFileUseCase //
 		)
 	}
 

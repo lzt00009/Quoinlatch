@@ -29,10 +29,12 @@ public interface CryptoCloudProvider {
 
 	void changePassword(Vault vault, Optional<UnverifiedVaultConfig> unverifiedVaultConfig, String oldPassword, String newPassword) throws BackendException;
 
-	byte[] createKeyFileUnlock(Vault vault, Optional<UnverifiedVaultConfig> unverifiedVaultConfig, CharSequence password) throws BackendException;
+	byte[] createKeyFileUnlock(Vault vault, Optional<UnverifiedVaultConfig> unverifiedVaultConfig, CharSequence password, CharSequence pgpPassphrase) throws BackendException;
+
+	void importOpenPgpKey(byte[] armoredSecretKey, CharSequence pgpPassphrase) throws BackendException;
 
 	void removeKeyFileUnlock(Vault vault);
 
-	Vault unlockWithKeyFile(Vault vault, Optional<UnverifiedVaultConfig> unverifiedVaultConfig, byte[] keyFile, Flag cancelledFlag) throws BackendException;
+	Vault unlockWithKeyFile(Vault vault, Optional<UnverifiedVaultConfig> unverifiedVaultConfig, byte[] keyFile, CharSequence pgpPassphrase, Flag cancelledFlag) throws BackendException;
 
 }

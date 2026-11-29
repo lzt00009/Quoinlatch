@@ -64,7 +64,7 @@ class OpenWritableFileNotification(private val context: Context) {
 
 		private const val NOTIFICATION_ID = 94875
 		private const val NOTIFICATION_CHANNEL_ID = "65478"
-		private const val NOTIFICATION_CHANNEL_NAME = "Cryptomator"
+		private const val NOTIFICATION_CHANNEL_NAME = "Quoinlatch"
 		private const val NOTIFICATION_GROUP_KEY = "CryptomatorGroup"
 	}
 }

@@ -11,21 +11,17 @@ if (!liteFlavor()) {
 }
 
 android {
-	def releaseKeystore = rootProject.file('signing/cryptomator-fork-release.jks')
+	def releaseKeystore = rootProject.file('signing/quoinlatch-release.jks')
 
 	signingConfigs {
-		debug {
-			keyAlias 'androiddebugkey'
-			keyPassword 'android'
-			storeFile file('debug.keystore')
-			storePassword 'android'
-		}
 		release {
-			if (releaseKeystore.exists()) {
-				keyAlias 'cryptomator-fork'
-				keyPassword findProperty('RELEASE_KEY_PASSWORD') ?: 'cryptomator-fork'
+			def storePasswordValue = System.getenv('RELEASE_STORE_PASSWORD') ?: findProperty('RELEASE_STORE_PASSWORD')
+			def keyPasswordValue = System.getenv('RELEASE_KEY_PASSWORD') ?: findProperty('RELEASE_KEY_PASSWORD') ?: storePasswordValue
+			if (releaseKeystore.exists() && storePasswordValue) {
+				keyAlias 'quoinlatch'
+				keyPassword keyPasswordValue
 				storeFile releaseKeystore
-				storePassword findProperty('RELEASE_STORE_PASSWORD') ?: 'cryptomator-fork'
+				storePassword storePasswordValue
 			}
 		}
 	}
@@ -61,7 +57,7 @@ android {
 	}
 
 	defaultConfig.manifestPlaceholders = [
-			'appAuthRedirectScheme': 'org.cryptomator.android'
+			'appAuthRedirectScheme': 'quoinlatch'
 	]
 
 	buildTypes {
@@ -83,8 +79,6 @@ android {
 		}
 
 		debug {
-			signingConfig signingConfigs.debug
-
 			crunchPngs false
 			minifyEnabled false
 			shrinkResources false

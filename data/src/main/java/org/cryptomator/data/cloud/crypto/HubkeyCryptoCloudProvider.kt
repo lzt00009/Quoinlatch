@@ -105,7 +105,11 @@ class HubkeyCryptoCloudProvider(
 	}
 
 	@Throws(BackendException::class)
-	override fun createKeyFileUnlock(vault: Vault, unverifiedVaultConfig: Optional<UnverifiedVaultConfig>, password: CharSequence): ByteArray {
+	override fun createKeyFileUnlock(vault: Vault, unverifiedVaultConfig: Optional<UnverifiedVaultConfig>, password: CharSequence, pgpPassphrase: CharSequence): ByteArray {
+		throw HubVaultOperationNotSupportedException()
+	}
+
+	override fun importOpenPgpKey(armoredSecretKey: ByteArray, pgpPassphrase: CharSequence) {
 		throw HubVaultOperationNotSupportedException()
 	}
 
@@ -114,7 +118,7 @@ class HubkeyCryptoCloudProvider(
 	}
 
 	@Throws(BackendException::class)
-	override fun unlockWithKeyFile(vault: Vault, unverifiedVaultConfig: Optional<UnverifiedVaultConfig>, keyFile: ByteArray, cancelledFlag: Flag): Vault {
+	override fun unlockWithKeyFile(vault: Vault, unverifiedVaultConfig: Optional<UnverifiedVaultConfig>, keyFile: ByteArray, pgpPassphrase: CharSequence, cancelledFlag: Flag): Vault {
 		throw HubVaultOperationNotSupportedException()
 	}
 

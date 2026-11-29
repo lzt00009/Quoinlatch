@@ -82,6 +82,7 @@ ext {
 	// cloud provider libs
 	// todo updaten
 	cryptolibVersion = '2.2.0' // 2.2.1 is broken in regards to create files
+	bouncyCastleVersion = '1.78.1'
 
 	dropboxVersion = '8.0.2'
 
@@ -154,6 +155,9 @@ ext {
 			androidxTestJunitKtln          : "androidx.test.ext:junit-ktx:${androidxTestJunitKtlnVersion}",
 			commonsCodec                   : "commons-codec:commons-codec:${commonsCodecVersion}",
 			cryptolib                      : "org.cryptomator:cryptolib:${cryptolibVersion}",
+			bcpg                           : "org.bouncycastle:bcpg-jdk18on:${bouncyCastleVersion}",
+			bcprov                         : "org.bouncycastle:bcprov-jdk18on:${bouncyCastleVersion}",
+			bcutil                         : "org.bouncycastle:bcutil-jdk18on:${bouncyCastleVersion}",
 			dagger                         : "com.google.dagger:dagger:${daggerVersion}",
 			daggerCompiler                 : "com.google.dagger:dagger-compiler:${daggerVersion}",
 			design                         : "com.google.android.material:material:${androidMaterialDesignVersion}",
