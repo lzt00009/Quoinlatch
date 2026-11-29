@@ -23,6 +23,7 @@
 			<VBox spacing="3" HBox.hgrow="ALWAYS" alignment="CENTER_LEFT">
 				<FormattedLabel styleClass="label-extra-large" format="Quoinlatch %s" arg1="${controller.fullApplicationVersion}"/>
 				<FormattedLabel format="© %s Quoinlatch contributors. GPLv3 only." arg1="${controller.copyrightEndYear}"/>
+				<Label text="Unofficial modification of Cryptomator (GPLv3). Not affiliated with Skymatic GmbH. This build does not offer a commercial license." wrapText="true"/>
 			</VBox>
 		</HBox>
 

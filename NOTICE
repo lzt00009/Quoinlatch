@@ -14,17 +14,20 @@ GNU General Public License for more details.
 You should have received a copy of the GNU General Public License
 along with this program. If not, see <https://www.gnu.org/licenses/>.
 
-Quoinlatch is an unofficial modified version of Cryptomator for Android.
-It is not affiliated with, endorsed by, or supported by Skymatic GmbH
-or the Cryptomator project. "Cryptomator" and the Cryptomator logo are
+Quoinlatch is an unofficial modified version of Cryptomator for Android
+and, in the desktop/ tree, of Cryptomator for desktop. It is not
+affiliated with, endorsed by, or supported by Skymatic GmbH or the
+Cryptomator project. "Cryptomator" and the Cryptomator logo are
 trademarks of their owners. This program does not grant, and does not
-claim, any commercial license from Skymatic.
+claim, any commercial license from Skymatic. The work is GPLv3 only.
 
-The upstream work this fork is based on is cryptomator/android at
-commit 7fbec3200e6a3028b2f4cbeea9dd08554e11e960, licensed under the
-GNU GPLv3. Upstream copyright notices and license headers are kept.
-New files added for this fork are marked with a Quoinlatch copyright
-and are also licensed under the GNU GPLv3 only.
+The Android upstream is cryptomator/android at commit
+7fbec3200e6a3028b2f4cbeea9dd08554e11e960, licensed under the GNU GPLv3.
+The desktop upstream is cryptomator/cryptomator develop at commit
+84505d138a74260545ee7a8e8f80263bf4f7d3b0, also GNU GPLv3. Upstream
+copyright notices and license headers are kept. New files added for
+this fork are marked with a Quoinlatch copyright and are also licensed
+under the GNU GPLv3 only. See CREDITS.md.
 
 cryptolib 2.2.0 is included, unmodified, under upstream/cryptolib.
 That library is licensed under the GNU AGPLv3 by its copyright holders.

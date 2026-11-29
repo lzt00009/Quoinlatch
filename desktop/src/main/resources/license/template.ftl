@@ -18,7 +18,7 @@ GNU General Public License for more details.
 You should have received a copy of the GNU General Public License
 along with this program.  If not, see http://www.gnu.org/licenses/.
 
-Cryptomator uses ${dependencyMap?size} third-party dependencies under the following licenses:
+Quoinlatch uses ${dependencyMap?size} third-party dependencies under the following licenses:
 <#list licenseMap as e>
     <#assign license = e.getKey()/>
     <#assign projects = e.getValue()/>
@@ -30,6 +30,6 @@ Cryptomator uses ${dependencyMap?size} third-party dependencies under the follow
     </#if>
 </#list>
 
-Cryptomator uses other third-party assets under the following licenses:
+Quoinlatch uses other third-party assets under the following licenses:
     SIL OFL 1.1 License:
         - Font Awesome (5.12.0 - https://fontawesome.com/)

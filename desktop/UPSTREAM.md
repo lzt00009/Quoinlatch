@@ -1,7 +1,12 @@
-> Upstream README, kept for attribution. It describes the original project, not Quoinlatch.
-> This fork is GPLv3 only. It does not offer, and cannot offer, Skymatic's commercial license.
-> Nothing below is a license, endorsement, or download channel for Quoinlatch.
+# Historical copy of the upstream desktop README
 
+This file is a verbatim copy of the README from cryptomator/cryptomator `develop` at commit `84505d138a74260545ee7a8e8f80263bf4f7d3b0`. It is kept so that upstream's own description remains available. It is not Quoinlatch documentation.
+
+Donation links, store links, and any commercial-license wording inside the copy describe the upstream project only. They are not offers by Quoinlatch. This repository is GPLv3 only and does not offer Skymatic's commercial license. See `../CREDITS.md`.
+
+The image file `desktop/cryptomator.png` that the copied README names is not the upstream logo. It was replaced with the Quoinlatch mark. The historical text still mentions that filename.
+
+```text
 [![cryptomator](cryptomator.png)](https://cryptomator.org/)
 
 [![Build](https://github.com/cryptomator/cryptomator/workflows/Build/badge.svg)](https://github.com/cryptomator/cryptomator/actions/workflows/build.yml?query=branch%3Adevelop)
@@ -110,3 +115,4 @@ Add the `dev` profile to use the `Cryptomator-Dev` settings, log and mount direc
 ## License
 
 This project is dual-licensed under the GPLv3 for FOSS projects as well as a commercial license for independent software vendors and resellers. If you want to modify this application under different conditions, feel free to contact our support team.
+```

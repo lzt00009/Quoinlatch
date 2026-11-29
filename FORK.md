@@ -1,5 +1,7 @@
 # Fork notice
 
+Attribution, upstream commits, and third-party license notices are in [CREDITS.md](CREDITS.md).
+
 Quoinlatch is an unofficial modified version of [Cryptomator for Android](https://github.com/cryptomator/android). It is not published by Skymatic GmbH, it is not endorsed by the Cryptomator project, and it is not the official app.
 
 - Upstream commit: `7fbec3200e6a3028b2f4cbeea9dd08554e11e960` (2026-11-26).

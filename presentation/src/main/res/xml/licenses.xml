@@ -2,6 +2,13 @@
 <PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android">
 	<PreferenceCategory android:title="@string/screen_settings_licenses_label">
 		<Preference
+			android:summary="GPLv3. Unofficial modification of that work. This app does not offer Skymatic's commercial license."
+			android:title="Cryptomator for Android (Skymatic GmbH and contributors)">
+			<intent
+				android:action="android.intent.action.VIEW"
+				android:data="https://github.com/cryptomator/android/tree/7fbec3200e6a3028b2f4cbeea9dd08554e11e960" />
+		</Preference>
+		<Preference
 			android:summary="Apache License v2"
 			android:title="Android Open Source Project (Google, Inc.)">
 			<intent

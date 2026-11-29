@@ -1,7 +1,10 @@
-> Upstream README, kept for attribution. It describes the original project, not Quoinlatch.
-> The signing certificate fingerprint and the commercial-license offer below belong to the upstream authors.
-> This fork is GPLv3 only. It is not offered under that commercial license, and that fingerprint is not this app's.
+# Historical copy of the upstream Android README
 
+This file is a verbatim copy of the README from cryptomator/android at commit `7fbec3200e6a3028b2f4cbeea9dd08554e11e960`. It is kept so that upstream's own description remains available. It is not Quoinlatch documentation.
+
+Store links, the APK signing fingerprint, and any commercial-license wording inside the copy describe the upstream project only. They are not offers by Quoinlatch, not this app's signing certificate, and not a license for this repository. This repository is GPLv3 only and does not offer Skymatic's commercial license. See `CREDITS.md`.
+
+```text
 ![upstream project banner removed from this fork]
 
 
@@ -83,3 +86,4 @@ Help us keep Cryptomator open and inclusive. Please read and follow our [Code of
 ## License
 
 This project is dual-licensed under the GPLv3 for FOSS projects as well as a commercial license for independent software vendors and resellers. If you want to modify this application under different conditions, feel free to contact our support team.
+```

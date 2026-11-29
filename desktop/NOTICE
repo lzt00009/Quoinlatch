@@ -14,16 +14,20 @@ GNU General Public License for more details.
 You should have received a copy of the GNU General Public License
 along with this program. If not, see <https://www.gnu.org/licenses/>.
 
-Quoinlatch Desktop is an unofficial modified version of Cryptomator.
-It is not affiliated with, endorsed by, or supported by Skymatic GmbH
-or the Cryptomator project. This program does not grant, and does not
-claim, any commercial license from Skymatic.
+Quoinlatch Desktop is an unofficial modified version of Cryptomator
+for desktop. The same repository also contains an unofficial
+modification of Cryptomator for Android. It is not affiliated with,
+endorsed by, or supported by Skymatic GmbH or the Cryptomator project.
+This program does not grant, and does not claim, any commercial license
+from Skymatic. The work is GPLv3 only.
 
-The upstream work is cryptomator/cryptomator develop at commit
+The desktop upstream is cryptomator/cryptomator develop at commit
 84505d138a74260545ee7a8e8f80263bf4f7d3b0, licensed under the GNU GPLv3.
-Upstream copyright notices and license headers are kept. New files
-added for this fork are marked with a Quoinlatch copyright and are
-licensed under the GNU GPLv3 only.
+The Android upstream is cryptomator/android at commit
+7fbec3200e6a3028b2f4cbeea9dd08554e11e960, also GNU GPLv3. Upstream
+copyright notices and license headers are kept. New files added for
+this fork are marked with a Quoinlatch copyright and are licensed under
+the GNU GPLv3 only. See ../CREDITS.md.
 
 OpenPGP support uses Bouncy Castle 1.78.1 (MIT-style Bouncy Castle
 licence, with Apache-2.0 code in the OpenPGP bzip helper).
