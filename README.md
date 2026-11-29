@@ -89,4 +89,4 @@ The OpenPGP code uses Bouncy Castle `bcpg-jdk18on` 1.78.1 (Bouncy Castle licence
 
 ## Modified version
 
-Under GPLv3 section 5, this is a modified version of Cryptomator for Android. Changes include the name and icon, the Baidu cloud provider, the on-device key-file wrap, and the OpenPGP key-file layer. Upstream files keep their original license headers. New files carry a Quoinlatch copyright and the GPLv3.
+Under GPLv3 section 5, this is a modified version of Cryptomator for Android. Changes include the name and icon, cloud connection, the on-device key-file wrap, and the OpenPGP key-file layer. Upstream files keep their original license headers. New files carry a Quoinlatch copyright and the GPLv3.
