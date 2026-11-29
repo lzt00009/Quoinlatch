@@ -16,8 +16,6 @@ import javafx.fxml.FXML;
 public class WelcomeController implements FxController {
 
 	private static final Logger LOG = LoggerFactory.getLogger(WelcomeController.class);
-	private static final String GETTING_STARTED_URI = "https://docs.cryptomator.org/desktop/getting-started/";
-
 	private final Application application;
 	private final BooleanBinding noVaultPresent;
 

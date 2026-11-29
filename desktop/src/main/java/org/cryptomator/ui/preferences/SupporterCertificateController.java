@@ -19,10 +19,6 @@ import javafx.stage.Stage;
 @PreferencesScoped
 public class SupporterCertificateController implements FxController {
 
-	private static final String DONATE_URI = "https://cryptomator.org/donate";
-	private static final String SPONSORS_URI = "https://cryptomator.org/sponsors";
-	private static final String SUPPORTER_URI = "https://store.cryptomator.org/desktop";
-
 	private final Application application;
 	private final Stage window;
 	private final LicenseHolder licenseHolder;

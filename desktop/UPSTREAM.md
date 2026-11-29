@@ -1,4 +1,6 @@
-> Upstream README, kept for attribution. It describes the original project, not Quoinlatch. This fork is GPLv3 only and is not offered under any commercial license mentioned below.
+> Upstream README, kept for attribution. It describes the original project, not Quoinlatch.
+> This fork is GPLv3 only. It does not offer, and cannot offer, Skymatic's commercial license.
+> Nothing below is a license, endorsement, or download channel for Quoinlatch.
 
 [![cryptomator](cryptomator.png)](https://cryptomator.org/)
 

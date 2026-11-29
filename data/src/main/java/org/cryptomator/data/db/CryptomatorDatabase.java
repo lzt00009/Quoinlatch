@@ -17,7 +17,7 @@ import org.cryptomator.data.db.entities.VaultEntity;
 @Database(entities = {CloudEntity.class, UpdateCheckEntity.class, VaultEntity.class, DocumentMetadataEntity.class, CachedFileEntity.class}, version = CryptomatorDatabase.VERSION)
 public abstract class CryptomatorDatabase extends RoomDatabase {
 
-	static final String NAME = "Cryptomator";
+	static final String NAME = "Quoinlatch";
 
 	/**
 	 * Continues greenDAO's version numbering, which ended at v14. The tables greenDAO created for v14 match

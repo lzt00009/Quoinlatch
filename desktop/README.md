@@ -2,7 +2,7 @@
 
 Unofficial GPLv3 desktop build of Cryptomator. It is a modified version of [cryptomator/cryptomator](https://github.com/cryptomator/cryptomator) `develop` at commit `84505d138a74260545ee7a8e8f80263bf4f7d3b0`.
 
-Quoinlatch is not affiliated with, endorsed by, or supported by Skymatic GmbH or the Cryptomator project. This tree is licensed only under the GNU GPLv3 (`LICENSE.txt`, `NOTICE`). It is not offered under any commercial license. There is no warranty.
+Quoinlatch is not affiliated with, endorsed by, or supported by Skymatic GmbH or the Cryptomator project. This tree is GPLv3 only (`LICENSE.txt`, `NOTICE`). It does not offer Skymatic's commercial license. There is no warranty.
 
 This directory is a separate source tree from the Android app at the repository root. They can be split into two repositories later. They do not share a build.
 

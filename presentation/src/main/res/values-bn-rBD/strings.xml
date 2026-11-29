@@ -59,10 +59,7 @@
 	<string name="snack_bar_action_title_sort_newest">নতুন থেকে</string>
 	<string name="snack_bar_action_title_sort_oldest">পুরনো থেকে</string>
 	<string name="snack_bar_action_title_sort_biggest">বড় আকারের থেকে</string>
-	<string name="snack_bar_action_title_sort_smallest">ছোট আকারের থেকে</string>
-	<string name="snack_bar_cryptomator_variants_title">আরও পড়ুন</string>
-	<string name="snack_bar_cryptomator_variants_hint">ক্লাউড তালিকায় নেই?</string>
-	<!-- # screens -->
+	<string name="snack_bar_action_title_sort_smallest">ছোট আকারের থেকে</string><!-- # screens -->
 	<!-- # screen: vault list -->
 	<string name="screen_vault_list_actions_title">ক্রিপ্টোমেটরে যুক্ত করুন</string>
 	<string name="screen_vault_list_action_create_new_vault">নতুন ভোল্ট তৈরি করুন</string>

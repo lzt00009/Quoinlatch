@@ -44,23 +44,7 @@ public class ErrorController implements FxController {
 	private static final ObjectMapper JSON = new ObjectMapper();
 	private static final Logger LOG = LoggerFactory.getLogger(ErrorController.class);
 	private static final String USER_AGENT_FORMAT = "Quoinlatch/%s (Build %s) (%s %s %s)";
-	private static final String ERROR_CODES_URL_FORMAT = "https://api.cryptomator.org/desktop/error-codes.json?error-code=%s";
-	private static final String SEARCH_URL_FORMAT = "https://github.com/cryptomator/cryptomator/discussions/categories/errors?discussions_q=category:Errors+%s";
-	private static final String REPORT_URL_FORMAT = "https://github.com/cryptomator/cryptomator/discussions/new?category=Errors&title=Error+%s&body=%s";
 	private static final String SEARCH_ERRORCODE_DELIM = " OR ";
-	private static final String REPORT_BODY_TEMPLATE = """
-			<!-- 💚 Thank you for reporting this error. -->
-			OS: %s / %s
-			App: %s / %s
-			
-			<!-- ✏ Please describe what happened as accurately as possible. -->
-			Description:
-				
-			<!-- 📋 Please also copy and paste the details from the error window. -->
-			Details:
-			
-			<!-- ❗ If the description or the detail text is missing, the discussion will be deleted. -->
-			""";
 
 	private final Application application;
 	private final String stackTrace;
@@ -104,30 +88,14 @@ public class ErrorController implements FxController {
 
 	@FXML
 	public void showSolution() {
-		if (matchingErrorDiscussion.isNotNull().get()) {
-			var discussion = matchingErrorDiscussion.get();
-			if (discussion != null) {
-				application.getHostServices().showDocument(discussion.url);
-			}
-		}
 	}
 
 	@FXML
 	public void searchError() {
-		var searchTerm = URLEncoder.encode(getErrorCode().replace(ErrorCode.DELIM, SEARCH_ERRORCODE_DELIM), StandardCharsets.UTF_8);
-		application.getHostServices().showDocument(SEARCH_URL_FORMAT.formatted(searchTerm));
 	}
 
 	@FXML
 	public void reportError() {
-		var title = URLEncoder.encode(getErrorCode(), StandardCharsets.UTF_8);
-		var enhancedTemplate = String.format(REPORT_BODY_TEMPLATE, //
-				System.getProperty("os.name"), //
-				System.getProperty("os.version"), //
-				environment.getAppVersion(), //
-				environment.getBuildNumber().orElse("undefined"));
-		var body = URLEncoder.encode(enhancedTemplate, StandardCharsets.UTF_8);
-		application.getHostServices().showDocument(REPORT_URL_FORMAT.formatted(title, body));
 	}
 
 	@FXML
@@ -147,23 +115,7 @@ public class ErrorController implements FxController {
 
 	@FXML
 	public void lookUpSolution() {
-		String userAgent = USER_AGENT_FORMAT.formatted( //
-				environment.getAppVersion(), //
-				environment.getBuildNumber().orElse("undefined"), //
-				System.getProperty("os.name"), //
-				System.getProperty("os.version"), //
-				System.getProperty("os.arch"));
-		isLoadingHttpResponse.set(true);
-		askedForLookupDatabasePermission.set(true);
-		HttpClient httpClient = HttpClient.newBuilder().version(HttpClient.Version.HTTP_1_1).build();
-		HttpRequest httpRequest = HttpRequest.newBuilder()//
-				.header("User-Agent", userAgent)
-				.timeout(Duration.ofSeconds(10))
-				.uri(URI.create(ERROR_CODES_URL_FORMAT.formatted(URLEncoder.encode(errorCode.toString(),StandardCharsets.UTF_8))))//
-				.build();
-		httpClient.sendAsync(httpRequest, HttpResponse.BodyHandlers.ofInputStream())//
-				.thenAcceptAsync(this::loadHttpResponse, executorService)//
-				.whenCompleteAsync((r, e) -> isLoadingHttpResponse.set(false), Platform::runLater);
+		// This unofficial build does not query the upstream error-code service.
 	}
 
 	private void loadHttpResponse(HttpResponse<InputStream> response) {

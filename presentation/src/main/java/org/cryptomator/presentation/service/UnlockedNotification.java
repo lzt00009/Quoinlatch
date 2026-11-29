@@ -31,7 +31,7 @@ class UnlockedNotification {
 	private static final int NOTIFICATION_ID = 94873;
 	private static final String NOTIFICATION_CHANNEL_ID = "65478";
 	private static final String NOTIFICATION_CHANNEL_NAME = "Quoinlatch";
-	private static final String NOTIFICATION_GROUP_KEY = "CryptomatorGroup";
+	private static final String NOTIFICATION_GROUP_KEY = "QuoinlatchGroup";
 
 	private final Service service;
 	private final AutolockTimeout autolockTimeout;

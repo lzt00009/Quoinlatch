@@ -112,10 +112,7 @@
 	<string name="snack_bar_action_title_sort_newest">الأحدث أولاً</string>
 	<string name="snack_bar_action_title_sort_oldest">الأقدم أولاً</string>
 	<string name="snack_bar_action_title_sort_biggest">الأكبر حجماً اولاً</string>
-	<string name="snack_bar_action_title_sort_smallest">الأصغر حجماً اولاً</string>
-	<string name="snack_bar_cryptomator_variants_title">إقرأ المزيد</string>
-	<string name="snack_bar_cryptomator_variants_hint">السحابة ليست في اللائحة؟</string>
-	<!-- # screens -->
+	<string name="snack_bar_action_title_sort_smallest">الأصغر حجماً اولاً</string><!-- # screens -->
 	<!-- # screen: vault list -->
 	<string name="screen_vault_list_actions_title">أضف إلى Quoinlatch</string>
 	<string name="screen_vault_list_action_create_new_vault">إنشاء مخزن جديد</string>
@@ -278,20 +275,7 @@
 	<!-- ## screen: authenticate cloud -->
 	<string name="screen_authenticate_auth_authentication_failed">تعذر المصادقة على %1$s.</string>
 	<string name="screen_update_pcloud_connections_title">تحديث بيانات اعتماد pCloud</string>
-	<!-- ## screen: cryptomator app variants -->
-	<string name="screen_cryptomator_variants_title">اصناف Quoinlatch</string>
-	<string name="screen_cryptomator_variants_lite_title">مستودع تطبيقات F-Droid الرئيسي</string>
-	<string name="screen_cryptomator_variants_lite_description">مستبعد لأنها تتطلب مفاتيح API.</string>
-	<string name="screen_cryptomator_variants_lite_install">تثبيت</string>
-	<string name="screen_cryptomator_variants_fdroid_title">مستودع تطبيقات Quoinlatch F-Droid</string>
-	<string name="screen_cryptomator_variants_fdroid_description">استبعدت لأنها تعتمد على برامج ملكية خاصة.</string>
-	<string name="screen_cryptomator_variants_fdroid_add_repo_hint">إضافة Quoinlatch إلى مستودع تطبيقات F-Droid.</string>
-	<string name="screen_cryptomator_variants_fdroid_add_repo">إضافة</string>
-	<string name="screen_cryptomator_variants_fdroid_install_hint">تثبيت Quoinlatch باستخدام F-Droid.\nإذا ظهر خطأ \"لم يتم العثور\"، انتظر حتى الانتهاء من تحديث قائمة تطبيقات F-Droid.</string>
-	<string name="screen_cryptomator_variants_website_title">الموقع</string>
-	<string name="screen_cryptomator_variants_website_description">تحتوي برامج ملكية خاصة.</string>
-	<string name="screen_cryptomator_variants_installation_hint">التبديل من أو إلى مستودع تطبيقات F-Droid الرئيسي يستلزم إعداد نسخة جديد من التطبيق.</string>
-	<!-- # dialogs -->
+	<!-- ## screen: cryptomator app variants --><!-- # dialogs -->
 	<string name="dialog_button_cancel">إلغاء</string>
 	<string name="dialog_enter_password_positive_button">افتح</string>
 	<string name="dialog_change_password_old_password_label">كلمة المرور القديمة</string>
@@ -369,17 +353,17 @@
 	<string name="dialog_debug_mode_disclaimer_hint">في هذا الوضع، يمكن كتابة البيانات الحساسة إلى ملف تسجيل على جهازك (على سبيل المثال أسماء الملفات والمسارات). كلمة المرور، ملفات تعريف الارتباط، إلخ. مستبعدة صراحة.\n\nتذكر تعطيل وضع التصحيح في أقرب وقت ممكن.</string>
 	<string name="dialog_debug_mode_disclaimer_title">انتباه</string>
 	<string name="dialog_debug_mode_positive_button">تفعيل</string>
-	<string name="dialog_disable_app_obscured_disclaimer_hint">هذا الإعداد هو ميزة أمنية تمنع التطبيقات الأخرى من استدراج المستخدمين لفعل أشياء لا يريدون القيام بها.\n\nبتعطيليها, أنت تؤكد أنك <a href="https://docs.cryptomator.org/en/latest/android/settings/#block-app-when-obscured">على علم بالمخاطر</a>.</string>
+	<string name="dialog_disable_app_obscured_disclaimer_hint">هذا الإعداد هو ميزة أمنية تمنع التطبيقات الأخرى من استدراج المستخدمين لفعل أشياء لا يريدون القيام بها.\n\nبتعطيليها, أنت تؤكد أنك على علم بالمخاطر.</string>
 	<string name="dialog_disable_app_obscured_disclaimer_title">انتباه</string>
 	<string name="dialog_disable_app_obscured_positive_button">تعطيل</string>
 	<string name="dialog_app_is_obscured_info_title">التطبيق غامض</string>
-	<string name="dialog_app_is_obscured_info_hint">يقوم تطبيق آخر بعرض شيء فوق Quoinlatch (على سبيل المثال فلتر الضوء الأزرق أو تطبيق الوضع الليلي). لأسباب أمنية، تم تعطيل Quoinlatch\n\n<a href="https://docs.cryptomator.org/en/latest/android/settings/#block-app-when-obscured">كيفية تمكين Quoinlatch</a></string>
+	<string name="dialog_app_is_obscured_info_hint">يقوم تطبيق آخر بعرض شيء فوق Quoinlatch (على سبيل المثال فلتر الضوء الأزرق أو تطبيق الوضع الليلي). لأسباب أمنية، تم تعطيل Quoinlatch\n\nكيفية تمكين Quoinlatch</string>
 	<string name="dialog_app_is_obscured_info_neutral_button">إغلاق</string>
 	<string name="dialog_vaults_removed_during_migration_title">رجاءً أعِد إضافَةَ خزائن لسحابة %1s</string>
 	<string name="dialog_vaults_removed_during_migration_hint">أثناء التحول إلى إصدار هذا التطبيق، تتوجب إزالة الخزائن التالية:\n%2s \n\nهذه الخزائن ستحذف فقط من هذا التطبيق وليس من التخزين السحابي. عذرا على الإزعاج قم بإعادة إضافة هذه الخزائن لمواصلة العمل بها.</string>
 	<string name="dialog_vault_is_root_folder_of_cloud_title">الخزنة هي \"المجلد الرئيس\" للاتصال السحابي</string>
 	<string name="dialog_vault_is_root_folder_of_cloud_hint">لإضافة هذه الخزنة، أنشئ اتصالًا سحابيا جديدا بحيث يكون مجلده الرئيس هو نفسه المجلد الرئيس لهذه الخزنة.</string>
-	<string name="dialog_disable_secure_screen_disclaimer_hint">هذا الإعداد هو ميزة أمنية تمنع التطبيقات الأخرى من استدراج المستخدمين لفعل أشياء لا يريدون القيام بها.\n\nبتعطيليها, أنت تؤكد أنك <a href="https://docs.cryptomator.org/en/latest/android/settings/#screen-security">على علم بالمخاطر</a>.</string>
+	<string name="dialog_disable_secure_screen_disclaimer_hint">هذا الإعداد هو ميزة أمنية تمنع التطبيقات الأخرى من استدراج المستخدمين لفعل أشياء لا يريدون القيام بها.\n\nبتعطيليها, أنت تؤكد أنك على علم بالمخاطر.</string>
 	<string name="dialog_delete_cloud_connection_with_vaults_message">هل أنت متيقِّن من رغبتك بحذف هذا الاتصال السحابي؟</string>
 	<string name="dialog_delete_cloud_connection_with_vaults_hint">سوف يقوم هذا الأمر بحذف الإتصال بمقدم الخدمة السحابية و كل المخازن المرتبطة به.</string>
 	<string name="dialog_confirm_delete_multiple_title">حذف %1$d عناصر؟</string>

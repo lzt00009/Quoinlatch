@@ -24,7 +24,6 @@ import org.cryptomator.presentation.service.ProductInfo
 import org.cryptomator.presentation.ui.activity.AutoUploadChooseVaultActivity
 import org.cryptomator.presentation.ui.activity.BiometricAuthSettingsActivity
 import org.cryptomator.presentation.ui.activity.CloudSettingsActivity
-import org.cryptomator.presentation.ui.activity.CryptomatorVariantsActivity
 import org.cryptomator.presentation.ui.activity.LicensesActivity
 import org.cryptomator.presentation.ui.activity.SettingsActivity
 import org.cryptomator.presentation.ui.dialog.DebugModeDisclaimerDialog
@@ -35,7 +34,6 @@ import org.cryptomator.presentation.ui.layout.PreferenceFragmentCompatLayout
 import org.cryptomator.presentation.util.ReviewRequester
 import org.cryptomator.util.FlavorConfig
 import org.cryptomator.util.SharedPreferencesHandler
-import org.cryptomator.util.SharedPreferencesHandler.Companion.CRYPTOMATOR_VARIANTS
 import java.lang.Boolean.FALSE
 import java.lang.Boolean.TRUE
 import java.lang.String.format
@@ -55,7 +53,6 @@ class SettingsFragment : PreferenceFragmentCompatLayout() {
 		isBiometricAuthenticationNotAvailableRemovePreference()
 		setupAppVersion()
 		setupLicense()
-		setupCryptomatorVariants()
 		setupRateApp()
 	}
 
@@ -306,14 +303,6 @@ class SettingsFragment : PreferenceFragmentCompatLayout() {
 		}
 	}
 
-	private fun setupCryptomatorVariants() {
-		if (FlavorConfig.isPremiumFlavor || FlavorConfig.isFreemiumFlavor || FlavorConfig.isAccrescentFlavor) {
-			(findPreference(CRYPTOMATOR_VARIANTS) as Preference?)?.let { preference ->
-				(findPreference(getString(R.string.screen_settings_section_general)) as PreferenceCategory?)?.removePreference(preference)
-			}
-		}
-	}
-
 	private fun setupRateApp() {
 		val rateAppPref = findPreference(RATE_APP_ITEM_KEY) as Preference? ?: return
 		val storeListingIntent = ReviewRequester.storeListingIntent(requireContext())
@@ -342,9 +331,6 @@ class SettingsFragment : PreferenceFragmentCompatLayout() {
 
 		(findPreference(SharedPreferencesHandler.CLOUD_SETTINGS) as Preference?)?.intent = Intent(context, CloudSettingsActivity::class.java)
 		(findPreference(SharedPreferencesHandler.BIOMETRIC_AUTHENTICATION) as Preference?)?.intent = Intent(context, BiometricAuthSettingsActivity::class.java)
-		if (!FlavorConfig.isPremiumFlavor) {
-			(findPreference(SharedPreferencesHandler.CRYPTOMATOR_VARIANTS) as Preference?)?.intent = Intent(context, CryptomatorVariantsActivity::class.java)
-		}
 		(findPreference(SharedPreferencesHandler.PHOTO_UPLOAD_VAULT) as Preference?)?.intent = Intent(context, AutoUploadChooseVaultActivity::class.java)
 		(findPreference(SharedPreferencesHandler.LICENSES_ACTIVITY) as Preference?)?.intent = Intent(context, LicensesActivity::class.java)
 		sharedPreferencesHandler.addLicenseChangedListeners(licenseChangeListener)

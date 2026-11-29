@@ -98,16 +98,7 @@ class ChooseCloudServicePresenter @Inject constructor( //
 	}
 
 	fun showCloudMissingSnackbarHintInLiteVariant() {
-		if (FlavorConfig.isLiteFlavor) {
-			view?.showSnackbar(R.string.snack_bar_cryptomator_variants_hint, object : SnackbarAction {
-				override fun onClick(v: View?) {
-					startIntent(Intents.cryptomatorVariantsIntent())
-				}
-
-				override val text: Int
-					get() = R.string.snack_bar_cryptomator_variants_title
-			})
-		}
+		// This fork does not offer official store variants.
 	}
 
 	init {

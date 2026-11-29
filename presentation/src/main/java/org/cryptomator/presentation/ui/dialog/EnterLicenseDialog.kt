@@ -40,7 +40,7 @@ class EnterLicenseDialog : BaseProgressErrorDialog<EnterLicenseDialog.Callback, 
 				binding.etLicense.nextFocusForwardId = button.id
 			}
 			binding.tvMessage.setOnClickListener {
-				startActivity(Intent(Intent.ACTION_VIEW, Uri.parse("https://cryptomator.org/android/")))
+				// This unofficial build does not open an official store page.
 			}
 			registerOnEditorDoneActionAndPerformButtonClick(binding.etLicense) { checkLicenseButton!! }
 		}

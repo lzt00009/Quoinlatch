@@ -1,5 +1,5 @@
 Source: quoinlatch
-Maintainer: Quoinlatch contributors <nobody@localhost>
+Maintainer: Quoinlatch contributors
 Section: utils
 Priority: optional
 Build-Depends: debhelper (>=10), coffeelibs-jdk-27 (>= 27.0.1.0.3+1-0ppa1), libgtk-3-0 (>= 3.20.0), libxxf86vm1, libgl1

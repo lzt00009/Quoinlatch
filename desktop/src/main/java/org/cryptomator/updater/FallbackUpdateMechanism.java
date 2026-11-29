@@ -29,12 +29,7 @@ import java.nio.charset.StandardCharsets;
 public class FallbackUpdateMechanism implements UpdateMechanism<FallbackUpdateInfo> {
 
 	private static final Logger LOG = LoggerFactory.getLogger(FallbackUpdateMechanism.class);
-	private static final String LATEST_VERSION_API_URL = "https://api.cryptomator.org/connect/apps/desktop/latest-version";
 	private static final ObjectMapper MAPPER = new ObjectMapper();
-	private static final String DOWNLOADS_URI_TEMPLATE = "https://cryptomator.org/downloads/" //
-			+ "?utm_source=cryptomator-desktop" //
-			+ "&utm_medium=update-notification&" //
-			+ "utm_campaign=app-update-%s";
 
 	private final Application app;
 	private final Environment env;

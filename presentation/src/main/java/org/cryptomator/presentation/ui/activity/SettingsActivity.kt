@@ -106,10 +106,7 @@ class SettingsActivity : BaseActivity<ActivitySettingsBinding>(ActivitySettingsB
 	}
 
 	override fun showUpdateWebsite() {
-		val url = "https://cryptomator.org/android/"
-		val intent = Intent(Intent.ACTION_VIEW)
-		intent.data = Uri.parse(url)
-		startActivity(intent)
+		// This unofficial build does not open an official download page.
 	}
 
 	override fun installUpdate() {

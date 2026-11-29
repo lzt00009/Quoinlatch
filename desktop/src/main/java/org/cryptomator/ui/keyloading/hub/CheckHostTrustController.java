@@ -113,7 +113,7 @@ public class CheckHostTrustController implements FxController {
 			hostnames.add(getAuthority(canonicalAuthUri));
 			renderHostnames(); // ask user whether to trust these hosts
 		} else {
-			LOG.warn("Cryptomator is not allowed to connect to {}. Check your {} config.", getAuthority(canonicalHubUri), Environment.HUB_ALLOWED_HOSTS_PROP_NAME);
+			LOG.warn("Quoinlatch is not allowed to connect to {}. Check your {} config.", getAuthority(canonicalHubUri), Environment.HUB_ALLOWED_HOSTS_PROP_NAME);
 			deny();
 		}
 	}

@@ -18,11 +18,8 @@ import java.net.URISyntaxException;
 public class ShareVaultController implements FxController {
 
 	private static final String SCHEME_PREFIX = "hub+";
-	private static final String VISIT_HUB_URL = "https://cryptomator.org/hub/" //
-			+ "?utm_source=cryptomator-desktop" //
-			+ "&utm_medium=app" //
-			+ "&utm_campaign=share-vault";
-	private static final String BEST_PRACTICES_URL = "https://docs.cryptomator.org/security/best-practices/#sharing-of-vaults";
+	private static final String VISIT_HUB_URL = "";
+	private static final String BEST_PRACTICES_URL = "";
 
 	private final Stage window;
 	private final Lazy<Application> application;
@@ -46,7 +43,6 @@ public class ShareVaultController implements FxController {
 
 	@FXML
 	public void visitHub() {
-		application.get().getHostServices().showDocument(VISIT_HUB_URL);
 	}
 
 	@FXML
@@ -56,7 +52,6 @@ public class ShareVaultController implements FxController {
 
 	@FXML
 	public void visitBestPractices() {
-		application.get().getHostServices().showDocument(BEST_PRACTICES_URL);
 	}
 
 	private static URI getHubUri(Vault vault) {

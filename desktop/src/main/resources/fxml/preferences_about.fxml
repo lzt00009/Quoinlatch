@@ -22,7 +22,7 @@
 			</ImageView>
 			<VBox spacing="3" HBox.hgrow="ALWAYS" alignment="CENTER_LEFT">
 				<FormattedLabel styleClass="label-extra-large" format="Quoinlatch %s" arg1="${controller.fullApplicationVersion}"/>
-				<FormattedLabel format="© 2016 – %s Skymatic GmbH" arg1="${controller.copyrightEndYear}"/>
+				<FormattedLabel format="© %s Quoinlatch contributors. GPLv3 only." arg1="${controller.copyrightEndYear}"/>
 			</VBox>
 		</HBox>
 

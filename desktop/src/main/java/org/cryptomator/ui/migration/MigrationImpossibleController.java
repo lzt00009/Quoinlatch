@@ -10,8 +10,6 @@ import javafx.stage.Stage;
 
 public class MigrationImpossibleController implements FxController {
 
-	private static final String HELP_URI = "https://docs.cryptomator.org/help/manual-migration/";
-
 	private final Application application;
 	private final Stage window;
 	private final Vault vault;
@@ -40,7 +38,7 @@ public class MigrationImpossibleController implements FxController {
 	}
 
 	public String getHelpUri() {
-		return HELP_URI;
+		return "";
 	}
 
 }

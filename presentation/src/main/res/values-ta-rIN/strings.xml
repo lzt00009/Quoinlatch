@@ -46,10 +46,7 @@
 	<string name="snack_bar_action_title_sort_newest">புதியது முதலில்</string>
 	<string name="snack_bar_action_title_sort_oldest">பழயது முதலில்</string>
 	<string name="snack_bar_action_title_sort_biggest">மிகப்பெரியது முதலில்</string>
-	<string name="snack_bar_action_title_sort_smallest">மிகச்சிறியது முதலில்</string>
-	<string name="snack_bar_cryptomator_variants_title">மேலும் வாசிக்க</string>
-	<string name="snack_bar_cryptomator_variants_hint">மேகக்கணி பட்டியலில் இல்லையா?</string>
-	<!-- # screens -->
+	<string name="snack_bar_action_title_sort_smallest">மிகச்சிறியது முதலில்</string><!-- # screens -->
 	<!-- # screen: vault list -->
 	<string name="screen_vault_list_actions_title">Quoinlatch இல் சேர்</string>
 	<string name="screen_vault_list_action_create_new_vault">புதிய பெட்டகத்தை உருவாக்கவும்</string>

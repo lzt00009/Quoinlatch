@@ -87,10 +87,7 @@
 	<string name="snack_bar_action_title_sort_newest">Jaunākie vispirms</string>
 	<string name="snack_bar_action_title_sort_oldest">Vecākie vispirms</string>
 	<string name="snack_bar_action_title_sort_biggest">Lielākie vispirms</string>
-	<string name="snack_bar_action_title_sort_smallest">Mazākie vispirms</string>
-	<string name="snack_bar_cryptomator_variants_title">Rādīt vairāk</string>
-	<string name="snack_bar_cryptomator_variants_hint">Mākonis nav sarakstā?</string>
-	<!-- # screens -->
+	<string name="snack_bar_action_title_sort_smallest">Mazākie vispirms</string><!-- # screens -->
 	<!-- # screen: vault list -->
 	<string name="screen_vault_list_actions_title">Pievienot Quoinlatch</string>
 	<string name="screen_vault_list_action_create_new_vault">Izveidot jaunu glabātavu</string>
@@ -249,20 +246,7 @@
 	<!-- ## screen: authenticate cloud -->
 	<string name="screen_authenticate_auth_authentication_failed">%1$s nevarēja autentificēt.</string>
 	<string name="screen_update_pcloud_connections_title">Atjaunināt pCloud pieteikšanās datus</string>
-	<!-- ## screen: cryptomator app variants -->
-	<string name="screen_cryptomator_variants_title">Quoinlatch paveidi</string>
-	<string name="screen_cryptomator_variants_lite_title">Galvenā F-Droid glabātava</string>
-	<string name="screen_cryptomator_variants_lite_description">Nav iekļauti, jo tiem ir nepieciešamas API atslēgas.</string>
-	<string name="screen_cryptomator_variants_lite_install">Uzstādīt</string>
-	<string name="screen_cryptomator_variants_fdroid_title">Quoinlatch F-Droid glabātava</string>
-	<string name="screen_cryptomator_variants_fdroid_description">Nav iekļauts, jo tas satur slēgtas atkarības.</string>
-	<string name="screen_cryptomator_variants_fdroid_add_repo_hint">Pievienot Quoinlatch glabātavu F-Droid lietotnē.</string>
-	<string name="screen_cryptomator_variants_fdroid_add_repo">Pievienot</string>
-	<string name="screen_cryptomator_variants_fdroid_install_hint">Uzstādīt Quoinlatch ar F-Droid.\nJa netiks atrasta, tiks attēlota kļūda. Jāgaida līdz F-Droid sinhronizēšana būs pabeigta.</string>
-	<string name="screen_cryptomator_variants_website_title">Tīmekļvietne</string>
-	<string name="screen_cryptomator_variants_website_description">Satur īpašumatkarības.</string>
-	<string name="screen_cryptomator_variants_installation_hint">Ir nepieciešama lietotnes iestatīšana no jauna, lai pārslēgtos no vai uz galveno F-Droid glabātavu.</string>
-	<!-- # dialogs -->
+	<!-- ## screen: cryptomator app variants --><!-- # dialogs -->
 	<string name="dialog_button_cancel">Atcelt</string>
 	<string name="dialog_enter_password_positive_button">Atslēgt</string>
 	<string name="dialog_change_password_old_password_label">Iepriekšējā parole</string>
@@ -339,17 +323,17 @@
 	<string name="dialog_debug_mode_disclaimer_hint">Ar atkļūdošanu jūtīgi dati var tikt ierakstīti žurnāla datnē šajā ierīcē (piemēram, datņu nosaukumi un ceļi). Paroles, sīkdatnes utt. noteikti netiek iekļautas.\n\nJāatceras atspējot atkļūdošanu, tiklīdz tas ir iespējams.</string>
 	<string name="dialog_debug_mode_disclaimer_title">Uzmanību</string>
 	<string name="dialog_debug_mode_positive_button">Iespējot</string>
-	<string name="dialog_disable_app_obscured_disclaimer_hint">Šis iestatījums ir drošības iespēja un liedz citām lietotnēm ar viltu pamudināt lietotājus veikt darbības, kuras viņi nevēlas darīt.\n\nAr atspējošanu tiek apliecināts, ka tiek <a href="https://docs.cryptomator.org/en/latest/android/settings/#block-app-when-obscured">apzināti riski</a>.</string>
+	<string name="dialog_disable_app_obscured_disclaimer_hint">Šis iestatījums ir drošības iespēja un liedz citām lietotnēm ar viltu pamudināt lietotājus veikt darbības, kuras viņi nevēlas darīt.\n\nAr atspējošanu tiek apliecināts, ka tiek apzināti riski.</string>
 	<string name="dialog_disable_app_obscured_disclaimer_title">Uzmanību</string>
 	<string name="dialog_disable_app_obscured_positive_button">Atspējot</string>
 	<string name="dialog_app_is_obscured_info_title">Lietotne ir aizsegta</string>
-	<string name="dialog_app_is_obscured_info_hint">Cita lietotne kaut ko attēlo virs Quoinlatch (piemēram, zilās gaismas aizturēšanas vai nakts krāsu lietotne). Drošības iemeslu dēļ Quoinlatch ir atspējota.\n\n<a href="https://docs.cryptomator.org/en/latest/android/settings/#block-app-when-obscured">Kā iespējot Quoinlatch</a></string>
+	<string name="dialog_app_is_obscured_info_hint">Cita lietotne kaut ko attēlo virs Quoinlatch (piemēram, zilās gaismas aizturēšanas vai nakts krāsu lietotne). Drošības iemeslu dēļ Quoinlatch ir atspējota.\n\nKā iespējot Quoinlatch</string>
 	<string name="dialog_app_is_obscured_info_neutral_button">Aizvērt</string>
 	<string name="dialog_vaults_removed_during_migration_title">Lūgums no jauna pievienot glabātavas %1s mākonim</string>
 	<string name="dialog_vaults_removed_during_migration_hint">Lai arī pārietu uz šo lietotnes versiju, mums ir nepieciešams noņemt no lietotnes zemāk esošās glabātavas:\n%2s\n\nTās netiks noņemts no mākoņa, bet tikai no šīs lietotnes. Atvainojamies par sagādātajām neērtībām un lūdzam no jauna pievienot šīs glabātavas, lai turpinātu ar tām darboties.</string>
 	<string name="dialog_vault_is_root_folder_of_cloud_title">Glabātava ir savienojuma ar mākoni pamata mape</string>
 	<string name="dialog_vault_is_root_folder_of_cloud_hint">Jāizveido jauns savienojums ar mākoni, kurā jāatlasa vismaz šīs glabātavas iekļaujošā mape kā pamatmape, lai pievienotu šo glabātavu.</string>
-	<string name="dialog_disable_secure_screen_disclaimer_hint">Šis iestatījums ir drošības iespēja un liedz citām lietotnēm ar viltu pamudināt lietotājus veikt darbības, kuras viņi nevēlas darīt.\n\nAr atspējošanu tiek apliecināts, ka tiek <a href="https://docs.cryptomator.org/en/latest/android/settings/#screen-security">apzināti riski</a>.</string>
+	<string name="dialog_disable_secure_screen_disclaimer_hint">Šis iestatījums ir drošības iespēja un liedz citām lietotnēm ar viltu pamudināt lietotājus veikt darbības, kuras viņi nevēlas darīt.\n\nAr atspējošanu tiek apliecināts, ka tiek apzināti riski.</string>
 	<string name="dialog_delete_cloud_connection_with_vaults_message">Vai tiešām noņemt šo mākoņa savienojumu?</string>
 	<string name="dialog_delete_cloud_connection_with_vaults_hint">Šī darbība noņems mākoņa savienojumu visas glabātavas tajā.</string>
 	<string name="dialog_confirm_delete_multiple_title">Izdzēst %1$d vienumus?</string>

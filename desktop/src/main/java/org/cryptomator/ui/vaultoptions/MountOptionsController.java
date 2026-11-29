@@ -290,7 +290,6 @@ public class MountOptionsController implements FxController {
 	}
 
 	public void openDocs() {
-		application.get().getHostServices().showDocument(VolumePreferencesController.DOCS_MOUNTING_URL);
 	}
 
 	private boolean validateLoopbackPort() {

@@ -99,10 +99,7 @@
 	<string name="snack_bar_action_title_sort_newest">由新至舊</string>
 	<string name="snack_bar_action_title_sort_oldest">由舊至新</string>
 	<string name="snack_bar_action_title_sort_biggest">由大至小</string>
-	<string name="snack_bar_action_title_sort_smallest">由小至大</string>
-	<string name="snack_bar_cryptomator_variants_title">了解更多</string>
-	<string name="snack_bar_cryptomator_variants_hint">未列出您的雲端服務？</string>
-	<!-- # screens -->
+	<string name="snack_bar_action_title_sort_smallest">由小至大</string><!-- # screens -->
 	<!-- # screen: vault list -->
 	<string name="screen_vault_list_actions_title">加到 Quoinlatch</string>
 	<string name="screen_vault_list_action_create_new_vault">建立新加密庫</string>
@@ -260,20 +257,7 @@
 	<!-- ## screen: authenticate cloud -->
 	<string name="screen_authenticate_auth_authentication_failed">無法驗證 %1$s 。</string>
 	<string name="screen_update_pcloud_connections_title">更新 pCloud 帳戶資訊</string>
-	<!-- ## screen: cryptomator app variants -->
-	<string name="screen_cryptomator_variants_title">Quoinlatch 的不同版本</string>
-	<string name="screen_cryptomator_variants_lite_title">主流的 F-Droid Repository</string>
-	<string name="screen_cryptomator_variants_lite_description">因為其需要 API 密鑰，所以未含括。</string>
-	<string name="screen_cryptomator_variants_lite_install">安装</string>
-	<string name="screen_cryptomator_variants_fdroid_title">Quoinlatch F-Droid Repository</string>
-	<string name="screen_cryptomator_variants_fdroid_description">已排除，因為其含有私有的依賴庫。</string>
-	<string name="screen_cryptomator_variants_fdroid_add_repo_hint">添加 Quoinlatch 的 Repository 至 F-Droid</string>
-	<string name="screen_cryptomator_variants_fdroid_add_repo">增加</string>
-	<string name="screen_cryptomator_variants_fdroid_install_hint">透過 F-Droid 安裝 Quoinlatch。\n若無法搜索到 Quoinlatch，請等待 F-Droid 完成同步。</string>
-	<string name="screen_cryptomator_variants_website_title">網站</string>
-	<string name="screen_cryptomator_variants_website_description">含有私有的依賴庫（proprietary dependencies）。</string>
-	<string name="screen_cryptomator_variants_installation_hint">切換自主流 F-Droid Repository 或切換到主流 F-Droid Repository 的不同版本會需要重新設定 App</string>
-	<!-- # dialogs -->
+	<!-- ## screen: cryptomator app variants --><!-- # dialogs -->
 	<string name="dialog_button_cancel">取消</string>
 	<string name="dialog_enter_password_positive_button">解鎖</string>
 	<string name="dialog_change_password_old_password_label">舊密碼</string>
@@ -350,17 +334,17 @@
 	<string name="dialog_debug_mode_disclaimer_hint">在此模式下，敏感數據可能會寫入您設備上的日誌文件（例如文件名和路徑）。密碼、 cookies 等被明確排除在外。\n\n請記住盡快停用除錯模式。</string>
 	<string name="dialog_debug_mode_disclaimer_title">注意</string>
 	<string name="dialog_debug_mode_positive_button">啟用</string>
-	<string name="dialog_disable_app_obscured_disclaimer_hint">此設定是一項安全功能，可防止其他應用程式誤導用戶錯誤地操作。\n\n如果停用這項功能，請確定你已經了解<a href="https://docs.cryptomator.org/en/latest/android/settings/#block-app-when-obscured">風險</a>。</string>
+	<string name="dialog_disable_app_obscured_disclaimer_hint">此設定是一項安全功能，可防止其他應用程式誤導用戶錯誤地操作。\n\n如果停用這項功能，請確定你已經了解風險。</string>
 	<string name="dialog_disable_app_obscured_disclaimer_title">注意</string>
 	<string name="dialog_disable_app_obscured_positive_button">停用</string>
 	<string name="dialog_app_is_obscured_info_title">應用程式畫面被遮擋</string>
-	<string name="dialog_app_is_obscured_info_hint">有應用程式在 Quoinlatch App 畫面上方顯示，如藍光過濾器或負責夜間模式的應用程式。基於安全考慮，Quoinlatch 已自動禁用。\n\n<a href="https://docs.cryptomator.org/en/latest/android/settings/#block-app-when-obscured">如何啟用 Quoinlatch</a></string>
+	<string name="dialog_app_is_obscured_info_hint">有應用程式在 Quoinlatch App 畫面上方顯示，如藍光過濾器或負責夜間模式的應用程式。基於安全考慮，Quoinlatch 已自動禁用。\n\n如何啟用 Quoinlatch</string>
 	<string name="dialog_app_is_obscured_info_neutral_button">關閉</string>
 	<string name="dialog_vaults_removed_during_migration_title">請重新加入 %1s 加密庫的雲端服務。</string>
 	<string name="dialog_vaults_removed_during_migration_hint">更新到此應用程式版本時，需要從程式移除以下加密庫。\n%2s\n\n這些加密檔案庫不會從雲端刪除，而只是從這程式中移除。很抱歉給您帶來不便，請重新加入這些加密庫以繼續使用。</string>
 	<string name="dialog_vault_is_root_folder_of_cloud_title">加密庫是雲端連接的原始資料夾（根目錄）</string>
 	<string name="dialog_vault_is_root_folder_of_cloud_hint">若要加入此加密庫，請先建立新的雲端連接、並選擇此加密庫資料夾的上一層作為根文件夾。</string>
-	<string name="dialog_disable_secure_screen_disclaimer_hint">此設定是一項安全功能，可防止其他應用程式誤導用戶錯誤地操作。\n\n如果停用這項功能，請確定你已經了解<a href="https://docs.cryptomator.org/en/latest/android/settings/#screen-security">風險</a>。</string>
+	<string name="dialog_disable_secure_screen_disclaimer_hint">此設定是一項安全功能，可防止其他應用程式誤導用戶錯誤地操作。\n\n如果停用這項功能，請確定你已經了解風險。</string>
 	<string name="dialog_delete_cloud_connection_with_vaults_message">確定要取消此雲端連結嗎？</string>
 	<string name="dialog_delete_cloud_connection_with_vaults_hint">此操作將取消所有雲端連接、並刪除該雲端的加密庫。</string>
 	<string name="dialog_confirm_delete_multiple_title">是否刪除 %1$d 個項目？</string>

@@ -82,10 +82,7 @@
 	<string name="snack_bar_action_title_sort_newest">Najnowsze na początku</string>
 	<string name="snack_bar_action_title_sort_oldest">Najstarsze na początku</string>
 	<string name="snack_bar_action_title_sort_biggest">Największe na początku</string>
-	<string name="snack_bar_action_title_sort_smallest">Najmniejsze na początku</string>
-	<string name="snack_bar_cryptomator_variants_title">Zobacz więcej</string>
-	<string name="snack_bar_cryptomator_variants_hint">Brak chmury na liście?</string>
-	<!-- # screens -->
+	<string name="snack_bar_action_title_sort_smallest">Najmniejsze na początku</string><!-- # screens -->
 	<!-- # screen: vault list -->
 	<string name="screen_vault_list_actions_title">Dodaj do aplikacji Quoinlatch</string>
 	<string name="screen_vault_list_action_create_new_vault">Utwórz nowy sejf</string>
@@ -245,20 +242,7 @@
 	<!-- ## screen: authenticate cloud -->
 	<string name="screen_authenticate_auth_authentication_failed">Nie można uwierzytelnić %1$s.</string>
 	<string name="screen_update_pcloud_connections_title">Aktualizuj dane logowania pCloud</string>
-	<!-- ## screen: cryptomator app variants -->
-	<string name="screen_cryptomator_variants_title">Warianty Quoinlatcha</string>
-	<string name="screen_cryptomator_variants_lite_title">Główne repozytorium F-Droid</string>
-	<string name="screen_cryptomator_variants_lite_description">Wykluczone, ponieważ wymagają kluczy API.</string>
-	<string name="screen_cryptomator_variants_lite_install">Instaluj</string>
-	<string name="screen_cryptomator_variants_fdroid_title">Repozytorium Quoinlatch F-Droid</string>
-	<string name="screen_cryptomator_variants_fdroid_description">Wykluczone, ponieważ zawiera zastrzeżone zależności.</string>
-	<string name="screen_cryptomator_variants_fdroid_add_repo_hint">Dodaj repozytorium Quoinlatch do aplikacji F-Droid.</string>
-	<string name="screen_cryptomator_variants_fdroid_add_repo">Dodaj</string>
-	<string name="screen_cryptomator_variants_fdroid_install_hint">Zainstaluj Quoinlatch za pomocą F-Droid.\nJeśli pojawi się błąd braku aplikacji, poczekaj do zakończenia synchronizacji F-Droid.</string>
-	<string name="screen_cryptomator_variants_website_title">Strona WWW</string>
-	<string name="screen_cryptomator_variants_website_description">Zawiera zastrzeżone zależności.</string>
-	<string name="screen_cryptomator_variants_installation_hint">Przełączenie z lub na główny wariant repozytorium F-Droid wymaga nowej konfiguracji aplikacji.</string>
-	<!-- # dialogs -->
+	<!-- ## screen: cryptomator app variants --><!-- # dialogs -->
 	<string name="dialog_button_cancel">Anuluj</string>
 	<string name="dialog_enter_password_positive_button">Odblokuj</string>
 	<string name="dialog_change_password_old_password_label">Stare hasło</string>
@@ -335,17 +319,17 @@
 	<string name="dialog_debug_mode_disclaimer_hint">W tym trybie poufne dane mogą być zapisywane do pliku dziennika na urządzeniu (np. nazwy plików i ścieżki). Hasła, ciasteczka itp. są wykluczone.\n\nPamiętaj, aby wyłączyć tryb debugowania tak szybko, jak to możliwe.</string>
 	<string name="dialog_debug_mode_disclaimer_title">Uwaga</string>
 	<string name="dialog_debug_mode_positive_button">Włącz</string>
-	<string name="dialog_disable_app_obscured_disclaimer_hint">To zabezpieczenie uniemożliwia innym aplikacjom nakłonienie użytkowników do wykonania niezamierzonych działań.\n\nWyłączając je potwierdzasz, że jesteś <a href="https://docs.cryptomator.org/en/latest/android/settings/#block-app-when-obscured">świadomy ryzyka</a>.</string>
+	<string name="dialog_disable_app_obscured_disclaimer_hint">To zabezpieczenie uniemożliwia innym aplikacjom nakłonienie użytkowników do wykonania niezamierzonych działań.\n\nWyłączając je potwierdzasz, że jesteś świadomy ryzyka.</string>
 	<string name="dialog_disable_app_obscured_disclaimer_title">Uwaga</string>
 	<string name="dialog_disable_app_obscured_positive_button">Wyłącz</string>
 	<string name="dialog_app_is_obscured_info_title">Aplikacja jest zasłonięta inną</string>
-	<string name="dialog_app_is_obscured_info_hint">Inna aplikacja jest wyświetlana nad Quoinlatchem (na przykład filtr niebieskiego światła, tryb nocny). Ze względów bezpieczeństwa Quoinlatch jest wyłączony.\n\n<a href="https://docs.cryptomator.org/en/latest/android/settings/#block-app-when-obscured">Jak włączyć Quoinlatch. </a></string>
+	<string name="dialog_app_is_obscured_info_hint">Inna aplikacja jest wyświetlana nad Quoinlatchem (na przykład filtr niebieskiego światła, tryb nocny). Ze względów bezpieczeństwa Quoinlatch jest wyłączony.\n\nJak włączyć Quoinlatch. </string>
 	<string name="dialog_app_is_obscured_info_neutral_button">Zamknij</string>
 	<string name="dialog_vaults_removed_during_migration_title">Proszę ponownie dodać sejfy dla chmury %1s</string>
 	<string name="dialog_vaults_removed_during_migration_hint">Podczas migracji do tej wersji aplikacji musimy usunąć następujące sejfy z aplikacji:\n%2s \n\nTe sejfy nie są usuwane z chmury, ale tylko z tej aplikacji. Przepraszamy za niedogodności. Dodaj ponownie te sejfy, aby dalej z nich korzystać.</string>
 	<string name="dialog_vault_is_root_folder_of_cloud_title">Sejf jest głównym folderem w połączonej chmurze</string>
 	<string name="dialog_vault_is_root_folder_of_cloud_hint">Utwórz nowe połączenie z chmurą, gdzie wybierzesz przynajmniej folder nadrzędny tego sejfu jako główny katalog, aby dodać ten sejf.</string>
-	<string name="dialog_disable_secure_screen_disclaimer_hint">To zabezpieczenie uniemożliwia innym aplikacjom nakłonienie użytkowników podstępem do wykonania niechcianych przez nich działań.\n\nWyłączając je potwierdzasz, że jesteś <a href="https://docs.cryptomator.org/en/latest/android/settings/#screen-security">świadomy ryzyka</a>.</string>
+	<string name="dialog_disable_secure_screen_disclaimer_hint">To zabezpieczenie uniemożliwia innym aplikacjom nakłonienie użytkowników podstępem do wykonania niechcianych przez nich działań.\n\nWyłączając je potwierdzasz, że jesteś świadomy ryzyka.</string>
 	<string name="dialog_delete_cloud_connection_with_vaults_message">Czy na pewno chcesz usunąć to połączenie z serwerem chmury?</string>
 	<string name="dialog_delete_cloud_connection_with_vaults_hint">Ta akcja usunie połączenie z usługą chmury i wszystkimi sejfami w tej chmurze.</string>
 	<string name="dialog_confirm_delete_multiple_title">Usunąć %1$d elementów?</string>

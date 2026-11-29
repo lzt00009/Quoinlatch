@@ -112,10 +112,7 @@
 	<string name="snack_bar_action_title_sort_newest">최신순</string>
 	<string name="snack_bar_action_title_sort_oldest">등록순</string>
 	<string name="snack_bar_action_title_sort_biggest">큰 파일순</string>
-	<string name="snack_bar_action_title_sort_smallest">작은 파일순</string>
-	<string name="snack_bar_cryptomator_variants_title">자세히 알아보기</string>
-	<string name="snack_bar_cryptomator_variants_hint">클라우드가 목록에 없습니까?</string>
-	<!-- # screens -->
+	<string name="snack_bar_action_title_sort_smallest">작은 파일순</string><!-- # screens -->
 	<!-- # screen: vault list -->
 	<string name="screen_vault_list_actions_title">Quoinlatch에 추가하기</string>
 	<string name="screen_vault_list_action_create_new_vault">새 Vault 생성</string>
@@ -278,20 +275,7 @@
 	<!-- ## screen: authenticate cloud -->
 	<string name="screen_authenticate_auth_authentication_failed">%1$s에 인증할 수 없습니다.</string>
 	<string name="screen_update_pcloud_connections_title">pCloud 자격증명 업데이트</string>
-	<!-- ## screen: cryptomator app variants -->
-	<string name="screen_cryptomator_variants_title">Quoinlatch 종류</string>
-	<string name="screen_cryptomator_variants_lite_title">주 F-Droid 리포지토리</string>
-	<string name="screen_cryptomator_variants_lite_description">API 키가 필요하므로 제외되었습니다.</string>
-	<string name="screen_cryptomator_variants_lite_install">설치</string>
-	<string name="screen_cryptomator_variants_fdroid_title">Quoinlatch F-Droid 리포지토리</string>
-	<string name="screen_cryptomator_variants_fdroid_description">독점 의존성을 가지고 있어 제외되었습니다.</string>
-	<string name="screen_cryptomator_variants_fdroid_add_repo_hint">F-Droid 앱에 Quoinlatch 리포지토리를 추가합니다.</string>
-	<string name="screen_cryptomator_variants_fdroid_add_repo">추가</string>
-	<string name="screen_cryptomator_variants_fdroid_install_hint">F-Droid로 Quoinlatch를 설치합니다.\n만약 찾을 수 없음 오류가 표시된다면, F-Droid 동기화가 완료될 시점까지 기다리세요.</string>
-	<string name="screen_cryptomator_variants_website_title">웹사이트</string>
-	<string name="screen_cryptomator_variants_website_description">독점 의존성을 포함합니다.</string>
-	<string name="screen_cryptomator_variants_installation_hint">F-Droid 리포지토리 판과 상호 전환하려면 앱의 완전한 재설정이 필요합니다.</string>
-	<!-- # dialogs -->
+	<!-- ## screen: cryptomator app variants --><!-- # dialogs -->
 	<string name="dialog_button_cancel">취소</string>
 	<string name="dialog_enter_password_positive_button">잠금 해제</string>
 	<string name="dialog_change_password_old_password_label">이전 비밀번호</string>
@@ -368,17 +352,17 @@
 	<string name="dialog_debug_mode_disclaimer_hint">이 모드에서는 민감한 정보들이 로그 파일로 기기에 기록될 수 있습니다.(파일명, 경로 등). 비밀번호, 쿠키 등의 정보는 예외입니다.\n\n 가능한 디버그 모드를 빨리 비활성화 하세요.</string>
 	<string name="dialog_debug_mode_disclaimer_title">주의</string>
 	<string name="dialog_debug_mode_positive_button">활성화</string>
-	<string name="dialog_disable_app_obscured_disclaimer_hint">이 설정은 보안 기능이며, 다른 앱이 사용자가 원치 않는 행동을 하도록 속이는 것을 막습니다.\n\n비활성화 함으로써 <a href="https://docs.cryptomator.org/en/latest/android/settings/#block-app-when-obscured">위험성에 대해 인지</a>한다는 것을 확인합니다.</string>
+	<string name="dialog_disable_app_obscured_disclaimer_hint">이 설정은 보안 기능이며, 다른 앱이 사용자가 원치 않는 행동을 하도록 속이는 것을 막습니다.\n\n비활성화 함으로써 위험성에 대해 인지한다는 것을 확인합니다.</string>
 	<string name="dialog_disable_app_obscured_disclaimer_title">주의</string>
 	<string name="dialog_disable_app_obscured_positive_button">비활성화</string>
 	<string name="dialog_app_is_obscured_info_title">앱이 가려짐</string>
-	<string name="dialog_app_is_obscured_info_hint">다른 앱이 Quoinlatch 위에 무언가를 표시하고 있습니다 (예: 블루라이트 필터 혹은 야간 모드 앱 등) 보안 상의 이유로, Quoinlatch가 비활성화되었습니다.\n\n<a href="https://docs.cryptomator.org/en/latest/android/settings/#block-app-when-obscured">Quoinlatch를 활성화하는 법</a></string>
+	<string name="dialog_app_is_obscured_info_hint">다른 앱이 Quoinlatch 위에 무언가를 표시하고 있습니다 (예: 블루라이트 필터 혹은 야간 모드 앱 등) 보안 상의 이유로, Quoinlatch가 비활성화되었습니다.\n\nQuoinlatch를 활성화하는 법</string>
 	<string name="dialog_app_is_obscured_info_neutral_button">닫기</string>
 	<string name="dialog_vaults_removed_during_migration_title">%1s 클라우드를 사용하기 위해 Vault들을 다시 추가하십시오</string>
 	<string name="dialog_vaults_removed_during_migration_hint">이 버전의 앱으로 전환하기 위해 다음의 Vault들을 앱에서 제거해야 합니다:\n%2s \n\n이 Vault 들은 클라우드가 아닌 이 앱에서만 제거됩니다. 계속 사용하기 위해 이 Vault들을 다시 추가하세요.</string>
 	<string name="dialog_vault_is_root_folder_of_cloud_title">Vault가 클라우드의 최상위 폴더임</string>
 	<string name="dialog_vault_is_root_folder_of_cloud_hint">이 Vault를 추가하려면, 최소한 이 Vault의 최상위 디렉터리 폴더의 상위 폴더에 새로운 클라우드 연결을 생성해야 합니다.</string>
-	<string name="dialog_disable_secure_screen_disclaimer_hint">이 설정은 보안 기능이며, 다른 앱이 사용자가 원치 않는 행동을 하도록 속이는 것을 막습니다.\n\n비활성화 함으로써 <a href="https://docs.cryptomator.org/en/latest/android/settings/#screen-security">위험성에 대해 인지</a>한다는 것을 확인합니다.</string>
+	<string name="dialog_disable_secure_screen_disclaimer_hint">이 설정은 보안 기능이며, 다른 앱이 사용자가 원치 않는 행동을 하도록 속이는 것을 막습니다.\n\n비활성화 함으로써 위험성에 대해 인지한다는 것을 확인합니다.</string>
 	<string name="dialog_delete_cloud_connection_with_vaults_message">정말 이 클라우드 연결을 삭제하시겠습니까?</string>
 	<string name="dialog_delete_cloud_connection_with_vaults_hint">클라우드 연결과 이 클라우드의 Vault들이 삭제될 것입니다.</string>
 	<string name="dialog_confirm_delete_multiple_title">%1$d개의 파일을 삭제하시겠습니까?</string>

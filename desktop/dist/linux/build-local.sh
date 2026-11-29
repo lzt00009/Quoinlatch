@@ -65,7 +65,7 @@ COMMON_OPTS=(
 mkdir -p appdir/Quoinlatch/usr/share/icons/hicolor/512x512/apps
 cp "${ROOT}/desktop/dist/linux/resources/Quoinlatch.png" appdir/Quoinlatch/usr/share/icons/hicolor/512x512/apps/Quoinlatch.png
 cp "${ROOT}/desktop/dist/linux/common/org.cryptomator.Cryptomator.desktop" appdir/Quoinlatch/lib/Quoinlatch.desktop || true
-"${JAVA_HOME}/bin/jpackage" --type deb --dest packages "${COMMON_OPTS[@]}" --linux-deb-maintainer "Quoinlatch contributors <nobody@localhost>" --linux-app-release 1 --linux-menu-group Utility
+"${JAVA_HOME}/bin/jpackage" --type deb --dest packages "${COMMON_OPTS[@]}" --linux-deb-maintainer "Quoinlatch contributors" --linux-app-release 1 --linux-menu-group Utility
 "${JAVA_HOME}/bin/jpackage" --type rpm --dest packages "${COMMON_OPTS[@]}" --linux-app-release 1 --linux-menu-group Utility || echo "RPM_FAILED"
 # AppImage from the app-image. Not an official update feed.
 mv appdir/Quoinlatch Quoinlatch.AppDir

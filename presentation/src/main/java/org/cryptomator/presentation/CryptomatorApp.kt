@@ -88,7 +88,7 @@ class CryptomatorApp : Application(), HasComponent<ApplicationComponent> {
 		AppCompatDelegate.setDefaultNightMode(sharedPreferencesHandler.screenStyleMode)
 		cleanupCache()
 
-		RxJavaPlugins.setErrorHandler { e: Throwable? -> Timber.tag("CryptomatorApp").e(e, "BaseErrorHandler detected a problem") }
+		RxJavaPlugins.setErrorHandler { e: Throwable? -> Timber.tag("Quoinlatch").e(e, "BaseErrorHandler detected a problem") }
 	}
 
 	private fun launchServices() {

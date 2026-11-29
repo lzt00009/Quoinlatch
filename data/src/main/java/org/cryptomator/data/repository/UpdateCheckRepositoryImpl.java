@@ -45,8 +45,6 @@ import okio.Okio;
 @Singleton
 public class UpdateCheckRepositoryImpl implements UpdateCheckRepository {
 
-	private static final String HOSTNAME_LATEST_VERSION = "https://api.cryptomator.org/android/latest-version.json";
-
 	private final UpdateCheckDao updateCheckDao;
 	private final OkHttpClient httpClient;
 	private final Context context;
@@ -96,6 +94,8 @@ public class UpdateCheckRepositoryImpl implements UpdateCheckRepository {
 
 	@Override
 	public void update(File file) throws GeneralUpdateErrorException {
+		throw new GeneralUpdateErrorException("Updates are disabled in this unofficial build.");
+		/*
 		try {
 			final UpdateCheckEntity entity = updateCheckDao.load(1L);
 
@@ -126,6 +126,7 @@ public class UpdateCheckRepositoryImpl implements UpdateCheckRepository {
 		} catch (IOException e) {
 			throw new GeneralUpdateErrorException("Failed to load update. General error occurred.", e);
 		}
+		*/
 	}
 
 	private String calculateSha256(File file) throws GeneralUpdateErrorException {
@@ -143,15 +144,7 @@ public class UpdateCheckRepositoryImpl implements UpdateCheckRepository {
 	}
 
 	private LatestVersion loadLatestVersion() throws BackendException {
-		try {
-			final Request request = new Request //
-					.Builder() //
-					.url(HOSTNAME_LATEST_VERSION) //
-					.build();
-			return toLatestVersion(httpClient.newCall(request).execute());
-		} catch (IOException e) {
-			throw new GeneralUpdateErrorException("Failed to update. General error occurred.", e);
-		}
+		throw new GeneralUpdateErrorException("Update checks are disabled in this unofficial build.");
 	}
 
 	private UpdateCheck loadUpdateStatus(LatestVersion latestVersion) throws BackendException {

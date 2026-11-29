@@ -112,10 +112,7 @@
 	<string name="snack_bar_action_title_sort_newest">Nieuwste eerst</string>
 	<string name="snack_bar_action_title_sort_oldest">Oudste eerst</string>
 	<string name="snack_bar_action_title_sort_biggest">Grootste eerst</string>
-	<string name="snack_bar_action_title_sort_smallest">Kleinste eerst</string>
-	<string name="snack_bar_cryptomator_variants_title">Lees meer</string>
-	<string name="snack_bar_cryptomator_variants_hint">Cloud niet in de lijst?</string>
-	<!-- # screens -->
+	<string name="snack_bar_action_title_sort_smallest">Kleinste eerst</string><!-- # screens -->
 	<!-- # screen: vault list -->
 	<string name="screen_vault_list_actions_title">Toevoegen aan Quoinlatch</string>
 	<string name="screen_vault_list_action_create_new_vault">Nieuwe kluis aanmaken</string>
@@ -283,20 +280,7 @@
 	<!-- ## screen: authenticate cloud -->
 	<string name="screen_authenticate_auth_authentication_failed">%1$s kon niet worden geverifieerd.</string>
 	<string name="screen_update_pcloud_connections_title">PCloud inloggegevens bijwerken</string>
-	<!-- ## screen: cryptomator app variants -->
-	<string name="screen_cryptomator_variants_title">Varianten van Quoinlatch</string>
-	<string name="screen_cryptomator_variants_lite_title">Ga naar de F-Droid opslagplek</string>
-	<string name="screen_cryptomator_variants_lite_description">Uitgesloten omdat deze API-sleutels vereisen.</string>
-	<string name="screen_cryptomator_variants_lite_install">Installeren</string>
-	<string name="screen_cryptomator_variants_fdroid_title">Quoinlatch F-Droid repository</string>
-	<string name="screen_cryptomator_variants_fdroid_description">Uitgesloten omdat het private afhankelijkheden bevat.</string>
-	<string name="screen_cryptomator_variants_fdroid_add_repo_hint">Voeg Quoinlatch-repository toe aan de F-Droid app.</string>
-	<string name="screen_cryptomator_variants_fdroid_add_repo">Toevoegen</string>
-	<string name="screen_cryptomator_variants_fdroid_install_hint">Installeer Quoinlatch met behulp van F-Droid.\nAls een niet gevonden fout wordt weergegeven, wacht dan tot de F-Droid synchronisatie is voltooid.</string>
-	<string name="screen_cryptomator_variants_website_title">Website</string>
-	<string name="screen_cryptomator_variants_website_description">Bevat private afhankelijkheden.</string>
-	<string name="screen_cryptomator_variants_installation_hint">De overgang van of naar de hoofdvariant F-Droid repository vereist een nieuwe installatie van de app.</string>
-	<!-- # dialogs -->
+	<!-- ## screen: cryptomator app variants --><!-- # dialogs -->
 	<string name="dialog_button_cancel">Annuleren</string>
 	<string name="dialog_enter_password_positive_button">Ontgrendel</string>
 	<string name="dialog_change_password_old_password_label">Oud wachtwoord</string>
@@ -376,17 +360,17 @@
 	<string name="dialog_debug_mode_disclaimer_hint">In deze modus kunnen gevoelige gegevens naar een logbestand op je apparaat geschreven worden (bijv. bestandsnamen en paden). Wachtwoorden, cookies, etc. worden expliciet uitgesloten.\n\nVergeet niet om de foutopsporingsmodus zo snel mogelijk uit te schakelen.</string>
 	<string name="dialog_debug_mode_disclaimer_title">Aandacht</string>
 	<string name="dialog_debug_mode_positive_button">Inschakelen</string>
-	<string name="dialog_disable_app_obscured_disclaimer_hint">Deze instelling is een beveiligingsfunctie en voorkomt dat andere apps gebruikers misleiden en hen dingen laten doen die ze niet willen doen.\n\nDoor deze instelling uit te schakelen, bevestigt u dat u <a href="https://docs.cryptomator.org/en/latest/android/settings/#block-app-when-obscured">op de hoogte bent van de risico\'s</a>.</string>
+	<string name="dialog_disable_app_obscured_disclaimer_hint">Deze instelling is een beveiligingsfunctie en voorkomt dat andere apps gebruikers misleiden en hen dingen laten doen die ze niet willen doen.\n\nDoor deze instelling uit te schakelen, bevestigt u dat u op de hoogte bent van de risico\'s.</string>
 	<string name="dialog_disable_app_obscured_disclaimer_title">Aandacht</string>
 	<string name="dialog_disable_app_obscured_positive_button">Uitschakelen</string>
 	<string name="dialog_app_is_obscured_info_title">App is naar de achtergrond gewezen</string>
-	<string name="dialog_app_is_obscured_info_hint">Een andere app geeft iets weer boven Quoinlatch (bijvoorbeeld een blauwlichtfilter of nachtmodus app). Om veiligheidsredenen is Quoinlatch uitgeschakeld.\n\n<a href="https://docs.cryptomator.org/en/latest/android/settings/#block-app-when-obscured">Hoe Quoinlatch in te schakelen</a></string>
+	<string name="dialog_app_is_obscured_info_hint">Een andere app geeft iets weer boven Quoinlatch (bijvoorbeeld een blauwlichtfilter of nachtmodus app). Om veiligheidsredenen is Quoinlatch uitgeschakeld.\n\nHoe Quoinlatch in te schakelen</string>
 	<string name="dialog_app_is_obscured_info_neutral_button">Sluiten</string>
 	<string name="dialog_vaults_removed_during_migration_title">Voeg de kluis voor %1\'s cloud opnieuw toe</string>
 	<string name="dialog_vaults_removed_during_migration_hint">Tijdens het migreren naar deze app versie moeten we de volgende kluizen verwijderen uit de app:\n%2s \n\nDe kluizen worden niet uit de cloud verwijderd, maar alleen uit deze app. Sorry voor het ongemak, voeg deze kluizen opnieuw toe om deze te blijven gebruiken.</string>
 	<string name="dialog_vault_is_root_folder_of_cloud_title">Kluis is hoofdmap van de cloud-verbinding</string>
 	<string name="dialog_vault_is_root_folder_of_cloud_hint">Maak een nieuwe cloud-verbinding waarbij je ten minste de bovenliggende map van deze kluis selecteert als hoofdmap om deze kluis toe te voegen.</string>
-	<string name="dialog_disable_secure_screen_disclaimer_hint">Deze instelling is een beveiligingsfunctie en voorkomt dat andere apps gebruikers misleiden en hen dingen laten doen die ze niet willen doen.\n\nDoor deze instelling uit te schakelen, bevestigt u dat u <a href="https://docs.cryptomator.org/en/latest/android/settings/#screen-security">op de hoogte bent van de risico\'s</a>.</string>
+	<string name="dialog_disable_secure_screen_disclaimer_hint">Deze instelling is een beveiligingsfunctie en voorkomt dat andere apps gebruikers misleiden en hen dingen laten doen die ze niet willen doen.\n\nDoor deze instelling uit te schakelen, bevestigt u dat u op de hoogte bent van de risico\'s.</string>
 	<string name="dialog_delete_cloud_connection_with_vaults_message">Weet je zeker dat je deze cloud verbinding wilt verwijderen?</string>
 	<string name="dialog_delete_cloud_connection_with_vaults_hint">Deze actie zal de cloud-verbinding en alle kluizen van deze cloud verwijderen.</string>
 	<string name="dialog_confirm_delete_multiple_title">Verwijder %1$d items?</string>

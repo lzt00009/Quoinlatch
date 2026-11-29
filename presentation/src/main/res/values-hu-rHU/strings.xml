@@ -112,10 +112,7 @@
 	<string name="snack_bar_action_title_sort_newest">Időben csökkenő</string>
 	<string name="snack_bar_action_title_sort_oldest">Régebbiek előre</string>
 	<string name="snack_bar_action_title_sort_biggest">Nagyobbak előre</string>
-	<string name="snack_bar_action_title_sort_smallest">Kisebbek előre</string>
-	<string name="snack_bar_cryptomator_variants_title">Olvass tovább</string>
-	<string name="snack_bar_cryptomator_variants_hint">Nincs a felhő a listában?</string>
-	<!-- # screens -->
+	<string name="snack_bar_action_title_sort_smallest">Kisebbek előre</string><!-- # screens -->
 	<!-- # screen: vault list -->
 	<string name="screen_vault_list_actions_title">Quoinlatch-hoz adás</string>
 	<string name="screen_vault_list_action_create_new_vault">Új titkosított tároló készítése</string>
@@ -283,20 +280,7 @@
 	<!-- ## screen: authenticate cloud -->
 	<string name="screen_authenticate_auth_authentication_failed">A %1$s hitelesítése sikertelen.</string>
 	<string name="screen_update_pcloud_connections_title">pCloud hitelesítő adatainak frissítése</string>
-	<!-- ## screen: cryptomator app variants -->
-	<string name="screen_cryptomator_variants_title">A Quoinlatch változatai</string>
-	<string name="screen_cryptomator_variants_lite_title">Fő F-Droid tároló</string>
-	<string name="screen_cryptomator_variants_lite_description">Nincsenek benne, mert API kulcsokra van szükségük.</string>
-	<string name="screen_cryptomator_variants_lite_install">Telepítés</string>
-	<string name="screen_cryptomator_variants_fdroid_title">Quoinlatch F-Droid tároló</string>
-	<string name="screen_cryptomator_variants_fdroid_description">Kizárva, mert saját függőségeket tartalmaz.</string>
-	<string name="screen_cryptomator_variants_fdroid_add_repo_hint">A Quoinlatch tároló hozzáadása az F-Droid apphoz.</string>
-	<string name="screen_cryptomator_variants_fdroid_add_repo">Hozzáadás</string>
-	<string name="screen_cryptomator_variants_fdroid_install_hint">Quoinlatch telepítése F-Droid segítségével.\nHa egy nem talált hiba jelenik meg, várjon amíg az F-Droid szinkronizáció befejeződik.</string>
-	<string name="screen_cryptomator_variants_website_title">Weboldal</string>
-	<string name="screen_cryptomator_variants_website_description">Zárt forráskódú függőségeket tartalmaz.</string>
-	<string name="screen_cryptomator_variants_installation_hint">Az alkalmazás fő F-Droid tároló verziójára vagy verziójáról váltáshoz szükséges az alkalmazás teljes újratelepítése.</string>
-	<!-- # dialogs -->
+	<!-- ## screen: cryptomator app variants --><!-- # dialogs -->
 	<string name="dialog_button_cancel">Mégse</string>
 	<string name="dialog_enter_password_positive_button">Feloldás</string>
 	<string name="dialog_change_password_old_password_label">Régi jelszó</string>
@@ -376,17 +360,17 @@
 	<string name="dialog_debug_mode_disclaimer_hint">Ebben a módban érzékeny adatok kerülhetnek az eszközön lévő naplófájlba (pl. fájlnevek és -útvonalak). Ez jelszavakra és sütikre nem vonatkozik.\n\n Ne felejtse el minél hamarabb kikapcsolni a fejlesztői módot.</string>
 	<string name="dialog_debug_mode_disclaimer_title">Figyelem</string>
 	<string name="dialog_debug_mode_positive_button">Engedélyezés</string>
-	<string name="dialog_disable_app_obscured_disclaimer_hint">Ez a beállítás egy biztonsági funkció, amely megakadályozza, hogy más alkalmazások megtévesszék a felhasználókat, és olyan dolgokat tegyenek, amelyeket nem akarnak.\n\nA letiltással megerősíti, hogy <a href="https://docs.cryptomator.org/en/latest/android/settings/#block-app-when-obscured">tisztában van a kockázatokkal</a>.</string>
+	<string name="dialog_disable_app_obscured_disclaimer_hint">Ez a beállítás egy biztonsági funkció, amely megakadályozza, hogy más alkalmazások megtévesszék a felhasználókat, és olyan dolgokat tegyenek, amelyeket nem akarnak.\n\nA letiltással megerősíti, hogy tisztában van a kockázatokkal.</string>
 	<string name="dialog_disable_app_obscured_disclaimer_title">Figyelem</string>
 	<string name="dialog_disable_app_obscured_positive_button">Letiltás</string>
 	<string name="dialog_app_is_obscured_info_title">Az app el van takarva</string>
-	<string name="dialog_app_is_obscured_info_hint">Egy másik alkalmazás jelenít meg valamit a Quoinlatch fölött (pl. egy kékfényszűrő vagy éjszakai mód alkalmazás). Biztonsági okokból a Quoinlatch le van tiltva.\n\n<a href="https://docs.cryptomator.org/en/latest/android/settings/#block-app-when-obscured">Hogyan engedélyezze a Quoinlatch-t</a></string>
+	<string name="dialog_app_is_obscured_info_hint">Egy másik alkalmazás jelenít meg valamit a Quoinlatch fölött (pl. egy kékfényszűrő vagy éjszakai mód alkalmazás). Biztonsági okokból a Quoinlatch le van tiltva.\n\nHogyan engedélyezze a Quoinlatch-t</string>
 	<string name="dialog_app_is_obscured_info_neutral_button">Bezár</string>
 	<string name="dialog_vaults_removed_during_migration_title">Kérem, adja hozzá újra a tárolókat a felhőhöz: %1s</string>
 	<string name="dialog_vaults_removed_during_migration_hint">Az alkalmazás ezen verziójára történő frissítés során el kell távolítanunk a következő tárolókat az alkalmazásból:\n%2s \n\nEzek a titkosított tárolók nem kerülnek eltávolításra a felhőből, csak az alkalmazásból. Elnézést a kellemetlenségért, és kérem, adja hozzá újra ezeket a tárolókat, hogy folytathassa a munkát velük.</string>
 	<string name="dialog_vault_is_root_folder_of_cloud_title">A titkosított tároló a felhőkapcsolat gyökérmappája</string>
 	<string name="dialog_vault_is_root_folder_of_cloud_hint">Hozzon létre egy új felhőkapcsolatot, ahol legalább a tároló mappájának szülőmappáját választja gyökérkönyvtárként a titkosított tároló hozzáadásához.</string>
-	<string name="dialog_disable_secure_screen_disclaimer_hint">Ez a beállítás egy biztonsági funkció, amely megakadályozza, hogy más alkalmazások megtévesszék a felhasználókat, és olyan dolgokat tegyenek, amelyeket nem akarnak.\n\nA letiltással megerősíti, hogy <a href="https://docs.cryptomator.org/en/latest/android/settings/#screen-security">tisztában van a kockázatokkal</a>.</string>
+	<string name="dialog_disable_secure_screen_disclaimer_hint">Ez a beállítás egy biztonsági funkció, amely megakadályozza, hogy más alkalmazások megtévesszék a felhasználókat, és olyan dolgokat tegyenek, amelyeket nem akarnak.\n\nA letiltással megerősíti, hogy tisztában van a kockázatokkal.</string>
 	<string name="dialog_delete_cloud_connection_with_vaults_message">Biztosan törli ezt a felhőkapcsolatot?</string>
 	<string name="dialog_delete_cloud_connection_with_vaults_hint">Ez a művelet eltávolítja a felhőkapcsolatot és az összes titkosított tárolót ebből a felhőből.</string>
 	<string name="dialog_confirm_delete_multiple_title">Töröl %1$d elemet?</string>

@@ -82,10 +82,7 @@
 	<string name="snack_bar_action_title_sort_newest">新文件优先</string>
 	<string name="snack_bar_action_title_sort_oldest">旧文件优先</string>
 	<string name="snack_bar_action_title_sort_biggest">大文件优先</string>
-	<string name="snack_bar_action_title_sort_smallest">小文件优先</string>
-	<string name="snack_bar_cryptomator_variants_title">了解更多</string>
-	<string name="snack_bar_cryptomator_variants_hint">Cloud不在列表中？</string>
-	<!-- # screens -->
+	<string name="snack_bar_action_title_sort_smallest">小文件优先</string><!-- # screens -->
 	<!-- # screen: vault list -->
 	<string name="screen_vault_list_actions_title">添加到加密器</string>
 	<string name="screen_vault_list_action_create_new_vault">添加新保险库</string>
@@ -242,20 +239,7 @@
 	<!-- ## screen: authenticate cloud -->
 	<string name="screen_authenticate_auth_authentication_failed">%1$s 无法通过身份验证</string>
 	<string name="screen_update_pcloud_connections_title">更新 pCloud 凭证</string>
-	<!-- ## screen: cryptomator app variants -->
-	<string name="screen_cryptomator_variants_title">Quoinlatch变体</string>
-	<string name="screen_cryptomator_variants_lite_title">F-Droid 主仓库</string>
-	<string name="screen_cryptomator_variants_lite_description">已被排除，因为他们需要 API 密钥</string>
-	<string name="screen_cryptomator_variants_lite_install">安装</string>
-	<string name="screen_cryptomator_variants_fdroid_title">Quoinlatch F-Droid 仓库</string>
-	<string name="screen_cryptomator_variants_fdroid_description">已被排除，因为它包含专有依赖项。</string>
-	<string name="screen_cryptomator_variants_fdroid_add_repo_hint">将 Quoinlatch 仓库添加到 F-Droid 应用程序</string>
-	<string name="screen_cryptomator_variants_fdroid_add_repo">添加</string>
-	<string name="screen_cryptomator_variants_fdroid_install_hint">使用 F-Droid 安装 Quoinlatch \n如果未发现错误，请等待 F-Droid 同步完成。</string>
-	<string name="screen_cryptomator_variants_website_title">网站</string>
-	<string name="screen_cryptomator_variants_website_description">包含专有依赖项</string>
-	<string name="screen_cryptomator_variants_installation_hint">在F-Droid主仓库的变体之间切换需要重新设置应用</string>
-	<!-- # dialogs -->
+	<!-- ## screen: cryptomator app variants --><!-- # dialogs -->
 	<string name="dialog_button_cancel">取消</string>
 	<string name="dialog_enter_password_positive_button">解锁</string>
 	<string name="dialog_change_password_old_password_label">旧密码</string>
@@ -332,17 +316,17 @@
 	<string name="dialog_debug_mode_disclaimer_hint">在此模式下，敏感数据可能会写入您设备上的日志文件 (例如文件名和路径)。密码、cookies等除外。\n\n请记得要尽快关闭调试模式。</string>
 	<string name="dialog_debug_mode_disclaimer_title">请注意</string>
 	<string name="dialog_debug_mode_positive_button">启用</string>
-	<string name="dialog_disable_app_obscured_disclaimer_hint">此设置是一项安全功能，可防止其他应用程序诱骗用户进行他们不希望进行的操作。\n\n禁用此设置，即表示您确认<a href="https://docs.cryptomator.org/en/latest/android/settings/#block-app-when-obscured">已了解风险</a>。</string>
+	<string name="dialog_disable_app_obscured_disclaimer_hint">此设置是一项安全功能，可防止其他应用程序诱骗用户进行他们不希望进行的操作。\n\n禁用此设置，即表示您确认已了解风险。</string>
 	<string name="dialog_disable_app_obscured_disclaimer_title">请注意</string>
 	<string name="dialog_disable_app_obscured_positive_button">关闭</string>
 	<string name="dialog_app_is_obscured_info_title">应用被遮盖</string>
-	<string name="dialog_app_is_obscured_info_hint">另一个应用正在 Quoinlatch 上显示某些内容(例如蓝光滤镜或夜间模式应用)。出于安全原因，Quoinlatch 已停用。\n\n<a href="https://docs.cryptomator.org/en/latest/android/settings/#block-app-when-obscured">如何启用 Quoinlatch</a></string>
+	<string name="dialog_app_is_obscured_info_hint">另一个应用正在 Quoinlatch 上显示某些内容(例如蓝光滤镜或夜间模式应用)。出于安全原因，Quoinlatch 已停用。\n\n如何启用 Quoinlatch</string>
 	<string name="dialog_app_is_obscured_info_neutral_button">关闭</string>
 	<string name="dialog_vaults_removed_during_migration_title">请重新添加 %1s 的保险库</string>
 	<string name="dialog_vaults_removed_during_migration_hint">在进行应用版本迁移前，我们需要从应用中移除下列保险库：\n%2s \n\n这些保险库并不会从云端移除，仅仅在当前应用的列表中移除。抱歉给您带来不便，请重新添加这些保险库以便继续使用它们。</string>
 	<string name="dialog_vault_is_root_folder_of_cloud_title">保险库是云端的根文件夹</string>
 	<string name="dialog_vault_is_root_folder_of_cloud_hint">创建一个新的云存储连接时，您至少需要选择这个保险库文件夹的父文件夹作为根目录来添加这个保险库。</string>
-	<string name="dialog_disable_secure_screen_disclaimer_hint">此设置是一项安全功能，可防止其他应用程序诱骗用户进行他们不希望进行的操作。\n\n禁用此设置，即表示您确认<a href="https://docs.cryptomator.org/en/latest/android/settings/#screen-security">已了解风险</a>。</string>
+	<string name="dialog_disable_secure_screen_disclaimer_hint">此设置是一项安全功能，可防止其他应用程序诱骗用户进行他们不希望进行的操作。\n\n禁用此设置，即表示您确认已了解风险。</string>
 	<string name="dialog_delete_cloud_connection_with_vaults_message">您确定要移除此云存储连接吗？</string>
 	<string name="dialog_delete_cloud_connection_with_vaults_hint">此操作将移除云存储连接以及与之相关的所有保险库。</string>
 	<string name="dialog_confirm_delete_multiple_title">删除 %1$d 项？</string>

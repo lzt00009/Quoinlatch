@@ -72,12 +72,8 @@ class LicenseContentViewBinder(
 
 	/** Sets click listeners on Terms and Privacy links. */
 	fun bindLegalLinks() {
-		binding.tvTerms.setOnClickListener {
-			context.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse("https://cryptomator.org/terms/")))
-		}
-		binding.tvPrivacy.setOnClickListener {
-			context.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse("https://cryptomator.org/privacy/")))
-		}
+		binding.tvTerms.setOnClickListener { }
+		binding.tvPrivacy.setOnClickListener { }
 	}
 
 	/** Wires trial, subscription, lifetime, and restore button click listeners. */

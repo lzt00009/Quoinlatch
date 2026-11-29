@@ -77,10 +77,7 @@
 	<string name="snack_bar_action_title_sort_newest">Nyeste først</string>
 	<string name="snack_bar_action_title_sort_oldest">Eldste først</string>
 	<string name="snack_bar_action_title_sort_biggest">Største først</string>
-	<string name="snack_bar_action_title_sort_smallest">Minste først</string>
-	<string name="snack_bar_cryptomator_variants_title">Les mer</string>
-	<string name="snack_bar_cryptomator_variants_hint">Nettsky ikke i listen?</string>
-	<!-- # screens -->
+	<string name="snack_bar_action_title_sort_smallest">Minste først</string><!-- # screens -->
 	<!-- # screen: vault list -->
 	<string name="screen_vault_list_actions_title">Legg til i Quoinlatch</string>
 	<string name="screen_vault_list_action_create_new_vault">Opprett et nytt hvelv</string>
@@ -236,20 +233,7 @@
 	<!-- ## screen: authenticate cloud -->
 	<string name="screen_authenticate_auth_authentication_failed">%1$s kunne ikke autentiseres.</string>
 	<string name="screen_update_pcloud_connections_title">Oppdater pCloud legitimasjoner</string>
-	<!-- ## screen: cryptomator app variants -->
-	<string name="screen_cryptomator_variants_title">Varianter av Quoinlatch</string>
-	<string name="screen_cryptomator_variants_lite_title">F-Droid\'s hovedlager</string>
-	<string name="screen_cryptomator_variants_lite_description">Ekskluderte fordi de krever API-nøkler.</string>
-	<string name="screen_cryptomator_variants_lite_install">Installer</string>
-	<string name="screen_cryptomator_variants_fdroid_title">Quoinlatch F-Droid-lager</string>
-	<string name="screen_cryptomator_variants_fdroid_description">Eksluderte fordi de inneholder proprietære avhengigheter.</string>
-	<string name="screen_cryptomator_variants_fdroid_add_repo_hint">Legg Quoinlatch-lageret til i F-Droid-app\'en.</string>
-	<string name="screen_cryptomator_variants_fdroid_add_repo">Legg til</string>
-	<string name="screen_cryptomator_variants_fdroid_install_hint">Installer Quoinlatch ved hjelp av F-Droid.\nDersom en «ikke funnet»-feil blir vist, vent til F-Droid-synkroniseringen er fullført.</string>
-	<string name="screen_cryptomator_variants_website_title">Nettside</string>
-	<string name="screen_cryptomator_variants_website_description">Inneholder proprietære avhengigheter.</string>
-	<string name="screen_cryptomator_variants_installation_hint">Bytting fra eller til F-Droid\'s hovedlager-variant krever en nyinstallasjon av app\'en.</string>
-	<!-- # dialogs -->
+	<!-- ## screen: cryptomator app variants --><!-- # dialogs -->
 	<string name="dialog_button_cancel">Avbryt</string>
 	<string name="dialog_enter_password_positive_button">Lås opp</string>
 	<string name="dialog_change_password_old_password_label">Gjeldende passord</string>

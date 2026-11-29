@@ -112,10 +112,7 @@
 	<string name="snack_bar_action_title_sort_newest">Mais recentes</string>
 	<string name="snack_bar_action_title_sort_oldest">Mais antigos</string>
 	<string name="snack_bar_action_title_sort_biggest">Maiores primeiro</string>
-	<string name="snack_bar_action_title_sort_smallest">Menores primeiro</string>
-	<string name="snack_bar_cryptomator_variants_title">Saiba mais</string>
-	<string name="snack_bar_cryptomator_variants_hint">Provedor de nuvem não listado?</string>
-	<!-- # screens -->
+	<string name="snack_bar_action_title_sort_smallest">Menores primeiro</string><!-- # screens -->
 	<!-- # screen: vault list -->
 	<string name="screen_vault_list_actions_title">Adicionar ao Quoinlatch</string>
 	<string name="screen_vault_list_action_create_new_vault">Criar novo cofre</string>
@@ -283,20 +280,7 @@
 	<!-- ## screen: authenticate cloud -->
 	<string name="screen_authenticate_auth_authentication_failed">Não foi possível autenticar %1$s.</string>
 	<string name="screen_update_pcloud_connections_title">Atualizar credenciais do pCloud</string>
-	<!-- ## screen: cryptomator app variants -->
-	<string name="screen_cryptomator_variants_title">Variantes do Quoinlatch</string>
-	<string name="screen_cryptomator_variants_lite_title">Repositório principal do F-Droid</string>
-	<string name="screen_cryptomator_variants_lite_description">Apagado porque requer chaves de API.</string>
-	<string name="screen_cryptomator_variants_lite_install">Instalar</string>
-	<string name="screen_cryptomator_variants_fdroid_title">Repositório do Quoinlatch no F-Droid</string>
-	<string name="screen_cryptomator_variants_fdroid_description">Apagado porque contém dependências proprietárias.</string>
-	<string name="screen_cryptomator_variants_fdroid_add_repo_hint">Adicionar o repositório do Quoinlatch ao aplicativo F-Droid.</string>
-	<string name="screen_cryptomator_variants_fdroid_add_repo">Adicionar</string>
-	<string name="screen_cryptomator_variants_fdroid_install_hint">Instale o Quoinlatch usando o F-Droid.\nSe a mensagem de erro \"não encontrado\" for mostrada, aguarde até que a sincronização do F-Droid seja concluída.</string>
-	<string name="screen_cryptomator_variants_website_title">Site</string>
-	<string name="screen_cryptomator_variants_website_description">Contém dependências proprietárias.</string>
-	<string name="screen_cryptomator_variants_installation_hint">Trocar do ou para o repositório principal do F-Driod requer uma nova configuração do aplicativo.</string>
-	<!-- # dialogs -->
+	<!-- ## screen: cryptomator app variants --><!-- # dialogs -->
 	<string name="dialog_button_cancel">Cancelar</string>
 	<string name="dialog_enter_password_positive_button">Desbloquear</string>
 	<string name="dialog_change_password_old_password_label">Senha antiga</string>
@@ -376,17 +360,17 @@
 	<string name="dialog_debug_mode_disclaimer_hint">Neste modo, os dados sensíveis podem ser gravados em um arquivo de registros no seu dispositivo (ex.: nomes de arquivos e caminhos). As senhas e os cookies, por exemplo, são explicitamente apagados.\n\nLembre-se de desativar o modo de depuração o mais rápido possível.</string>
 	<string name="dialog_debug_mode_disclaimer_title">Atenção</string>
 	<string name="dialog_debug_mode_positive_button">Ativar</string>
-	<string name="dialog_disable_app_obscured_disclaimer_hint">Esta configuração é um recurso de segurança e impede que outros aplicativos induzam os usuários a fazer coisas que não devem ser feitas.\n\nAo desativar, você confirma que está <a href="https://docs.cryptomator.org/en/latest/android/settings/#block-app-when-obscured">ciente dos riscos</a>.</string>
+	<string name="dialog_disable_app_obscured_disclaimer_hint">Esta configuração é um recurso de segurança e impede que outros aplicativos induzam os usuários a fazer coisas que não devem ser feitas.\n\nAo desativar, você confirma que está ciente dos riscos.</string>
 	<string name="dialog_disable_app_obscured_disclaimer_title">Atenção</string>
 	<string name="dialog_disable_app_obscured_positive_button">Desativar</string>
 	<string name="dialog_app_is_obscured_info_title">O aplicativo está oculto</string>
-	<string name="dialog_app_is_obscured_info_hint">Outro aplicativo está mostrando algo no topo do Quoinlatch (ex.: um filtro de luz azul ou aplicativo de modo noturno). Por razões de segurança, o Quoinlatch está desativado.\n\n<a href="https://docs.cryptomator.org/en/latest/android/settings/#block-app-when-obscured">Como ativar o Quoinlatch</a></string>
+	<string name="dialog_app_is_obscured_info_hint">Outro aplicativo está mostrando algo no topo do Quoinlatch (ex.: um filtro de luz azul ou aplicativo de modo noturno). Por razões de segurança, o Quoinlatch está desativado.\n\nComo ativar o Quoinlatch</string>
 	<string name="dialog_app_is_obscured_info_neutral_button">Fechar</string>
 	<string name="dialog_vaults_removed_during_migration_title">Adicione novamente os cofres para a nuvem %1s</string>
 	<string name="dialog_vaults_removed_during_migration_hint">Durante a migração para esta versão do aplicativo, precisamos remover os seguintes cofres do aplicativo:\n%2s \n\nEsses cofres não são removidos da nuvem, mas apenas deste aplicativo. Desculpe o inconveniente e adicione novamente esses cofres para continuar trabalhando com eles.</string>
 	<string name="dialog_vault_is_root_folder_of_cloud_title">O cofre é a pasta raiz da conexão com a nuvem</string>
 	<string name="dialog_vault_is_root_folder_of_cloud_hint">Crie uma nova conexão com a nuvem onde você seleciona pelo menos a pasta principal desta pasta de cofre como o diretório raiz para adicionar este cofre.</string>
-	<string name="dialog_disable_secure_screen_disclaimer_hint">Esta configuração é um recurso de segurança e impede que outros aplicativos induzam os usuários a fazer coisas que não devem ser feitas.\n\nAo desativar, você confirma que está <a href="https://docs.cryptomator.org/en/latest/android/settings/#screen-security">ciente dos riscos</a>.</string>
+	<string name="dialog_disable_secure_screen_disclaimer_hint">Esta configuração é um recurso de segurança e impede que outros aplicativos induzam os usuários a fazer coisas que não devem ser feitas.\n\nAo desativar, você confirma que está ciente dos riscos.</string>
 	<string name="dialog_delete_cloud_connection_with_vaults_message">Deseja mesmo remover esta conexão com a nuvem?</string>
 	<string name="dialog_delete_cloud_connection_with_vaults_hint">Esta ação removerá a conexão com o provedor de nuvem e todos os cofres desta nuvem.</string>
 	<string name="dialog_confirm_delete_multiple_title">Apagar %1$d item(ns)?</string>

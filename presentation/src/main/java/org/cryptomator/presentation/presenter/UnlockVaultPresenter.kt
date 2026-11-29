@@ -230,14 +230,14 @@ class UnlockVaultPresenter @Inject constructor(
 			} else if (isCryptomatorCloud(unverifiedHubVaultConfig) && !isHttpHost(unverifiedHubVaultConfig)) {
 				allowedHubHosts(unverifiedHubVaultConfig, vault)
 			} else if (isCryptomatorCloud(unverifiedHubVaultConfig) && isHttpHost(unverifiedHubVaultConfig)) {
-				Timber.tag("UnlockVaultPresenter").e("Cryptomator Cloud with http is not supported.")
+				Timber.tag("UnlockVaultPresenter").e("Quoinlatch cannot use an http address for this hub.")
 				Toast.makeText(context(), R.string.error_hub_not_trustworthy, Toast.LENGTH_LONG).show()
 				finish()
 			} else if (!isHttpHost(unverifiedHubVaultConfig)) {
 				val hostnames = setOf(unverifiedHubVaultConfig.apiBaseUrl.authority, unverifiedHubVaultConfig.authEndpoint.authority).toTypedArray()
 				view?.showDialog(HubCheckHostAuthenticityDialog.newInstance(hostnames, unverifiedHubVaultConfig, vault))
 			} else {
-				Timber.tag("UnlockVaultPresenter").e("Cryptomator is not allowed to connect to " + unverifiedHubVaultConfig.apiBaseUrl.authority)
+				Timber.tag("UnlockVaultPresenter").e("Quoinlatch is not allowed to connect to " + unverifiedHubVaultConfig.apiBaseUrl.authority)
 				Toast.makeText(context(), R.string.error_hub_not_trustworthy, Toast.LENGTH_LONG).show()
 				finish()
 			}

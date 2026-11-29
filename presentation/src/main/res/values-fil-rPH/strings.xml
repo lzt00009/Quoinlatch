@@ -77,10 +77,7 @@
 	<string name="snack_bar_action_title_sort_newest">Bago muna</string>
 	<string name="snack_bar_action_title_sort_oldest">Luma muna</string>
 	<string name="snack_bar_action_title_sort_biggest">Pinakamalaki muna</string>
-	<string name="snack_bar_action_title_sort_smallest">Pinakamaliit muna</string>
-	<string name="snack_bar_cryptomator_variants_title">Magbasa pa</string>
-	<string name="snack_bar_cryptomator_variants_hint">Wala si Cloud sa listahan?</string>
-	<!-- # screens -->
+	<string name="snack_bar_action_title_sort_smallest">Pinakamaliit muna</string><!-- # screens -->
 	<!-- # screen: vault list -->
 	<string name="screen_vault_list_actions_title">Idagdag sa Quoinlatch</string>
 	<string name="screen_vault_list_action_create_new_vault">Gumawa ng bagong vault</string>
@@ -236,20 +233,7 @@
 	<!-- ## screen: authenticate cloud -->
 	<string name="screen_authenticate_auth_authentication_failed">Hindi ma-authenticate ang %1$s.</string>
 	<string name="screen_update_pcloud_connections_title">I-update ang mga kredensyal ng pCloud</string>
-	<!-- ## screen: cryptomator app variants -->
-	<string name="screen_cryptomator_variants_title">Mga variant ng Quoinlatch</string>
-	<string name="screen_cryptomator_variants_lite_title">Pangunahing F-Droid Repository</string>
-	<string name="screen_cryptomator_variants_lite_description">Hindi kasama dahil nangangailangan sila ng mga API key.</string>
-	<string name="screen_cryptomator_variants_lite_install">I-install</string>
-	<string name="screen_cryptomator_variants_fdroid_title">Quoinlatch F-Droid Repository</string>
-	<string name="screen_cryptomator_variants_fdroid_description">Hindi kasama dahil naglalaman ito ng mga pinagmamay-ariang dependency.</string>
-	<string name="screen_cryptomator_variants_fdroid_add_repo_hint">Magdagdag ng Quoinlatch repository sa F-Droid app.</string>
-	<string name="screen_cryptomator_variants_fdroid_add_repo">Idagdag</string>
-	<string name="screen_cryptomator_variants_fdroid_install_hint">I-install ang Quoinlatch gamit ang F-Droid.\nKung may ipinapakitang not found error, maghintay hanggang matapos ang F-Droid synchronization.</string>
-	<string name="screen_cryptomator_variants_website_title">Website</string>
-	<string name="screen_cryptomator_variants_website_description">Naglalaman ng pagmamay-ari na dependencies.</string>
-	<string name="screen_cryptomator_variants_installation_hint">Ang paglipat mula sa o sa pangunahing variant ng repository ng F-Droid ay nangangailangan ng bagong setup ng app.</string>
-	<!-- # dialogs -->
+	<!-- ## screen: cryptomator app variants --><!-- # dialogs -->
 	<string name="dialog_button_cancel">Kanselahin</string>
 	<string name="dialog_enter_password_positive_button">I-unlock</string>
 	<string name="dialog_change_password_old_password_label">Lumang Password</string>
@@ -326,17 +310,17 @@
 	<string name="dialog_debug_mode_disclaimer_hint">Sa mode na ito, maaaring isulat ang sensitibong data sa isang log file sa iyong device (hal., mga filename at path). Ang mga password, cookies, atbp. ay tahasang hindi kasama.\n\nTandaang i-disable ang debug mode sa lalong madaling panahon.</string>
 	<string name="dialog_debug_mode_disclaimer_title">Atensyon</string>
 	<string name="dialog_debug_mode_positive_button">I-enable</string>
-	<string name="dialog_disable_app_obscured_disclaimer_hint">Ang setting na ito ay isang feature na panseguridad at pinipigilan ang iba pang app na linlangin ang mga user sa paggawa ng mga bagay na hindi nila gustong gawin.\n\nSa pamamagitan ng hindi pagpapagana, kinukumpirma mo na ikaw ay <a href="https://docs.cryptomator.org/en/latest/android/settings/#block-app-when-obscured"> alam sa mga panganib</a>.</string>
+	<string name="dialog_disable_app_obscured_disclaimer_hint">Ang setting na ito ay isang feature na panseguridad at pinipigilan ang iba pang app na linlangin ang mga user sa paggawa ng mga bagay na hindi nila gustong gawin.\n\nSa pamamagitan ng hindi pagpapagana, kinukumpirma mo na ikaw ay  alam sa mga panganib.</string>
 	<string name="dialog_disable_app_obscured_disclaimer_title">Atensyon</string>
 	<string name="dialog_disable_app_obscured_positive_button">Huwag paganahin</string>
 	<string name="dialog_app_is_obscured_info_title">Nakakubli ang app</string>
-	<string name="dialog_app_is_obscured_info_hint">Ang isa pang app ay nagpapakita ng isang bagay sa ibabaw ng Quoinlatch (hal., isang asul na light filter o night mode app). Para sa mga kadahilanang pangseguridad, naka-disable ang Quoinlatch.\n\n<a href="https://docs.cryptomator.org/en/latest/android/settings/#block-app-when-obscured">Paano i-enable ang Quoinlatch</a></string>
+	<string name="dialog_app_is_obscured_info_hint">Ang isa pang app ay nagpapakita ng isang bagay sa ibabaw ng Quoinlatch (hal., isang asul na light filter o night mode app). Para sa mga kadahilanang pangseguridad, naka-disable ang Quoinlatch.\n\nPaano i-enable ang Quoinlatch</string>
 	<string name="dialog_app_is_obscured_info_neutral_button">Isara</string>
 	<string name="dialog_vaults_removed_during_migration_title">Mangyaring muling magdagdag ng mga vault para sa %1s cloud</string>
 	<string name="dialog_vaults_removed_during_migration_hint">Habang lumilipat sa bersyon ng app na ito kailangan naming alisin ang mga sumusunod na vault sa app:\n%2s \n\nAng mga vault na iyon ay hindi inaalis sa cloud ngunit sa app na ito lang. Paumanhin para sa abala at mangyaring muling idagdag ang mga vault na ito upang magpatuloy sa pagtatrabaho sa kanila.</string>
 	<string name="dialog_vault_is_root_folder_of_cloud_title">Ang Vault ay root folder ng koneksyon sa cloud</string>
 	<string name="dialog_vault_is_root_folder_of_cloud_hint">Gumawa ng bagong koneksyon sa cloud kung saan pipiliin mo ang hindi bababa sa parent folder ng vault folder na ito bilang root directory para idagdag ang vault na ito.</string>
-	<string name="dialog_disable_secure_screen_disclaimer_hint">Ang setting na ito ay isang feature na panseguridad at pinipigilan ang iba pang app na linlangin ang mga user sa paggawa ng mga bagay na hindi nila gustong gawin.\n\nSa pamamagitan ng hindi pagpapagana, kinukumpirma mo na ikaw ay <a href="https://docs.cryptomator.org/en/latest/android/settings/#screen-security">alam sa mga panganib</a>.</string>
+	<string name="dialog_disable_secure_screen_disclaimer_hint">Ang setting na ito ay isang feature na panseguridad at pinipigilan ang iba pang app na linlangin ang mga user sa paggawa ng mga bagay na hindi nila gustong gawin.\n\nSa pamamagitan ng hindi pagpapagana, kinukumpirma mo na ikaw ay alam sa mga panganib.</string>
 	<string name="dialog_delete_cloud_connection_with_vaults_message">Sigurado ka bang gusto mong tanggalin itong cloud connection?</string>
 	<string name="dialog_delete_cloud_connection_with_vaults_hint">Aalisin ng pagkilos na ito ang koneksyon sa cloud at lahat ng vault ng cloud na ito.</string>
 	<string name="dialog_confirm_delete_multiple_title">Tanggalin ang %1$d item?</string>

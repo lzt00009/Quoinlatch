@@ -66,7 +66,7 @@ private val SUPPORTED_DOCUMENT_COLUMNS: Array<String> = arrayOf(
 	Document.COLUMN_SUMMARY,
 )
 
-private val LOG = Timber.named("CryptomatorDocumentsProvider")
+private val LOG = Timber.named("QuoinlatchDocuments")
 
 class CryptomatorDocumentsProvider : DocumentsProvider() {
 
