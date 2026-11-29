@@ -56,8 +56,6 @@ The apkstore build shows every cloud family already implemented upstream, plus B
 - Box
 - Baidu Netdisk
 
-No new cloud protocol was added beyond Baidu, which was added in this fork. F-Droid and Accrescent flavors still omit Google Drive, and the lite flavor still omits API-key clouds. That matches upstream. The sideload apkstore flavor does not.
-
 Each OAuth provider needs an application that you register yourself. Copy `.env.example` to `.env` and fill in only your own client id and secret. Nothing in this tree is a production client id or secret from Cryptomator or Skymatic. Live sign-in stays disabled until those values are present at build time.
 
 Register the Baidu redirect URI exactly: `quoinlatch://oauth`
